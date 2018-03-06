@@ -1,5 +1,3 @@
-# Local Development Setup
-
 In local development, the base app server has two layers of proxy sitting on top it:
 
 1. Play/Scala appserver _(base server)_ - https://support.thegulocal.com:9210/
