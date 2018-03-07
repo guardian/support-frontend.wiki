@@ -37,7 +37,7 @@ Track event using `tracker-js` from Ophan.
 
 Reducer function to be included in the reducer of pages which import the AB test framework.
 
-#Set up the AB test framework in a new page of the site
+# Set up the AB test framework in a new page of the site
 
 ## Step 1: Initialize the AB test framework on the page you are working on
 
