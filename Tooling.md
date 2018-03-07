@@ -23,12 +23,15 @@ and outputs web-ready assets:
 
 ### The **Four** Components of Webpack
 
-There are four sIn this project it's named `webpack.config.js`. Thisteps involved in the Webpack build pipeline:
+There are four steps involved in the Webpack build pipeline.
 
-**Entry** : The starting point for a collection of assets, for example a `main.js` file that imports other modules. There can be more than one entry point for different collections of assets. [Relevant docs](https://webpack.js.org/concepts/#entry).
-**Loaders** : Transform a wide range of inputs into modules that webpack can work with. [Relevant docs](https://webpack.js.org/concepts/#loaders).
-**Plugins** : Perform any other processing you want to apply to your assets, minification for example. [Relevant docs](https://webpack.js.org/concepts/#plugins).
-**Output** : The final, combined bundle or bundles that are sent to the browser. [Relevant docs](https://webpack.js.org/concepts/#output).
+**Entry** - The starting point for a collection of assets, for example a `main.js` file that imports other modules. There can be more than one entry point for different collections of assets. [Relevant docs](https://webpack.js.org/concepts/#entry).
+
+**Loaders** - Transform a wide range of inputs into modules that webpack can work with. [Relevant docs](https://webpack.js.org/concepts/#loaders).
+
+**Plugins** - Perform any other processing you want to apply to your assets, minification for example. [Relevant docs](https://webpack.js.org/concepts/#plugins).
+
+**Output** - The final, combined bundle or bundles that are sent to the browser. [Relevant docs](https://webpack.js.org/concepts/#output).
 
 
 ### The Config File
@@ -44,10 +47,13 @@ module.exports = {
 };
 ```
 
-**`entry`** : contains one or more input files.
-**`output`** : defines a single output file, or contains options for building multiple outputs.
-**`module`** : includes loader configuration and other options for handling different types of input file.
-**`plugins`** : is an array of plugins.
+**`entry`** - contains one or more input files.
+
+**`output`** - defines a single output file, or contains options for building multiple outputs.
+
+**`module`** - includes loader configuration and other options for handling different types of input file.
+
+**`plugins`** - is an array of plugins.
 
 There may also be a number of other properties in this object, including, for example, options to configure webpack-dev-server.
 
