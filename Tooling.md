@@ -101,6 +101,80 @@ module.exports = {
 
 The `module` section contains a series of 'rules' for different types of input file. Each rule contains a test to see if the rule should be applied to a given type of file. In this example a regex is used to test to any file with the `.js` extension. For any such file the `raw-loader` is used, which simply takes the input file and converts it into a string. We've also import the `webpack` module here to get access to the built-in optimisation plugins, so that we can use UglifyJS. This plugin minifies the outputted bundle.
 
+## Babel
+
+> A JavaScript compiler.<sup><a id="fnr.2" class="footref" href="#fn.2">2</a></sup>
+
+There are plenty of recent (and not-so-recent) additions to JavaScript that make it much more pleasant to write. Unfortunately, only up-to-date browsers support a lot of these features. Babel solves this problem by allowing you to write your source code using modern JavaScript features, and then having that transpile to older JavaScript supported by a wider range of browsers. It even allows you to specify the list of browsers that you want to support, so that it converts exactly what it needs to, no more, no less.
+
+
+### JSX and Flow
+
+Neither JSX nor Flow are valid JavaScript, and thus code that makes use of them will not run in a browser:
+
+```jsx
+function getGreeting(useFormal: boolean): string {
+
+  return useFormal ? 'Hello' : 'Hi';
+
+}
+
+function HelloSomeone(props: PropTypes) {
+
+  const greeting = getGreeting(props.useFormal);
+
+  return <p className="hello">{greeting} {props.name}!</p>;
+
+}
+```
+
+Babel, however, is able to understand JSX and flow, and with the appropriate plugins can convert them into the corresponding JavaScript. The transformation process strips out Flow types, and transforms JSX into function calls, for example `React.createElement()`.
+
+
+### Plugins and Presets
+
+The transformations that Babel performs are determined by the plugins that you apply, and a preset is a pre-defined configuration or collection of plugins. An important one is `babel-preset-env`, which can be used to transform modern JavaScript features for old browsers. You specify your environment, e.g. what browsers you want to support, and it will figure out the list of plugins needed to transform your code for that environment. Another preset that we use in this codebase is `babel-preset-react`, which includes the plugins required for transforming Flow and JSX.
+
+
+### Babel and Webpack
+
+Babel can be used as part of a webpack build via the `babel-loader`, with configuration specified in a `.babelrc` file. An example webpack config that applies this loader can be seen here:
+
+```js
+...
+module: {
+  rules: [
+    {
+      test: /\.(js|jsx)$/,
+      exclude: /node_modules/,
+      loader: 'babel-loader',
+    },
+  ],
+}
+...
+```
+
+Here the test specifies that the `babel-loader` is applied to all files with the `.js` and `.jsx` extensions, which means that all matching files will be run through babel. The corresponding babel configuration looks like this:
+
+```js
+{
+  "presets": ["react", "env"]
+}
+```
+
+The packages needed to provide the loader and corresponding presets are then added to `package.json`:
+
+```json
+{
+  "dependencies": {
+    "babel-loader": "^7.1.3",
+    "babel-preset-env": "^1.6.1",
+    "babel-preset-react": "^6.23.0"
+  }
+}
+```
+
 # Footnotes
 
 <sup><a id="fn.1" href="#fnr.1">1</a></sup> [The Webpack Site](https://webpack.js.org/concepts/)
+<sup><a id="fn.2" href="#fnr.2">2</a></sup> [The Babel Site](https://babeljs.io)
