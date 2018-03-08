@@ -156,7 +156,7 @@ module: {
 
 Here the test specifies that the `babel-loader` is applied to all files with the `.js` and `.jsx` extensions, which means that all matching files will be run through babel. The corresponding babel configuration looks like this:
 
-```js
+```json
 {
   "presets": ["react", "env"]
 }
