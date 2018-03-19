@@ -1,3 +1,13 @@
+# How do I add a CSS file?
+
+There are three types of CSS files in this project:
+
+- **Page stylesheets** - There's one of these per page; they live next to the page's `.jsx` file and share the same name.
+- **Component stylesheets** - There's one of these per component; they live next to the component's `.jsx` file and share the same name.
+- **gu-sass stylesheets** - These contain CSS generic to the entire site, e.g. accessibility, colour palette, fonts. Ideally these consist of function and mixins, to be used in either of the other types of stylesheets described above.
+
+To add a new stylesheet to the project simply create the file and then import it in `main.scss`. Our site-wide stylesheet is built from this file.
+
 # Coding conventions
 
 Currently in `support-frontend` there are two types of components.
@@ -5,8 +15,6 @@ Currently in `support-frontend` there are two types of components.
 **Shared component**: Components that are used in more than one page, they are located inside the global `components` folder. These should only contain rules which are context-independent. For instance, font sizes, colours, padding (since it's internal), margins of child elements. But margin on the parent, for example, should probably be avoided, because it's presupposing that it will be used in a particular place. This kind of positional styling should happen in the page-level CSS.
 
 **Non-shared component**: Components specific to a page which are not used outside that page. Typically located inside the `components` folder of a certain page.
-
-The shared components have their own `.scss` file. Additionally, there is a `.scss` for every page, where we put the non-shared components and we add rules for the shared components in that specific page.
 
 ## Apply style only via css classes
 
