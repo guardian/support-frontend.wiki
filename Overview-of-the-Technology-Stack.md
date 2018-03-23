@@ -1,6 +1,6 @@
 In the following diagram it is possible to see the entire ecosystem of the support platform:
 
-![Tech Stack Diagram](https://github.com/guardian/support-frontend/blob/master/docs/support-platform.png)
+![Tech Stack Diagram](https://github.com/guardian/support-frontend/blob/master/wiki-images/support-platform.png)
 
 Inside `support-frontend` you will find the code which runs in the reader's browser and in the application server. Please bear in mind that `support-frontend` should not have external dependencies.
 
