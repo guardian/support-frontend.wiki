@@ -124,7 +124,7 @@ The `tests` object represents all of the tests running on the site, where each k
 * **isActive**: Indicates whether the test is active or not. If the test is not active it is not possible to force any variant.
 * **independent**: Expresses whether the algorithm uses the mvtId (`independent: false`) or a random number (`independent: true`) to assign a user to a variant.
 * **seed**: It is used only when `independent` is equal to `true`. It is useful to sync different tests. In other words, the user will be in the same variant across different tests. For example, two tests with two variants (`control` and `variantA`) and the **same seed**, will cause that the user will be in `control` for both tests or `variantA` for both tests. Use this functionality carefully, if the tests are dependent on each other (e.g. part of the same flow), it is possible to invalidate both tests.
-* **customSegmentCondition**: A function of type `() => boolean` which allows custom segmentation of the audience. For example to only opt in users on desktop we could use the following function:
+* **customSegmentCondition**: An optional function of type `() => boolean` which allows custom segmentation of the audience. For example to only opt in users on desktop we could use the following function:
     ```js
     () => window.matchMedia('(min-width: 980px)').matches // matches the 'desktop' breakpoint defined in breakpoints.scss
     ``` 
