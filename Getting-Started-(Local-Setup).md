@@ -14,6 +14,8 @@ Download config from S3:
 
 ```$ aws s3 cp s3://membership-private/DEV/support-frontend.private.conf /etc/gu/support-frontend.private.conf --profile membership```
 
+In `/conf/DEV.public.conf`, if while developing locally you are not relying on Identity API in CODE you can set 
+`identity.useStub=true` to get stubbed responses. 
 
 # Starting Play
 
