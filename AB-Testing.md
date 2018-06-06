@@ -108,6 +108,7 @@ After your hypothesis is defined, you can implement the test in the codebase. Fi
          size: 1,
        },
      },
+     customSegmentCondition: () => window.location.pathname.indexOf('contribute') > 0, 
      isActive: true,
      independent: false,
      seed: 0,
