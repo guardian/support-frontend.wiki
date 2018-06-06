@@ -123,9 +123,10 @@ After your hypothesis is defined, you can implement the test in the codebase. Fi
 The `tests` object represents all of the tests running on the site, where each key is a test ID and each value is an object with the following fields:
 
 * **variants**: This field is an array of strings, each string will be the name of a variant. One of these variant names has to be **control**.
-* **audiences**: The *audiences* object contains a field for every country where the test will run. Then each audience object has two fields:
+* **audiences**: The *audiences* object contains a field for every country where the test will run. Then each audience object has three fields:
   - `offset`, a number from 0 to 1 which indicates the part of the audience that will be affected by the test.
   - `size`: a number from 0 to 1 which specifies the percentage of the audience to be included in the test. For example a test with offset 0.2 and size 0.5 will affect 50% of the audience starting from the 20%.
+  - `breakpoint`: an object with two optional fields, `minWidth` and `maxWidth`. The possible values for these fields are: `mobile`, `mobileMedium`, `mobileLandscape`, `phablet`, `tablet`, `desktop`, `leftCol` and `wide`. With these two values, the AB test framework will generate a media query an validate it against the reader's device. 
 * **isActive**: Indicates whether the test is active or not. If the test is not active it is not possible to force any variant.
 * **independent**: Expresses whether the algorithm uses the mvtId (`independent: false`) or a random number (`independent: true`) to assign a user to a variant.
 * **seed**: It is used only when `independent` is equal to `true`. It is useful to sync different tests. In other words, the user will be in the same variant across different tests. For example, two tests with two variants (`control` and `variantA`) and the **same seed**, will cause that the user will be in `control` for both tests or `variantA` for both tests. Use this functionality carefully, if the tests are dependent on each other (e.g. part of the same flow), it is possible to invalidate both tests.
