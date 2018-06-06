@@ -106,6 +106,10 @@ After your hypothesis is defined, you can implement the test in the codebase. Fi
        GB: {
          offset: 0,
          size: 1,
+         breakpoint: {
+             minWidth: 'tablet',
+             maxWidth: 'desktop',
+         },
        },
      },
      customSegmentCondition: () => window.location.pathname.indexOf('contribute') > 0, 
