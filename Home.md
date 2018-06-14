@@ -10,7 +10,7 @@ Welcome to the support-frontend wiki!
 6. [Testing](https://github.com/guardian/support-frontend/wiki/Testing)
 7. [Yarn commands](https://github.com/guardian/support-frontend/wiki/Yarn-Commands)
 8. [A/B Test framework](https://github.com/guardian/support-frontend/wiki/AB-Testing)
-9. [Test environments](https://github.com/guardian/support-frontend/wiki/Environments)
+9. [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
 10. [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
 11. [Payment Diagrams](https://github.com/guardian/support-frontend/wiki/Payments)
 12. [Supported browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
