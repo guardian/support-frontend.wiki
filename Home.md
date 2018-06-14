@@ -2,7 +2,7 @@ Welcome to the support-frontend wiki!
 
 ## Table of contents
 
-1. [Getting started](https://github.com/guardian/support-frontend/wiki/Getting-Started-(Local-Setup))
+1. [Getting started](https://github.com/guardian/support-frontend/wiki/01Getting-Started-(Local-Setup))
 2. [Overview to the technological stack](https://github.com/guardian/support-frontend/wiki/Overview-of-the-Technology-Stack)
 3. [Client side Architecture](https://github.com/guardian/support-frontend/wiki/Client-side-Architecture)
 4. [Project's structure](https://github.com/guardian/support-frontend/wiki/Project-Structure) 
