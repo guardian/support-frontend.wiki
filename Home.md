@@ -14,3 +14,5 @@ Welcome to the support-frontend wiki!
 10. [CSS](https://github.com/guardian/support-frontend/wiki/10.-CSS)
 11. [Payment Diagrams](https://github.com/guardian/support-frontend/wiki/11.-Payments)
 12. [Supported browsers](https://github.com/guardian/support-frontend/wiki/12.-Supported-Browsers)
+13. [Supported browsers](https://github.com/guardian/support-frontend/wiki/12.-Supported-Browsers)
+14. [Tooling](https://github.com/guardian/support-frontend/wiki/14.-Tooling)
