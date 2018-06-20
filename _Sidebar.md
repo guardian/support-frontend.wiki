@@ -5,7 +5,6 @@
   + [Project Structure](https://github.com/guardian/support-frontend/wiki/Project-Structure)
   + [CI Build Process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
   + [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
-  + [PayPal Payment Diagram](https://github.com/guardian/support-frontend/wiki/PayPal-Payment-Diagram)
 - Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
   + [Containerisable Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Containerisable-Component)
