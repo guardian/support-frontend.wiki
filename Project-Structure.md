@@ -20,12 +20,12 @@ Our client-side code sits in `assets` folder and is organised in the following w
 Each page is a folder inside the `pages/` directory. These folders are typically structured as seen in the following example for regular contributions:
 
 ```
-components/                                 <- React components specific to this page
-helpers/                                    <- helper modules specific to this page
-regularContributions.jsx                    <- the entry point for the page
-regularContributions.scss                   <- styles specific to the page
-regularContributionsActions.js              <- Redux actions
-regularContributionsReducers.js             <- Redux reducer
+components/                             <- React components specific to this page
+helpers/                                <- helper modules specific to this page
+regularContributions.jsx                <- the entry point for the page
+regularContributions.scss               <- styles specific to the page
+regularContributionsActions.js          <- Redux actions
+regularContributionsReducers.js         <- Redux reducer
 ```
 
 The `.jsx` file is the entry point for the page's JavaScript. The `.scss` file is the entry point for the page's styles, importing component stylesheets and overriding where necessary, and applying page-specific styles. For more information see [CSS](https://github.com/guardian/support-frontend/wiki/CSS).
