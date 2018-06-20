@@ -51,9 +51,10 @@ Finally, let's look at the page reducer, to see how the component's scoped reduc
 
 import { combineReducers } from 'redux';
 
-import { myComponentReducerFor } from 'containerisableComponents/myComponent/myComponentReducer';
-
-import type { State as MyComponentState } from 'containerisableComponents/myComponent/myComponentReducer';
+import {
+  myComponentReducerFor,
+  type State as MyComponentState,
+} from 'containerisableComponents/myComponent/myComponentReducer';
 
 import type { CommonState } from 'helpers/page/page';
 
