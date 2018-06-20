@@ -1,3 +1,10 @@
+## Contents
+
+- [Client-side Structure](#client-side-structure)
+  + [Pages](#pages)
+  + [Components](#components)
+  + [Stylesheets](#stylesheets)
+
 ## Client-side Structure
 
 Our client-side code sits in `assets` folder and is organised in the following way:
