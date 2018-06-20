@@ -1,19 +1,9 @@
-Welcome to the support-frontend wiki!
+To find something, use the sidebar to the right -->.
 
-## Table of contents
+## Wiki Structure
 
-1. [Getting started](https://github.com/guardian/support-frontend/wiki/01.-Getting-Started-(Local-Setup))
-2. [Overview to the technological stack](https://github.com/guardian/support-frontend/wiki/02.-Overview-of-the-Technology-Stack)
-3. [Client side Architecture](https://github.com/guardian/support-frontend/wiki/03.-Client-side-Architecture)
-4. [Project's structure](https://github.com/guardian/support-frontend/wiki/04.-Project-Structure) 
-5. [CI Build process](https://github.com/guardian/support-frontend/wiki/05.-CI-Build-Process)
-6. [Testing](https://github.com/guardian/support-frontend/wiki/06.-Testing)
-7. [Yarn commands](https://github.com/guardian/support-frontend/wiki/07.-Yarn-Commands)
-8. [A/B Test framework](https://github.com/guardian/support-frontend/wiki/08.-AB-Testing)
-9. [Environments](https://github.com/guardian/support-frontend/wiki/09.-Environments)
-10. [CSS](https://github.com/guardian/support-frontend/wiki/10.-CSS)
-11. [Payment Diagrams](https://github.com/guardian/support-frontend/wiki/11.-Payments)
-12. [Supported browsers](https://github.com/guardian/support-frontend/wiki/12.-Supported-Browsers)
-13. [Quickstart: Create a component](https://github.com/guardian/support-frontend/wiki/13.-Quickstart:-Create-a-component)
-14. [Tooling](https://github.com/guardian/support-frontend/wiki/14.-Tooling)
-15. [Switch file](https://github.com/guardian/support-frontend/wiki/15.-Switch-file)
+This wiki is divided into three sections:
+
+- **General Information** - a series of guides explaining various aspects of the project's architecture, the libraries and conventions that are used, and how things work e.g. AB testing.
+- **Quickstarts** - simple explanations on how to do/create a specific thing within the project, e.g. add a new component, with code examples.
+- **Reference** - helpful snippets of information for quick reference.
