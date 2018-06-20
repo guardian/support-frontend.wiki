@@ -40,7 +40,7 @@ export default connect(mapStateToProps, myComponentActionsFor('MY_SECTION'))(MyC
 
 We start by importing the shared component `MyComponent`, and its corresponding actions. Then we create a function to map the page state to the component's props, with `mapStateToProps`. Note that we can import the `State` type from the page's reducer here, to make sure that flow checks our Redux state lookups.
 
-The final line puts it all together, using the `connect` function provided by React-Redux. It takes our state mapping, and an object containing the scoped action creators for our components. For more information on how this works see the section on Scoped Actions and Reducers in [the docs](#scoped-actions-and-reducers).
+The final line puts it all together, using the `connect` function provided by React-Redux. It takes our state mapping, and an object containing the scoped action creators for our components. For more information on how this works see the section on Scoped Actions and Reducers in [the docs](https://github.com/guardian/support-frontend/wiki/Clientside-Architecture#scoped-actions-and-reducers).
 
 Finally, let's look at the page reducer, to see how the component's scoped reducer fits into this:
 
