@@ -1,5 +1,17 @@
-Everything that builds support-frontend is kicked off via npm/yarn scripts, which are defined in `package.json`.
+## Contents
 
+- [Webpack](#webpack)
+  + [The **Four** Components of Webpack](#the-four-components-of-webpack)
+  + [The Config File](#the-config-file)
+  + [WebpackDevServer](#webpackdevserver)
+  + [Example: Webpack Config for a Checkout Page](#example-webpack-config-for-a-checkout-page)
+- [Babel](#babel)
+  + [JSX and Flow](#jsx-and-flow)
+  + [Plugins and Presets](#plugins-and-presets)
+  + [Babel and Webpack](#babel-and-webpack)
+- [Footnotes](#footnotes)
+
+Everything that builds support-frontend is kicked off via npm/yarn scripts, which are defined in `package.json`.
 
 ## Webpack
 
@@ -30,7 +42,6 @@ There are four steps involved in the Webpack build pipeline.
 
 **Output** - The final, combined bundle or bundles that are sent to the browser. [Relevant docs](https://webpack.js.org/concepts/#output).
 
-
 ### The Config File
 
 Webpack configuration is managed via a single file, which in this project is named `webpack.config.js`. This outputs a JavaScript object containing your chosen options, and typically will include the following sections:
@@ -54,7 +65,6 @@ module.exports = {
 
 There may also be a number of other properties in this object, including, for example, options to configure webpack-dev-server.
 
-
 ### WebpackDevServer
 
 We use [webpack-dev-server](https://webpack.js.org/configuration/dev-server/) for development in support-frontend; it speeds up development by watching for source changes and automatically recompiling any affected assets. We have it set up as a proxy that sits in front of the Play app server. As a result, there are typically three types of events that you will find the dev server handling in our codebase.
@@ -70,7 +80,6 @@ We use [webpack-dev-server](https://webpack.js.org/configuration/dev-server/) fo
 3.  Other Requests
 
     Whenever a request is made that the dev server doesn't know how to handle it passes it on to the Play server. This is usually what happens when, for example, form POSTs are made.
-
 
 ### Example: Webpack Config for a Checkout Page
 
@@ -104,7 +113,6 @@ The `module` section contains a series of 'rules' for different types of input f
 
 There are plenty of recent (and not-so-recent) additions to JavaScript that make it much more pleasant to write. Unfortunately, only up-to-date browsers support a lot of these features. Babel solves this problem by allowing you to write your source code using modern JavaScript features, and then having that transpile to older JavaScript supported by a wider range of browsers. It even allows you to specify the list of browsers that you want to support, so that it converts exactly what it needs to, no more, no less.
 
-
 ### JSX and Flow
 
 Neither JSX nor Flow are valid JavaScript, and thus code that makes use of them will not run in a browser:
@@ -127,11 +135,9 @@ function HelloSomeone(props: PropTypes) {
 
 Babel, however, is able to understand JSX and flow, and with the appropriate plugins can convert them into the corresponding JavaScript. The transformation process strips out Flow types, and transforms JSX into function calls, for example `React.createElement()`.
 
-
 ### Plugins and Presets
 
 The transformations that Babel performs are determined by the plugins that you apply, and a preset is a pre-defined configuration or collection of plugins. An important one is `babel-preset-env`, which can be used to transform modern JavaScript features for old browsers. You specify your environment, e.g. what browsers you want to support, and it will figure out the list of plugins needed to transform your code for that environment. Another preset that we use in this codebase is `babel-preset-react`, which includes the plugins required for transforming Flow and JSX.
-
 
 ### Babel and Webpack
 
