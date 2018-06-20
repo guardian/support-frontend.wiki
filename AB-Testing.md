@@ -1,10 +1,10 @@
 In this section we will go through the steps and considerations that you must have when you want to set up a new test.
 
-# API
+## API
 
 The AB test framework has the following methods:
 
-## `init()`
+### `init()`
 
 This function initialize the AB test framework by executing the following steps:
 
@@ -21,7 +21,7 @@ This function initialize the AB test framework by executing the following steps:
 
 4. Submit an event to Ophan to track the initial impression for all active A/B tests.
 
-## `getVariantsAsString(participations: Participations)`
+### `getVariantsAsString(participations: Participations)`
 
 Takes the participation object and returns all variants as a string in the following format:
 
@@ -29,42 +29,42 @@ Takes the participation object and returns all variants as a string in the follo
 
 This method is used mainly when the developer wants to track the variants in GA. In order to achieve this, she or he has to set up the custom dimension called `experiment` with the value of the variants as a string. An example of this can be found [here](https://github.com/guardian/support-frontend/pull/68/files#diff-bdf2dc8b3411cc1e5f83ca22c698e7b3R31).
 
-## `trackABOphan(participation: Participations, complete: boolean)`
+### `trackABOphan(participation: Participations, complete: boolean)`
 
 Track event using `tracker-js` from Ophan.
 
-## `abTestReducer(state: Participations = {}, action: Action)`
+### `abTestReducer(state: Participations = {}, action: Action)`
 
 Reducer function to be included in the reducer of pages which import the AB test framework.
 
-# Set up the AB test framework in a new page of the site
+## Set up the AB test framework in a new page of the site
 
-## Step 1: Initialize the AB test framework on the page you are working on
+### Step 1: Initialize the AB test framework on the page you are working on
 
 In order to use the AB test framework you have to initialize it in your page. To do this call the `init` function of the module, this will return a `Participations` object which should be passed to the Redux store.
 
-```javascript 1.8
+```js
 
-+// ----- AB Tests ----- //
- +
- +const participation = abTest.init();
+// ----- AB Tests ----- //
+
+const participation = abTest.init();
   
  
- // ----- Redux Store ----- //
+// ----- Redux Store ----- //
   
-  const store = createStore(reducer);
+const store = createStore(reducer);
   
- +store.dispatch({ type: 'SET_AB_TEST_PARTICIPATION', payload: participation });
+store.dispatch({ type: 'SET_AB_TEST_PARTICIPATION', payload: participation });
  
 ```
 
 You can find a real example of this [here](https://github.com/guardian/support-frontend/pull/67/files#diff-bdf2dc8b3411cc1e5f83ca22c698e7b3R41).
 
-## Step 2: Add the AbTest reducer to your store
+### Step 2: Add the AbTest reducer to your store
 
 In order to be able to understand Redux AB actions, you have to add the `abTestReducer` to your page's reducer as follows:
 
-```javascript 1.8
+```js
 export default combineReducers({
   contribution,
   intCmp,
@@ -74,9 +74,9 @@ export default combineReducers({
 
 You can find a real example of this [here](https://github.com/guardian/support-frontend/pull/67/files#diff-c1f0bb180b22e8e0da8bde14c6b411c4R122).
 
-# Implementation of a test
+## Implementation of a test
 
-## Step 0: Define your experiment
+### Step 0: Define your experiment
 
 First **design the experiment** that you want to run. The experiment consist of a hypothesis and a number of variants. For example:
 
@@ -90,11 +90,11 @@ The amount of change you expect your test to achieve will affect the length of t
 
 [This tool](http://powerandsamplesize.com/Calculators/Compare-2-Proportions/2-Sample-Equality) can help to compute the sample size of your experiment, from the sample size, you can then estimate the duration of your test.
 
-## Step 1: Add your test to the Tests object
+### Step 1: Add your test to the Tests object
 
 After your hypothesis is defined, you can implement the test in the codebase. First, define the test in the [`abtestDefinitions.js`](/assets/helpers/abTests/abtestsDefinitions.js) by adding a new field to the tests object.
 
- ```javascript 1.8
+ ```js
  // ----- Tests ----- //
  
  export type Tests = { [testId: string]: Test }
@@ -136,7 +136,7 @@ The `tests` object represents all of the tests running on the site, where each k
     ``` 
     Users who visit the site in a browser with a width of less than 980 pixels will now receive a test allocation of `notintest` while those using a browser with a width of greater than or equal to 980 pixels will be allocated amongst the available variants.
 
-## Step 2: Read the variant from the state
+### Step 2: Read the variant from the state
 
 The test and its variant(s), are now present in the `abParticipations` object. You can find that object inside the `common` object which is in every state of every page.
 
@@ -144,7 +144,7 @@ Once the container knows which variant is on, it will render the presentational 
 
 An example of the above can be found on [this line of the 'bundle landing' page](https://github.com/guardian/support-frontend/pull/217/files#diff-bdf2dc8b3411cc1e5f83ca22c698e7b3R37) which reads the variant and then pass the variant to the sub-components which will load the correct version on the variant. The module that knows which version to render can be found [here](https://github.com/guardian/support-frontend/commit/b73794ca3a24745c03a7f5df91e18bcef2a77f07#diff-4880b6e463a4ef5417549ccc19c9ef38R76).
 
-## Step 3: Track events with GA and Ophan
+### Step 3: Track events with GA and Ophan
 
 Now that you are rendering the correct component depending on the variant, the final step is to track user conversion. *Conversion* can mean different things depending on what you are testing, it could be a click on a video, a scroll action, a button click, whether the user writes something in a text field, etc. Basically, it can be any event that the user can produce. Test displays are automatically tracked to Ophan, but in order to use abacus as your test tool, you have to track the test's conversion action.
 
