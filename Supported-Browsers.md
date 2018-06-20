@@ -1,9 +1,8 @@
-# Supported Browsers
+**Date of last revision:** 01-03-2018 (DD-MM-YYYY)
 
-### **Date of last revision:** 01-03-2018 (DD-MM-YYYY)
-### **Date of next revision:** 03-09-2018 (DD-MM-YYYY)
+**Date of next revision:** 03-09-2018 (DD-MM-YYYY)
 
-## The list of supported browsers is:
+## List of Supported Browsers
 
 ### Browsers we don't want to break 
 
@@ -23,9 +22,9 @@ Note about Android WebView and iOS WebView:
 * Opera Mini
 * Amazon Silk
 
-### Coverage: 98.08% of our traffic
+**Coverage:** 98.08% of our traffic
 
-### Methodology:
+## Methodology:
 
 Generate a report with GA containing "browser","browser version" and "Sessions".
 Include browsers versions until we cover a total of at least **98%** of the total amount of sessions.
