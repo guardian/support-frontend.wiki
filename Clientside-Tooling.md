@@ -1,6 +1,3 @@
-
-# Build Pipeline
-
 Everything that builds support-frontend is kicked off via npm/yarn scripts, which are defined in `package.json`.
 
 
@@ -174,7 +171,7 @@ The packages needed to provide the loader and corresponding presets are then add
 }
 ```
 
-# Footnotes
+## Footnotes
 
 <sup><a id="fn.1" href="#fnr.1">1</a></sup> [The Webpack Site](https://webpack.js.org/concepts/)
 <sup><a id="fn.2" href="#fnr.2">2</a></sup> [The Babel Site](https://babeljs.io)
