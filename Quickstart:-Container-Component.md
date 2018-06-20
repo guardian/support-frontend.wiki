@@ -1,10 +1,10 @@
-These are a specific type of shared component that can be containerised. For more details on how presentational and container components work, see [this description](https://github.com/guardian/support-frontend/wiki/Clientside-Architecture#presentational-and-container-components).
+Shared components can be `connect`ed to the Redux state using "containers". For more details on how presentational and container components work, see [this description](https://github.com/guardian/support-frontend/wiki/Clientside-Architecture#presentational-and-container-components).
 
-In essence, these components work like any other shared component, in that they are presentational and know nothing about the specific state of a page. However, they carry with them a set of scoped actions and reducers, which can be plugged into the state of a page wherever this component is used. In this way, the component remains reusable, but the boilerplate of managing its corresponding state is reduced.
+Containers can be created for any shared component, regardless of whether it comes with bundled actions and reducers. When the component exists on its own, any state management functionality (actions and reducers) is created at the page level. However, some components include corresponding scoped actions and reducers, which can be plugged into the state of a page wherever this component is used. In this way, the component remains reusable, but the boilerplate of managing its corresponding state is reduced.
 
 ## Example
 
-Here we're going to add the containerisable component `MyComponent` to the page `MyPage`. To do that, we create a *container*, which is responsible for mapping the page's state to the presentational component `MyComponent`:
+Here we're going to add the component `MyComponent` to the page `MyPage`. To do that, we create a *container*, which is responsible for mapping the page's state to the presentational component `MyComponent`. This component happens to come with scoped actions and reducers, so we will use those too.
 
 **MyComponentContainer.jsx**
 
