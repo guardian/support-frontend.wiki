@@ -11,7 +11,7 @@
   + [Switchboard](https://github.com/guardian/support-frontend/wiki/Switchboard)
 - Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
-  + [Containerisable Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Containerisable-Component)
+  + [Container Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Container-Component)
 - Reference
   + [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
   + [Supported Browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
