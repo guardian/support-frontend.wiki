@@ -1,3 +1,14 @@
+## Contents
+
+- [Introduction](#introduction)
+- [Presentational and Container Components](#presentational-and-container-components)
+- [Scoped Actions and Reducers](#scoped-actions-and-reducers)
+  + [The Problem](#the-problem)
+  + [The Solution(s)](#the-solutions)
+- [Data Flow](#data-flow)
+
+## Introduction
+
 Each page of the support site is a self-contained redux/react application. We use redux to handle the internal state of the page and we use react as the presentation layer.
 
 Every redux application has the following components:
