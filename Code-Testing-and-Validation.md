@@ -21,6 +21,14 @@ We use [Jest](https://facebook.github.io/jest/) to handle our client-side tests.
 yarn test
 ```
 
+### Jest Snapshots
+
+We make use of [Jest Snapshots](https://facebook.github.io/jest/docs/en/snapshot-testing.html) in our testing, primarily for making sure [Redux reducers](https://redux.js.org/basics/reducers) are working correctly, but also in couple of other places. These are useful for making sure that code changes don't have unintended side effects. However, when you explicitly want to change the structure of the object that is snapshotted, you will also need to update the snapshot. This can be done with the following command:
+
+```sh
+yarn jest-update-snapshot
+```
+
 ## Server-side Unit Tests
 
 To run the server-side tests use:
