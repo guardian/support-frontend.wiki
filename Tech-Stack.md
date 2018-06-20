@@ -6,7 +6,7 @@ Inside `support-frontend` you will find the code which runs in the reader's brow
 
 The pieces that make up `support-frontend` are:
 
-# Frontend
+## Frontend
 
 * autoprefixer
 * babel
@@ -19,12 +19,12 @@ The pieces that make up `support-frontend` are:
 * Google tag manager and ophan for tracking
 * raven (sentry)
 
-# Backend
+## Backend
 
 * Scala
 * Play
 
-# Tools
+## Tools
 
 * npm registry
 * npm scripts
