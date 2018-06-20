@@ -1,10 +1,26 @@
+## Contents
+
+- [Introduction](#introduction)
+- [Config](#config)
+- [Starting Play](#starting-play)
+- [Starting `webpack-dev-server`](#starting-webpack-dev-server)
+- [Setting Up NGINX](#setting-up-nginx)
+  + [Support-specific Setup](#support-specific-setup)
+    * [Update Your Hosts File](#update-your-hosts-file)
+    * [Run Support's NGINX Setup Script](#run-supports-nginx-setup-script)
+  + [NGINX Error Messages](#nginx-error-messages)
+    * [When Stopping/Reloading NGINX](#when-stoppingreloading-nginx)
+    * [When Starting NGINX](#when-starting-nginx)
+
+## Introduction
+
 In local development, the base app server has two layers of proxy sitting on top it:
 
-1. Play/Scala appserver *(base server)* - https://support.thegulocal.com:9210/
-2. `webpack-dev-server` *(proxy providing hot-reloading of client-side code)* - http://support.thegulocal.com:9211/
-3. Nginx *(proxy adding HTTPS and a unified `.thegulocal.com` domain with other Guardian projects)* - **https://support.thegulocal.com/uk ⬅ USE THIS IN YOUR WEB BROWSER**
+1. Play/Scala appserver - the main app server, accessed at https://support.thegulocal.com:9210/
+2. `webpack-dev-server` - a proxy providing compilation of client-side code and auto-refreshing, accessed at http://support.thegulocal.com:9211/
+3. Nginx - a proxy adding HTTPS and a unified `.thegulocal.com` domain with other Guardian projects, accessed at https://support.thegulocal.com/uk
 
-You need all 3 of these running to have a working development environment.
+You need all 3 of these running to have a working development environment, **which you access in your browser at https://support.thegulocal.com/uk**.
 
 ## Config
 
@@ -80,18 +96,18 @@ of the `support-frontend` project:
 The script doesn't start Nginx. To manually start it run `sudo nginx` or `sudo systemctl start nginx`
 depending on your system.
 
-#### NGINX error messages
+### NGINX error messages
 
 nginx has some unhelpful error messages. Here are some translations:
 
-###### When stopping/reloading nginx
+#### When stopping/reloading nginx
 ```
 nginx: [error] open() "/usr/local/var/run/nginx.pid" failed (2: No such file or directory)
 ```
 
 This means nginx is **not running**. And `nginx -s reload` will not automatically start nginx if it's not running.
 
-###### When starting nginx
+#### When starting nginx
 ```
 nginx: [emerg] bind() to 0.0.0.0:8080 failed (48: Address already in use)
 ```
