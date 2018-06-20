@@ -2,6 +2,7 @@
   + [Install](https://github.com/guardian/support-frontend/wiki/Install)
   + [Tech Stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
   + [Clientside Architecture](https://github.com/guardian/support-frontend/wiki/Clientside-Architecture)
+  + [Clientside Tooling](https://github.com/guardian/support-frontend/wiki/Clientside-Tooling)
   + [Project Structure](https://github.com/guardian/support-frontend/wiki/Project-Structure)
   + [CI Build Process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
   + [AB Testing](https://github.com/guardian/support-frontend/wiki/AB-Testing)
