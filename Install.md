@@ -1,32 +1,34 @@
 In local development, the base app server has two layers of proxy sitting on top it:
 
-1. Play/Scala appserver _(base server)_ - https://support.thegulocal.com:9210/
-2. `webpack-dev-server` _(proxy providing hot-reloading of client-side code)_ - http://support.thegulocal.com:9211/
-3. Nginx _(proxy adding HTTPS and a unified `.thegulocal.com` domain with other Guardian projects)_ - **https://support.thegulocal.com/uk ⬅ USE THIS IN YOUR WEB BROWSER**
+1. Play/Scala appserver *(base server)* - https://support.thegulocal.com:9210/
+2. `webpack-dev-server` *(proxy providing hot-reloading of client-side code)* - http://support.thegulocal.com:9211/
+3. Nginx *(proxy adding HTTPS and a unified `.thegulocal.com` domain with other Guardian projects)* - **https://support.thegulocal.com/uk ⬅ USE THIS IN YOUR WEB BROWSER**
 
 You need all 3 of these running to have a working development environment.
 
-# Config
+## Config
 
 This project uses shared config from the [support-config](https://github.com/guardian/support-config) library, as well as pulling in private config from S3.
 
 Download config from S3: 
 
-```$ aws s3 cp s3://membership-private/DEV/support-frontend.private.conf /etc/gu/support-frontend.private.conf --profile membership```
+```
+aws s3 cp s3://membership-private/DEV/support-frontend.private.conf /etc/gu/support-frontend.private.conf --profile membership
+```
 
 In `/conf/DEV.public.conf`, if while developing locally you are not relying on Identity API in CODE you can set 
 `identity.useStub=true` to get stubbed responses. 
 
-# Starting Play
+## Starting Play
 
 Install [sbt](http://www.scala-sbt.org/download.html), and start the [Play server](https://www.playframework.com/)
 running on port 9110, hot-reloading the server-side code:
 
 ```
-$ sbt devrun
+sbt devrun
 ```
 
-# Starting `webpack-dev-server`
+## Starting `webpack-dev-server`
 
 Install [yarn](https://yarnpkg.com/lang/en/docs/install/). In order to run support-frontend, you need at least yarn version `1.0`.
 Once yarn is installed, download client-side dependencies with:
@@ -38,23 +40,25 @@ yarn install
 You can then start the `webpack-dev-server` proxy on port 9111, hot-reloading the client-side code:
 
 ```
-$ yarn devrun
+yarn devrun
 ```
 
 If you want to serve the assets without the `webpack-dev-server` proxy (to closer match Production)
 you can run this instead:
 
 ```
-$ yarn build-prod
+yarn build-prod
 ```
 
-# Setting up NGINX
+then hit the Play server directly at https://support.thegulocal.com:9210/.
+
+## Setting up NGINX
 
 Support™ depends on Identity, so **you'll need to perform the**
 [**Nginx setup for identity-platform**](https://github.com/guardian/identity-platform/blob/master/nginx/README.md)
 **first**, before you do anything else.
 
-## Support-specific setup
+### Support-specific setup
 
 #### Update your hosts file
 
