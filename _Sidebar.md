@@ -11,3 +11,4 @@
 - Guides & Conventions
   + [AB Testing](https://github.com/guardian/support-frontend/wiki/AB-Testing)
   + [Code Testing and Validation](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation)
+  + [Supported Browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
