@@ -1,4 +1,4 @@
-# How do I add a CSS file?
+## How do I add a CSS file?
 
 There are three types of CSS files in this project:
 
@@ -8,7 +8,7 @@ There are three types of CSS files in this project:
 
 To add a new stylesheet to the project simply create the file and then import it in `main.scss`. Our site-wide stylesheet is built from this file.
 
-# Coding conventions
+## Coding conventions
 
 Currently in `support-frontend` there are two types of components.
 
@@ -16,7 +16,7 @@ Currently in `support-frontend` there are two types of components.
 
 **Non-shared component**: Components specific to a page which are not used outside that page. Typically located inside the `components` folder of a certain page.
 
-## Apply style only via css classes
+### Apply style only via css classes
 
 The classes should follow the [BEM](http://getbem.com/introduction/) convention system. The shared components should have the `component` prefix in their class names.
 
@@ -46,7 +46,7 @@ h2 {
 }
 ```
 
-## No nesting
+### No nesting
 
 Nesting should be avoided. The only case where it is justified is inside a CSS file of a page, where we nest the entire style of a page inside the page's id to avoid conflicts with other pages' rules.
 
@@ -76,7 +76,7 @@ Nesting should be avoided. The only case where it is justified is inside a CSS f
 }
 ```
 
-### Exception: Page Nesting
+#### Exception: Page Nesting
 
 The `.scss` file of `examplePage` will have the following shape:
 
@@ -88,13 +88,13 @@ The `.scss` file of `examplePage` will have the following shape:
 }
 ```
 
-## Avoid overriding shared components CSS properties
+### Avoid overriding shared components CSS properties
 
 When we add a shared component into a page, sometimes we would like to add extra CSS rules for that component. Those rules should be put inside the CSS file of a page. Additionally, we should not overide any rule of the shared component. If we find ourselves overriding a lot of CSS rules, that is an indicator that we probably should move those rules out of the shared component's css file and we should place them inside the pace specific file.
 
 As an example, a shared component which will have a different position (determine via `margin-right`) in each page, should not have a `margin-right` value in the shared component'css file but inside each specific page.
 
-## Use two spaces for indentation
+### Use two spaces for indentation
 
 When we write `css` files we should indent them using two-spaces and avoid other styles such as tabs or four-spaces.
 
@@ -116,7 +116,7 @@ When we write `css` files we should indent them using two-spaces and avoid other
 }
 ```
 
-## Full Example
+### Full Example
 
 As an example consider the following CSS for a shared component called `DoubleHeading`.
 
@@ -149,7 +149,7 @@ As an example consider the following CSS for a shared component called `DoubleHe
 
 Note that we avoid nesting, we use a BEM approach and we prefix the classes with `component`.
 
-# Can I use flexbox?
+## Can I use flexbox?
 
 Yes! But since we still support IE11, there are a few caveats (courtesy of caniuse.com):
 
