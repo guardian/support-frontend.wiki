@@ -1,16 +1,22 @@
 ### Note: If you change the name of this page, please update the 24/7 Runbook
 
 
-Inside `support-frontend` project there is a switch file, i.e. a file where we express if a feature should be `ON ` or `OFF`.
+This project has a number of feature switches which determine whether a feature should be `On ` or `Off`.
 
-The file is located [here](https://github.com/guardian/support-frontend/blob/master/assets/helpers/switch.js). 
+These switches are configured on a per environment basis in the public config files for [PROD](https://github.com/guardian/support-frontend/blob/master/conf/PROD.public.conf), [CODE](https://github.com/guardian/support-frontend/blob/master/conf/CODE.public.conf) and [DEV](https://github.com/guardian/support-frontend/blob/master/conf/DEV.public.conf).
 
-Currently, we support switching the following five payment methods on or off:
+In addition switches can be overridden on a local development machine by adding the appropriate config into your private config file at `/etc/gu/support-frontend.private.conf`
 
-* Stripe - one-off contribution.
-* PayPal - one-off contribution.
-* Stripe - recurring contribution.
-* PayPal - recurring contribution.
-* Direct Debit - recurring contribution.
+Currently, we support switching payment methods on or off for each of the contribution types:
 
-For the change to be effective you need to merge a PR that updates the switch status in the aforementioned file.
+* One-off contribution
+* * Stripe
+* * PayPal
+* Recurring contribution
+* * Stripe
+* * PayPal
+* * Direct Debit
+
+There is also a switch to control whether or not we include [Google Optimize](https://www.google.com/analytics/optimize/) tags on the site. This is particularly useful as it allows us to switch Optimize off during local development to avoid confusion, whilst still allowing developers who are using Optimize to enable it.
+
+For changes to PROD or CODE be effective you need to merge a PR that updates the appropriate config file and then deploy this via RiffRaff.
