@@ -9,13 +9,13 @@ In addition switches can be overridden on a local development machine by adding 
 
 Currently, we support switching payment methods on or off for each of the contribution types:
 
-* One-off contribution
-* * Stripe
-* * PayPal
-* Recurring contribution
-* * Stripe
-* * PayPal
-* * Direct Debit
+One-off contribution
+* Stripe
+* PayPal
+Recurring contribution
+* Stripe
+* PayPal
+* Direct Debit
 
 There is also a switch to control whether or not we include [Google Optimize](https://www.google.com/analytics/optimize/) tags on the site. This is particularly useful as it allows us to switch Optimize off during local development to avoid confusion, whilst still allowing developers who are using Optimize to enable it.
 
