@@ -9,10 +9,11 @@ In addition switches can be overridden on a local development machine by adding 
 
 Currently, we support switching payment methods on or off for each of the contribution types:
 
-One-off contribution
+**One-off contributions**
 * Stripe
 * PayPal
-Recurring contribution
+
+**Recurring contributions**
 * Stripe
 * PayPal
 * Direct Debit
