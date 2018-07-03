@@ -16,8 +16,8 @@
 
 In local development, the base app server has two layers of proxy sitting on top it:
 
-1. Play/Scala appserver - the main app server, accessed at https://support.thegulocal.com:9210/
-2. `webpack-dev-server` - a proxy providing compilation of client-side code and auto-refreshing, accessed at http://support.thegulocal.com:9211/
+1. Play/Scala app server - the main app server, accessed at http://localhost:9210/ (this will appear as a blank page)
+2. `webpack-dev-server` - a proxy providing compilation of client-side code and auto-refreshing, accessed at http://localhost:9211/
 3. Nginx - a proxy adding HTTPS and a unified `.thegulocal.com` domain with other Guardian projects, accessed at https://support.thegulocal.com/uk
 
 You need all 3 of these running to have a working development environment, **which you access in your browser at https://support.thegulocal.com/uk**.
@@ -66,7 +66,7 @@ you can run this instead:
 yarn build-prod
 ```
 
-then hit the Play server directly at https://support.thegulocal.com:9210/.
+then hit the Play server directly at http://localhost:9210/.
 
 ## Setting up NGINX
 
