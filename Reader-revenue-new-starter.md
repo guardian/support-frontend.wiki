@@ -32,6 +32,15 @@ Check out the photo wall to get a good idea of who's who in the department.
 * [Ophan](https://github.com/guardian/ophan)
 * [Ophan data lake](https://github.com/guardian/ophan-data-lake)
 
+## Don't forget...
+
+* Stand up is at 10:30
+* To send an email to user help when you release an AB test
+* To add the details of an AB test to the google doc (ask Jesse for details)
+* You can test a new feature on PROD using a test user 
+* There are lots of learning groups you can join
+* To attend the 10am Morning conference a couple of times
+
 ## Useful links
 
 * [Trello](https://trello.com/b/QVWhizic/contributions)
