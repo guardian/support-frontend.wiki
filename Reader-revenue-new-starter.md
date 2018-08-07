@@ -16,7 +16,7 @@ Check out the photo wall to get a good idea of who's who in the department.
 
 **GChat rooms**: _Digital/Reader Revenue Developers_, _acquisitions-giraffe_, and any others that you think are relevant.
 
-**Janus**: request access to membership account by opening a PR [like this one](https://github.com/guardian/janus/pull/1274).
+**Janus**: request access to the membership account by opening a PR [like this one](https://github.com/guardian/janus/pull/1274).
 
 **Request additional equipment**: We understand that everyone has different ways of working. So if you need an additional monitor, mouse, keyboard or whatever please email your request to 34444@theguardian.com and copy in your line manager.
 
@@ -65,4 +65,4 @@ Check out the photo wall to get a good idea of who's who in the department.
 #### Department admin:
 * [Spike - intranet](http://spike/sso.ashx?originalUrl=%2f)
 * [Admin guide](https://docs.google.com/document/d/1ErsZUEL0ELiGUYXHbEWlm0mLGY7lZoAnzF4IXWqnPG0/edit)
-* [Dignity at work)(https://sites.google.com/a/guardian.co.uk/hr-docs/dignity-at-work-2?pli=1)
+* [Dignity at work](https://sites.google.com/a/guardian.co.uk/hr-docs/dignity-at-work-2?pli=1)
