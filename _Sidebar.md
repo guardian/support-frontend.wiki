@@ -9,6 +9,7 @@
   + [Code Testing and Validation](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation)
   + [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
   + [Switch file](https://github.com/guardian/support-frontend/wiki/Switch-file)
+  + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 - Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
   + [Container Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Container-Component)
