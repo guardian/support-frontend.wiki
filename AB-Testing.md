@@ -1,6 +1,6 @@
 In this section we will go through the steps and considerations that you must have when you want to set up a new test.
 
-_Psst_ you can also set up server-side AB tests by following [this guide](https://github.com/guardian/support-frontend/wiki/Server-side-AB-testing).
+_Psst!_ you can also set up server-side AB tests by following [this guide](https://github.com/guardian/support-frontend/wiki/Server-side-AB-testing).
 
 ## API
 
