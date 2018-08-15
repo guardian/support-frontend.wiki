@@ -35,7 +35,7 @@ and needs to be added inside the `abtests` configuration array. A test can be en
 Then depending on the pool of users you want to "recruit" for your test, you will specify a different `segment`. 
 At the moment, only two segments are supported: `Perc0` for 0% tests, and `Perc50` for 50% tests. The former is for features in development that need to be released so that people in the organisation can see them in situ before they become available to all.
 
-## Manual opt-in
+# Manual opt-in
 
 You can put yourself in a particular bucket by adding an HTTP header to every requests to support. The name of the header is `X-GU-Experiment` and must contain a value of the form `<segment>-<group>`, where group can either be `control` or `variant`: for example, `Perc50-variant`.
 
