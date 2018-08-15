@@ -17,7 +17,7 @@ This is straight out of the frontend book:
 * Only one test can use a given bucket at a time eg. if someone is running a 50:50 test, you can't run a 50:50 until they finish (current setup)
 * Slightly harder to set up, preview and read test results
 
-## Configuration
+# Configuration
 
 In order to set up a test, there is only one thing you need to do: update the configuration with the description of your test! It looks like this:
 
