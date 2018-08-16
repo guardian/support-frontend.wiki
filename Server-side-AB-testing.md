@@ -37,6 +37,18 @@ At the moment, only two segments are supported: `Perc0` for 0% tests, and `Perc5
 
 # Manual opt-in
 
-You can put yourself in a particular bucket by adding an HTTP header to every requests to support. The name of the header is `X-GU-Experiment` and must contain a value of the form `<segment>-<group>`, where group can either be `control` or `variant`: for example, `Perc50-variant`.
+1. install the browser extension [Header Hacker](https://chrome.google.com/webstore/detail/header-hacker/phnffahgegfkcobeaapbenpmdnkifigc?hl=en)
+2. click on the Header Hacker icon in the browser tool bar and then `Settings`
+3. navigate to `Custom Request Headers`
+  - in the `Header` field enter the value `X-GU-Experiment`
+  - in the `String` field enter the variant you want to be in c.f. [Valid Variants](#valid-variants)
+4. navigate to `Permanent Header Switches`
+  - in the `Domain` field enter the value `support.theguardian.com`
+  - in the `Header Switch` field select the custom request header you created in step 3
 
-Use a browser extension such as [Header Hacker](https://chrome.google.com/webstore/detail/header-hacker/phnffahgegfkcobeaapbenpmdnkifigc?hl=en) to add the header.
+# Valid Variants
+
+- `Perc0-control`
+- `Perc0-variant`
+- `Perc50-control`
+- `Perc50-variant`
