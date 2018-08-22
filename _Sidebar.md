@@ -1,7 +1,6 @@
 - General Information
   + [Install](https://github.com/guardian/support-frontend/wiki/Install)
   + [Tech Stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
-  + [Clientside Tooling](https://github.com/guardian/support-frontend/wiki/Clientside-Tooling)
   + [Project Structure](https://github.com/guardian/support-frontend/wiki/Project-Structure)
   + [CI Build Process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
   + [Client-side AB Testing](https://github.com/guardian/support-frontend/wiki/Client-side-AB-Testing)
@@ -14,6 +13,7 @@
   + [Overview](https://github.com/guardian/support-frontend/wiki/Clientside-Overview)
   + [Concepts](https://github.com/guardian/support-frontend/wiki/Clientside-Concepts)
   + [Tips and Tricks](https://github.com/guardian/support-frontend/wiki/Clientside-Tips-and-Tricks)
+  + [Tooling](https://github.com/guardian/support-frontend/wiki/Clientside-Tooling)
 - Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
   + [Container Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Container-Component)
