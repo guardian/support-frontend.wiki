@@ -6,7 +6,7 @@ There are three types of CSS files in this project:
 - **Component stylesheets** - There's one of these per component; they live next to the component's `.jsx` file and share the same name.
 - **gu-sass stylesheets** - These contain CSS generic to the entire site, e.g. accessibility, colour palette, fonts. Ideally these consist of function and mixins, to be used in either of the other types of stylesheets described above.
 
-To add a new stylesheet to the project simply create the file and then import it in `main.scss`. Our site-wide stylesheet is built from this file.
+To add a new stylesheet to the project simply create the file and then import it into the relevant page stylesheets. 
 
 ## Coding conventions
 
