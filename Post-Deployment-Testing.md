@@ -15,3 +15,9 @@ In order to catch bugs quickly, we automatically run tests against the [producti
 3. The Travis build starts some [end to end tests](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation#end-to-end-tests), which launch [remote browser](https://github.com/guardian/support-frontend/blob/master/test/selenium/util/DriverConfig.scala#L14-L18) sessions using [BrowserStack](https://www.browserstack.com/automate).
 4. The [build status](https://developer.github.com/v3/repos/statuses/) is automatically posted back to GitHub (by Travis).
 5. Prout reads the build status, and adds labels and comments to the PR.
+
+## Requesting access to BrowserStack
+
+We use a separate BrowserStack account for automated test runs. 
+
+Ask someone in _Digital/Reader Revenue Developers_ to grant you access.
