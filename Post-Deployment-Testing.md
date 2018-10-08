@@ -2,8 +2,6 @@ In order to catch bugs quickly, we automatically run tests against the [producti
 
 ## Responding to post deployment test failures
 
-If these tests fail:
-
 * Comment on the relevant PR (and/or post in Chat), so that everyone knows that we've spotted the failure.
 * Check the Travis logs for any obvious errors (a link will have been posted back onto the PR by Prout).
 * To debug more subtle problems, watch the screen recording and/or view more detailed logs in [BrowserStack](https://automate.browserstack.com/). Typical failures are caused by repeated retries to find or interact with a particular element, so looking for repetition of the same command in the logs is a good place to start.
