@@ -1,11 +1,16 @@
-In order to catch bugs quickly, we automatically run tests against the [production site](https://support.theguardian.com/uk) after each deployment.
+In order to catch bugs quickly, we automatically run tests against the [production site](https://support.theguardian.com/uk) after each deployment. 
 
-## Debugging Post Deployment Tests
+## Responding to post deployment test failures
 
-* Check the Travis logs (a link will have been posted back onto the PR by Prout).
-* If it's still unclear why the test has failed, you can watch a screen recording and/or view more detailed logs in [BrowserStack](https://automate.browserstack.com/).
+If these tests fail:
 
-## Post Deployment Test Flow
+* Comment on the relevant PR (and/or post in Chat), so that everyone knows that we've spotted the failure.
+* Check the Travis logs for any obvious errors (a link will have been posted back onto the PR by Prout).
+* To debug more subtle problems, watch the screen recording and/or view more detailed logs in [BrowserStack](https://automate.browserstack.com/). Typical failures are caused by repeated retries to find or interact with a particular element, so looking for repetition of the same command in the logs is a good place to start.
+* If the failure is caused by the recently merged PR, revert it or fix forwards.
+* If the failure is unrelated to the recently merged PR (either due to a problem with the tests, or a genuine problem with the site), comment on the PR and raise a card so that we can improve stability.
+
+## Post deployment test flow
 
 1. [Prout](https://github.com/guardian/prout) detects that a merged pull request has made it into production.
 2. Prout triggers a Travis build, based on the following [configuration](https://github.com/guardian/support-frontend/blob/master/.prout.json#L9-L15).
