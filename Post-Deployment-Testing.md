@@ -1,5 +1,3 @@
-## Overview
-
 In order to catch bugs quickly, we automatically run tests against the [production site](https://support.theguardian.com/uk) after each deployment.
 
 ## Debugging Post Deployment Tests
