@@ -1,6 +1,6 @@
 - General Information
   + [Install](https://github.com/guardian/support-frontend/wiki/Install)
-  + [Setting up IntelliJ (if you use it!)](https://github.com/guardian/support-frontend/wiki/IntelliJ)
+  + [Setting up IntelliJ](https://github.com/guardian/support-frontend/wiki/IntelliJ)
   + [Tech Stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
   + [CI Build Process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
   + [Post Deployment Testing](https://github.com/guardian/support-frontend/wiki/Post-Deployment-Testing)
