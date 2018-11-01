@@ -10,7 +10,7 @@ Edit the `/routes` file to add your new route and bind it to a function. You can
 GET  /subscribe/guardian-fortnightly    controllers.Subscriptions.forthnightly()
 ```
 
-Then on your controller handle your route. For `GET` routes you'll want it to return the `main` view with at least a title, a JS entry point, and a CSS entry point. (More on those two on a moment).
+Then on your controller handle your route. For a `GET` route you'll need to return the `main` view with at least a title, id, JS entry point, and CSS entry point. (More on those two on a moment).
 
 Notice the `id` parameter. We will be using that later!
 
