@@ -18,6 +18,7 @@
 - Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
   + [Container Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Container-Component)
+  + [Adding a new route](https://github.com/guardian/support-frontend/wiki/Quickstart:-Adding-a-new-route)
 - Reference
   + [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
   + [Supported Browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
