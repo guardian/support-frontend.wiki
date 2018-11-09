@@ -1,12 +1,12 @@
-Support frontend is set up to allow AB testing using [Google Optimize (GO)](https://optimize.google.com/optimize/home/#/accounts).
+Support frontend is set up to allow AB testing using [Google Optimize](https://optimize.google.com/optimize/home/#/accounts).
 
-This page describes how to set up an AB test using the standard GO editing tools and also a test which requires changes to React components.
+This page describes how to set up an AB test using the Optmize visual editing tools and also a test which requires changes to code on the site.
 
 ## Using Optimize editing tools
 For simple copy and CSS tests it is quick and easy to use [Optimize's own visual editing tools](https://support.google.com/optimize/answer/6211957?hl=en), this is great because it requires no code changes at all, but you do need to check that state changes in the app don't cause Optimize's changes to get overridden when React updates the page. 
 This is how you would set up a test using them:
 1. Sign in to Optimize, if you don't have an account then ask a member of the team.
-2. Select the appropriate [container](https://support.google.com/optimize/answer/6211938?hl=en) currently there are two which are set up to work with support frontend 'Simple and Coherent' and 'Contributions'.
+2. Select the appropriate [container](https://support.google.com/optimize/answer/6211938?hl=en), currently there are two which are set up to work with support frontend 'Simple and Coherent' and 'Contributions'.
 3. Create a test by following the [Optimize docs](https://support.google.com/optimize/answer/7012154?hl=en&ref_topic=6197696).  
   In the 'Analytics' section you should set 'Property' to be 'Membership' and the 'View' to be 'Membership Property: All Data'.  
   For the test objective you probably want to use 'Revenue' but there are other possibilities - check with the rest of the team what is most appropriate.
@@ -15,13 +15,17 @@ This is how you would set up a test using them:
 ## Tests with code changes
 For more complicated tests it is often easier to make the required changes in code and then have Optimize tell us which variant a user is in so that we can show the appropriate version.
 1. Sign in to Optimize, if you don't have an account then ask a member of the team.
-2. Select the appropriate [container](https://support.google.com/optimize/answer/6211938?hl=en) currently there are two which are set up to work with support fronted 'Simple and Coherent' and 'Containers'.
+2. Select the appropriate [container](https://support.google.com/optimize/answer/6211938?hl=en), currently there are two which are set up to work with support frontend 'Simple and Coherent' and 'Containers'.
 3. Create an AB test by following the [Optimize docs](https://support.google.com/optimize/answer/6211930?hl=en&ref_topic=6197696) - create the required number of variants but do not make any changes to them with the visual editor. 
   In the 'Analytics' section you should set 'Property' to be 'Membership' and the 'View' to be 'Membership Property: All Data'.  
   For the test objective you probably want to use 'Revenue' but there are other possibilities - check with the rest of the team what is most appropriate.
-4. Make the code changes you require; there are many ways to do this but one good way is to create a separate component for each variant and then use the `OptimizeExperimentWrapper` component to show the correct one based on the users variant. Here is an example: 
+4. Make the code changes you require. There are many ways to do this but one good way is to create a separate component for each variant and then use the `OptimizeExperimentWrapper` component to show the correct one based on the user's variant. Here is an example: 
 ```jsx
-<OptimizeExperimentWrapper experimentId="81Tbhi0zQtWVzCykCoNTHA">
+import OptimizeExperimentWrapper from 'components/optimizeExperimentWrapper/optimizeExperimentWrapper';
+
+...
+
+<OptimizeExperimentWrapper experimentId="81Tbhi0zQtWVzCykCoNTHA"> {/* Set experimentId to the id of your test */}
   {/* Original */}
   <MyOriginalComponent />
   {/* Variant 1 */}
@@ -29,6 +33,7 @@ For more complicated tests it is often easier to make the required changes in co
   {/* Variant 2 */}
   <MySecondVariantComponent />
 </OptimizeExperimentWrapper>
+
 ```  
  If this approach doesn't work for you, you can make use of the `optimizeExperiments` array in the Redux `CommonState` object. 
 
