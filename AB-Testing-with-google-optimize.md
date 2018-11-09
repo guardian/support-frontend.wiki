@@ -3,13 +3,38 @@ Support frontend is set up to allow AB testing using [Google Optimize (GO)](http
 This page describes how to set up an AB test using the standard GO editing tools and also a test which requires changes to React components.
 
 ## Using Optimize editing tools
+For simple copy and CSS tests it is quick and easy to use [Optimize's own visual editing tools](https://support.google.com/optimize/answer/6211957?hl=en), this is great because it requires no code changes at all, but you do need to check that state changes in the app don't cause Optimize's changes to get overridden when React updates the page. 
+This is how you would set up a test using them:
 1. Sign in to Optimize, if you don't have an account then ask a member of the team.
-2. Select the appropriate [container](https://support.google.com/optimize/answer/6211938?hl=en) currently there are two which are set up to work with support fronted 'Simple and Coherent' and 'Containers'.
+2. Select the appropriate [container](https://support.google.com/optimize/answer/6211938?hl=en) currently there are two which are set up to work with support frontend 'Simple and Coherent' and 'Contributions'.
 3. Create a test by following the [Optimize docs](https://support.google.com/optimize/answer/7012154?hl=en&ref_topic=6197696).  
   In the 'Analytics' section you should set 'Property' to be 'Membership' and the 'View' to be 'Membership Property: All Data'.  
   For the test objective you probably want to use 'Revenue' but there are other possibilities - check with the rest of the team what is most appropriate.
 4. Run the test
 
+## Tests with code changes
+For more complicated tests it is often easier to make the required changes in code and then have Optimize tell us which variant a user is in so that we can show the appropriate version.
+1. Sign in to Optimize, if you don't have an account then ask a member of the team.
+2. Select the appropriate [container](https://support.google.com/optimize/answer/6211938?hl=en) currently there are two which are set up to work with support fronted 'Simple and Coherent' and 'Containers'.
+3. Create an AB test by following the [Optimize docs](https://support.google.com/optimize/answer/6211930?hl=en&ref_topic=6197696) - create the required number of variants but do not make any changes to them with the visual editor. 
+  In the 'Analytics' section you should set 'Property' to be 'Membership' and the 'View' to be 'Membership Property: All Data'.  
+  For the test objective you probably want to use 'Revenue' but there are other possibilities - check with the rest of the team what is most appropriate.
+4. Make the code changes you require; there are many ways to do this but one good way is to create a separate component for each variant and then use the `OptimizeExperimentWrapper` component to show the correct one based on the users variant. Here is an example: 
+```jsx
+<OptimizeExperimentWrapper experimentId="81Tbhi0zQtWVzCykCoNTHA">
+  {/* Original */}
+  <MyOriginalComponent />
+  {/* Variant 1 */}
+  <MyFirstVariantComponent />
+  {/* Variant 2 */}
+  <MySecondVariantComponent />
+</OptimizeExperimentWrapper>
+```  
+ If this approach doesn't work for you, you can make use of the `optimizeExperiments` array in the Redux `CommonState` object. 
+
+5. Run the test
+
+## Monitoring your test
 Once your test is running and receiving you can check its progress either in the Optimize dashboard or in Google Analytics by creating a custom report which includes the dimensions `Experiment Name` or `Experiment Id` and `Variant`. 
 
 Optimize tests are also sent to the data lake in the `Acquisition.abTests` array where they are in the form `optimize$$[Experiment Id]` where `[Experiment Id]` matches the id shown in the Optimize test details page.
