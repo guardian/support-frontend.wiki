@@ -35,7 +35,7 @@ For more complicated tests it is often easier to make the required changes in co
 5. Run the test
 
 ## Monitoring your test
-Once your test is running and receiving you can check its progress either in the Optimize dashboard or in Google Analytics by creating a custom report which includes the dimensions `Experiment Name` or `Experiment Id` and `Variant`. 
+Once your test is running and receiving data you can check its progress either in the Optimize dashboard or in Google Analytics by creating a custom report which includes the dimensions `Experiment Name` or `Experiment Id` and `Variant`. 
 
 Optimize tests are also sent to the data lake in the `Acquisition.abTests` array where they are in the form `optimize$$[Experiment Id]` where `[Experiment Id]` matches the id shown in the Optimize test details page.
 
