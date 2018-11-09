@@ -19,13 +19,14 @@ For more complicated tests it is often easier to make the required changes in co
 3. Create an AB test by following the [Optimize docs](https://support.google.com/optimize/answer/6211930?hl=en&ref_topic=6197696) - create the required number of variants but do not make any changes to them with the visual editor. 
   In the 'Analytics' section you should set 'Property' to be 'Membership' and the 'View' to be 'Membership Property: All Data'.  
   For the test objective you probably want to use 'Revenue' but there are other possibilities - check with the rest of the team what is most appropriate.
-4. Make the code changes you require. There are many ways to do this but one good way is to create a separate component for each variant and then use the `OptimizeExperimentWrapper` component to show the correct one based on the user's variant. Here is an example: 
+4. Make the code changes you require. There are many ways to do this but one good way is to create a separate component for each variant and then use the `OptimizeExperimentWrapper` component to show the correct one based on the user's variant.  
+ Here is an example (you need to set `experimentId` to the id of your test): 
 ```jsx
 import OptimizeExperimentWrapper from 'components/optimizeExperimentWrapper/optimizeExperimentWrapper';
 
 ...
 
-<OptimizeExperimentWrapper experimentId="81Tbhi0zQtWVzCykCoNTHA"> {/* Set experimentId to the id of your test */}
+<OptimizeExperimentWrapper experimentId="81Tbhi0zQtWVzCykCoNTHA">
   {/* Original */}
   <MyOriginalComponent />
   {/* Variant 1 */}
