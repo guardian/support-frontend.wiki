@@ -1,5 +1,6 @@
 ## Contents
 
+- [Prerequisites](#prerequisites)
 - [Introduction](#introduction)
 - [Config](#config)
 - [Starting Play](#starting-play)
@@ -11,6 +12,13 @@
   + [NGINX Error Messages](#nginx-error-messages)
     * [When Stopping/Reloading NGINX](#when-stoppingreloading-nginx)
     * [When Starting NGINX](#when-starting-nginx)
+
+## Prerequisites
+
+install nvm
+* `nvm install 8.11.1`
+* add nmv path to `~/.profile` as instructed, create `~/.profile` if it doesn't exist
+* `nvm use`
 
 ## Introduction
 
