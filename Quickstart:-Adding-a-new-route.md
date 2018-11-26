@@ -7,7 +7,7 @@ Adding a new route requires you to edit both the Scala app and the React app
 Edit the `/routes` file to add your new route and bind it to a function. You can name your function however you want but try to put it in a relevant controller (or create a new one!)
 
 ```
-GET  /subscribe/guardian-fortnightly    controllers.Subscriptions.forthnightly()
+GET  /subscribe/guardian-fortnightly    controllers.Subscriptions.fortnightly()
 ```
 
 Then on your controller handle your route. For a `GET` route you'll need to return the `main` view with at least a title, id, JS entry point, and CSS entry point. (More on those two on a moment).
@@ -15,20 +15,24 @@ Then on your controller handle your route. For a `GET` route you'll need to retu
 Notice the `id` parameter. We will be using that later!
 
 ```
-  def forthnightly(): Action[AnyContent] = CachedAction() { implicit request =>
+  def fortnightly(): Action[AnyContent] = CachedAction() { implicit request =>
     implicit val settings: Settings = settingsProvider.settings()
-    val title = "Guardian Forthnightly"
-    val id = "forthnightly-landing-page"
-    val js = "forthnightlyLandingPage.js"
-    val css = "forthnightlyLandingPageStyles.css"
+    val title = "Guardian Fortnightly"
+    val id = "fortnightly-landing-page"
+    val js = "guardianFortnightly.js"
+    val css = "guardianFortnightly.css"
     Ok(views.html.main(title, id, js, css)).withSettingsSurrogateKey
   }
 ```
 
 ## React & CSS
-In `assets/pages` create a directory to hold both your CSS entry point and your JS entry point. As a convention, they should be camelcase versions of the directory name
+In `assets/pages` create a directory to hold your JS entry point and any supplying files such as the main CSS file. As a convention, they should be camelcase versions of the directory name.
 
-### assets/pages/guardian-forthnightly/guardianForthnightly.jsx
+You should also include your styles here. Webpack will create a CSS entry point named after the js entry point for you and will include all the styles you link from this CSS file plus the styles from the modules you import.
+
+🌟 *Tip!* We are [migrating](https://github.com/guardian/support-frontend/pull/1217) all modules to bundle their own styles but not all of them do that yet. If they don't do that yet, you can include their styles from your main CSS file. You can update the components you use so they bundle their styles. it's a one-liner!
+
+### assets/pages/guardian-fortnightly/guardianFortnightly.jsx
 ```
 // @flow
 
@@ -42,6 +46,8 @@ import Footer from 'components/footer/footer';
 import { statelessInit as pageInit } from 'helpers/page/page';
 import { renderPage } from 'helpers/render';
 
+import `guardianFortnightlyStyles.scss`;
+
 
 // ----- Page Startup ----- //
 
@@ -54,36 +60,40 @@ const content = (
     header={<SimpleHeader />}
     footer={<Footer />}
   >
-    👍
+    <div class="guardian-fortnightly-emoji">👍</div>
   </Page>
 );
 
-renderPage(content, 'forthnightly-landing-page');
+renderPage(content, 'fortnightly-landing-page');
 ```
 
 The second argument to `renderPage` is the id we set up before in Scala. It needs to match or the page won't render!
 
-### assets/pages/guardian-forthnightly/guardianForthnightly.scss
+### assets/pages/guardian-fortnightly/guardianFortnightlyStyles.scss
 ```
 // -----  gu-sass ----- //
 
 @import '~stylesheets/gu-sass/gu-sass';
 
-// ----- Shared Components ----- //
+// ----- Legacy Shared Components ----- //
 @import '~components/footer/footer';
 @import '~components/headers/simpleHeader/simpleHeader';
+
+// ----- Page styles ----- //
+.guardian-fortnightly-emoji {
+  font-size: 90px;
+}
 ```
 Nothing shocking here, just include more modules as you use them!
 
 ## Webpack
 
-Now that we have set up our client-side entry points we need to tell webpack to use them! To do this you have to edit `webpack.common.js`. You should see a quite long list of entry points under `entry`. Just add yours like so:
+Now that we have set up our client-side entry point we need to tell webpack to use it! To do this you have to edit `webpack.common.js`. You'll see a quite long list of entry points under `entry`. Just add yours like so:
 
 ```
 entry: {
     ...
-    forthnightlyLandingPage: 'pages/guardian-forthnightly/guardianForthnightly.jsx',
-    forthnightlyLandingPageStyles: 'pages/guardian-forthnightly/guardianForthnightly.scss',
+    fortnightlyLandingPage: 'pages/guardian-fortnightly/guardianFortnightly.jsx',
     ...
 }
 ```
