@@ -1,3 +1,12 @@
+## TL;DR
+To run `support-frontend` in DEV:
+1. Clone this repo
+1. Get `membership` Janus credentials for authentication to S3
+1. Run `setup.sh` from the project root to install dependencies
+1. Run `fetch-config.sh` from the project root to fetch config
+1. Run `devrun.sh` from the project root to run the Play and webpack proxy servers
+1. Open [https://support.thegulocal.com](https://support.thegulocal.com) in your browser to view the site
+
 ## Setup
 We recommend [installing nvm](https://github.com/creationix/nvm#installation) to easily switch between versions of node.
 
