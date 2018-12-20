@@ -44,3 +44,9 @@ We use [Selenium](https://www.seleniumhq.org/) to run end-to-end tests in the br
 ```sh
 sbt selenium:test
 ```
+
+If you want to test for a single test, use:
+
+```sh
+sbt "selenium:testOnly *TestNameSpec"
+```
