@@ -9,7 +9,7 @@
   + [Server-side AB Testing](https://github.com/guardian/support-frontend/wiki/Server-side-AB-testing)
   + [Code Testing and Validation](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation)
   + [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
-  + [Switch file](https://github.com/guardian/support-frontend/wiki/Switch-file)
+  + [Turning switches on and off](https://github.com/guardian/support-frontend/wiki/Turning-switches-on-and-off)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 - Clientside Architecture
   + [Overview](https://github.com/guardian/support-frontend/wiki/Clientside-Overview)
