@@ -10,6 +10,7 @@
   + [Code Testing and Validation](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation)
   + [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
   + [Turning switches on and off](https://github.com/guardian/support-frontend/wiki/Turning-switches-on-and-off)
+  + [Testing Apple Pay locally](https://github.com/guardian/support-frontend/wiki/Testing-Apple-Pay-Locally)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 - Clientside Architecture
   + [Overview](https://github.com/guardian/support-frontend/wiki/Clientside-Overview)
