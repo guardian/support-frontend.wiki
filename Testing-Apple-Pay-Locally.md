@@ -1,0 +1,26 @@
+# Prerequisites
+
+- Access to dashboard.stripe.com for the contributions account(s)
+- Safari on Mac running macOS Sierra or later.
+- An iPhone (not an iPad; Safari doesn't support them yet) with a card in its Wallet paired to your Mac with Handoff, or a Mac with TouchID. Instructions can be found on (Apple's Support website)[https://support.apple.com/en-us/HT204681].
+
+## Steps
+
+- install ngrok (brew install ngrok)
+- in support-frontend, run `yarn build-prod`
+- make a cup of tea
+- run ngrok http 9210 
+-  Go to the https://<ngrok generated sub domain>.ngrok.io address in Safari. This is where you will be testing that apple pay works. 
+- Disable CORs in the browser (Develop -> Disable Cross-Origin Restrictions)
+- In another window go to  https://dashboard.stripe.com
+- Make sure you select the correct account in the account selector in the top left of the screen
+- Go to Payments -> Apple Pay
+- Click + Add new domain
+- Add the ngrok domain the site is hosted on (<ngrok generated string>.ngrok.io)
+- Go back to your tab with your local version of support frontend hosted on it
+- Click Single Contribution
+- You should see Apple Pay
+
+You can make a payment in this test mode and your card will not be charged, don’t worry!
+
+
