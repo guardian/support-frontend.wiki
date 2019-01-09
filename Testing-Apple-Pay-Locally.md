@@ -14,7 +14,7 @@
 - Disable CORs in the browser (Develop -> Disable Cross-Origin Restrictions)
 - In another window go to  https://dashboard.stripe.com
 - Make sure you select the correct account in the account selector in the top left of the screen
-- Go to Payments -> Apple Pay
+- Go to `Payments` -> `Apple Pay`
 - Click `+ Add new domain`
 - Add the ngrok domain the site is hosted on (<ngrok generated string>.ngrok.io)
 - Go back to your tab with your local version of support frontend hosted on it
