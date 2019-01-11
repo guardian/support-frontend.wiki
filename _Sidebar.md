@@ -11,6 +11,7 @@
   + [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
   + [Turning switches on and off](https://github.com/guardian/support-frontend/wiki/Turning-switches-on-and-off)
   + [Testing Apple Pay locally](https://github.com/guardian/support-frontend/wiki/Testing-Apple-Pay-Locally)
+  + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 - Clientside Architecture
   + [Overview](https://github.com/guardian/support-frontend/wiki/Clientside-Overview)
@@ -24,4 +25,5 @@
 - Reference
   + [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
   + [Supported Browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
+
 
