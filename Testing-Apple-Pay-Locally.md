@@ -2,7 +2,7 @@
 
 - Access to dashboard.stripe.com for the contributions account(s)
 - Safari on Mac running macOS Sierra or later.
-- An iPhone (not an iPad; Safari doesn't support them yet) with a card in its Wallet paired to your Mac with Handoff, or a Mac with TouchID. Instructions can be found on [Apple's Support website](https://support.apple.com/en-us/HT204681).  If you don't have apple pay yourself, see [this document](https://docs.google.com/document/d/1Z2zC8kxastRbtRTJ-oGlmgpH84XhClE4wo3G8Pd9xVo/edit?usp=sharing) for information about the test phone
+- An iPhone (not an iPad; Safari doesn't support them yet) with a card in its Wallet paired to your Mac with Handoff, or a Mac with TouchID. Instructions on how to set this up can be found on [Apple's Support website](https://support.apple.com/en-us/HT204681).  If you don't have an iPhone with apple pay enabled yourself, see [this document](https://docs.google.com/document/d/1Z2zC8kxastRbtRTJ-oGlmgpH84XhClE4wo3G8Pd9xVo/edit?usp=sharing) for information about the test phone
 
 ## Steps
 
