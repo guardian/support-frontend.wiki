@@ -58,3 +58,10 @@ nginx: [emerg] bind() to 0.0.0.0:8080 failed (48: Address already in use)
 ```
 
 This means nginx is **already running**.
+
+### Is support-frontend the first Guardian app you are running locally?
+You can try the following steps if you run into trouble.
+
+* We have a convention of keeping config for Guardian apps in the `/etc/gu` directory. Make sure you have that directory and that you can write config to it. 
+* If you're on a mac, we recommend OpenJDK and the setup script currently just points you to https://adoptopenjdk.net, so try going there and installing the JDK before running `setup.sh` because for example, the script code to setup sbt relies on the JDK being installed. 
+* `setup.sh` is meant to install [homebrew](https://brew.sh/) and then use it to install some dependencies. If you have run `setup.sh` and then entering `brew -v` at the command prompt just gives you `brew: command not found`, you might try doing the homebrew install step manually (see the homebrew link above for homebrew installation info)
