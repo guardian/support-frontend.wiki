@@ -14,10 +14,11 @@ We recommend [installing nvm](https://github.com/creationix/nvm#installation) to
 
 ### Update your hosts file
 
-Add the following local development domain to your hosts file in `/etc/hosts`:
+Add the following local development domains to your hosts file in `/etc/hosts`:
 
 ```
 127.0.0.1   support.thegulocal.com
+127.0.0.1   support-ui.thegulocal.com
 ```
 
 ## Config
