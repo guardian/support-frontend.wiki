@@ -1,4 +1,4 @@
-We use [Storybook](https://storybook.js.org) as a UI library and Ui dev environment. You can refer to Storybook to find UI components that are already in use in the project and you can potentially use yourself, rather than building them again. If you are building a new UI component, Storybook is a great way to build it in isolation and later on display it for the next developer to find. Think of it like test-driven development but for UI!
+We use [Storybook](https://storybook.js.org) as a UI library and UI dev environment. You can refer to Storybook to find UI components that are already in use in the project and you can potentially use yourself, rather than building them again. If you are building a new UI component, Storybook is a great way to build it in isolation and later on display it for the next developer to find. Think of it like test-driven development but for UI!
 
 ## Browsing components
 The library is automatically deployed from the `master` branch at [https://support-ui.gutools.co.uk](https://support-ui.gutools.co.uk). 
