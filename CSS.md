@@ -6,7 +6,16 @@ There are three types of CSS files in this project:
 - **Component stylesheets** - There's one of these per component; they live next to the component's `.jsx` file and share the same name.
 - **gu-sass stylesheets** - These contain CSS generic to the entire site, e.g. accessibility, colour palette, fonts. Ideally these consist of function and mixins, to be used in either of the other types of stylesheets described above.
 
-To add a new stylesheet to the project simply create the file and then import it into the relevant page stylesheets. 
+To add a new stylesheet to the project simply create the file and then `import` it into your page or component. Webpack will resolve this and add it to a CSS file named after your bundle's entry point.
+
+**Example**
+
+```es6
+📄 myComponent.jsx
+
+import React from 'react';
+import './myComponent.scss'; /*looks weird at first*/
+```
 
 ## Coding conventions
 
