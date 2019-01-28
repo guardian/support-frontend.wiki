@@ -5,6 +5,7 @@ To run `support-frontend` in DEV:
 1. Run `setup.sh` from the project root to install dependencies
 1. Run `fetch-config.sh` from the project root to fetch config
 1. Run `devrun.sh` from the project root to run the Play and webpack proxy servers
+1. Update your hosts file (see below)
 1. Open [https://support.thegulocal.com](https://support.thegulocal.com) in your browser to view the site
 
 ## Setup
@@ -13,13 +14,28 @@ We recommend [installing nvm](https://github.com/creationix/nvm#installation) to
 `support-frontend` has a number of dependencies, such as java8, sbt, node, nginx. These can all be installed by running `setup.sh` from the project root. 
 
 ### Update your hosts file
-
 Add the following local development domains to your hosts file in `/etc/hosts`:
 
 ```
 127.0.0.1   support.thegulocal.com
 127.0.0.1   support-ui.thegulocal.com
 ```
+
+### Is support-frontend the first Guardian app you are running locally?
+You can try the following steps if you run into trouble.
+
+* We have a convention of keeping config for Guardian apps in the `/etc/gu` directory. Make sure you have that directory and that you can write config to it. 
+* If `support.thegulocal.com` doesn't load anything you might need to add the following line inside `/usr/local/etc/nginx/nginx.conf`:
+  ```
+  http {
+      include sites-enabled/*;
+      ...
+  }
+  ```
+* If `setup.sh` stops abruptly telling you about a node version, try running `nvm install` to install the version of node `support-frontend` uses, then run `setup.sh` again.
+* Try creating the `/usr/local/etc/nginx/sites-enabled` directory manually if it doesn't exist. The error for the directory not existing may say "you don't have permission" too.
+* If you're on a mac, we recommend OpenJDK and the setup script currently just points you to https://adoptopenjdk.net, so try going there and installing the JDK before running `setup.sh` because for example, the script code to setup sbt relies on the JDK being installed. 
+* `setup.sh` is meant to install [homebrew](https://brew.sh/) and then use it to install some dependencies. If you have run `setup.sh` and then entering `brew -v` at the command prompt just gives you `brew: command not found`, you might try doing the homebrew install step manually (see the homebrew link above for homebrew installation info)
 
 ## Config
 This project uses shared config from the [support-config](https://github.com/guardian/support-config) library, as well as pulling in private config from S3.
@@ -59,10 +75,3 @@ nginx: [emerg] bind() to 0.0.0.0:8080 failed (48: Address already in use)
 ```
 
 This means nginx is **already running**.
-
-### Is support-frontend the first Guardian app you are running locally?
-You can try the following steps if you run into trouble.
-
-* We have a convention of keeping config for Guardian apps in the `/etc/gu` directory. Make sure you have that directory and that you can write config to it. 
-* If you're on a mac, we recommend OpenJDK and the setup script currently just points you to https://adoptopenjdk.net, so try going there and installing the JDK before running `setup.sh` because for example, the script code to setup sbt relies on the JDK being installed. 
-* `setup.sh` is meant to install [homebrew](https://brew.sh/) and then use it to install some dependencies. If you have run `setup.sh` and then entering `brew -v` at the command prompt just gives you `brew: command not found`, you might try doing the homebrew install step manually (see the homebrew link above for homebrew installation info)
