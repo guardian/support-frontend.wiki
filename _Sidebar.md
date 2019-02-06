@@ -1,6 +1,7 @@
 #### 🙋‍♀️ General Information
   + [Install](https://github.com/guardian/support-frontend/wiki/Install)
   + [Setting up IntelliJ](https://github.com/guardian/support-frontend/wiki/Setting-up-IntelliJ)
+  + [Setting up VS Code](https://github.com/guardian/support-frontend/wiki/Setting-up-VS-Code)
   + [Tech stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
   + [Turning switches on and off](https://github.com/guardian/support-frontend/wiki/Turning-switches-on-and-off)
   + [Testing Apple Pay locally](https://github.com/guardian/support-frontend/wiki/Testing-Apple-Pay-Locally)
