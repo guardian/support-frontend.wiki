@@ -3,7 +3,7 @@
   + [Setting up IntelliJ](https://github.com/guardian/support-frontend/wiki/Setting-up-IntelliJ)
   + [Setting up VS Code](https://github.com/guardian/support-frontend/wiki/Setting-up-VS-Code)
   + [Tech stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
-  + [Turning switches on and off](https://github.com/guardian/support-frontend/wiki/Turning-switches-on-and-off)
+  + [Switchboard](https://github.com/guardian/support-frontend/wiki/Switchboard)
   + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 
