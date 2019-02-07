@@ -4,7 +4,6 @@
   + [Setting up VS Code](https://github.com/guardian/support-frontend/wiki/Setting-up-VS-Code)
   + [Tech stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
   + [Turning switches on and off](https://github.com/guardian/support-frontend/wiki/Turning-switches-on-and-off)
-  + [Testing Apple Pay locally](https://github.com/guardian/support-frontend/wiki/Testing-Apple-Pay-Locally)
   + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 
@@ -21,6 +20,7 @@
   + [Post deployment testing](https://github.com/guardian/support-frontend/wiki/Post-Deployment-Testing)
   + [Code testing and validation](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation)
   + [Visual testing](https://github.com/guardian/support-frontend/wiki/Visual-Testing)
+  + [Testing Apple Pay locally](https://github.com/guardian/support-frontend/wiki/Testing-Apple-Pay-Locally)
 
 #### 📊 AB Testing
   + [AB Testing with Google Optimize](https://github.com/guardian/support-frontend/wiki/AB-Testing-with-google-optimize)
@@ -35,3 +35,4 @@
 #### 📚 Reference
   + [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
   + [Supported browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
+  + [Contributions Internationalisation](https://github.com/guardian/support-frontend/wiki/Contributions-Internationalisation)
