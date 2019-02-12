@@ -34,18 +34,21 @@ stories.add('With an inline link', () => (
 
 There's no hard rule about what goes in a story. You might want to see all you states at once or you might want to isolate them. Both are valid uses and it is encouraged that you do what you feel works best for showcasing a particular component.
 
-As a final step, add your stories to `/.storybook/config.js`
+As a final step, add your stories to `/stories/_index.js`
 
 ```es6
-import { configure } from '@storybook/react';
+/* eslint-disable global-require */
 
-function loadStories() {
-  require('../stories/other.jsx');
-  require('../stories/existing.jsx');
-  require('../stories/stories.jsx');
-  require('../stories/tabs.jsx'); /*place it whenever you want it to show on the menu*/
-}
-configure(loadStories, module);
+module.exports = () => {
+  require('stylesheets/skeleton/skeleton.scss');
+  require('./button.jsx');
+  require('./dialog.jsx');
+  require('./form.jsx');
+  require('./header.jsx');
+  require('./list.jsx');
+  require('./hero.jsx');
+  require('./tabs.jsx');  /*place it whenever you want it to show on the menu*/
+};
 ```
 
 And that's it! Reload `https://support-ui.thegulocal.com` and you should see them appear.
