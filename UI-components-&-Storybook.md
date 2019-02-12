@@ -54,3 +54,52 @@ module.exports = () => {
 And that's it! Reload `https://support-ui.thegulocal.com` and you should see them appear.
 
 Once you have written your stories you can continue to build your component inline in the page it'll be displayed or you can develop it in the Storybook UI itself. It has hot module reload and is blazing fast as it's not bringing along any code it doesn't need.
+
+## Tips 'n' tricks
+
+### Center alignment
+You can use the `withCenterAlignment` decorator to make a component float in the middle of the story rather than to the top left
+
+### Knobs
+You can use [knobs](https://www.npmjs.com/package/@storybook/addon-knobs) to allow your component's props to be tweaked in storybook itself. It makes for amazing party demos.
+
+### Using state
+Some components need some external mutable state to work, like controlled inputs or dialogs. In the actual site we'd use a redux store for this, but in storybook there's a `WithState` component that you can use to turn state into props just like this:
+
+```jsx
+<WithState
+  initialState={{
+    value: 'lemon'
+  }}
+>
+  {(state, setState) => (
+    <InputWithLabel 
+      label='What is your favourite fruit'
+      value={state.value} 
+      onChange={ev => setState({value: ev.target.value})}
+    />
+  )}
+</WithState>
+```
+
+### Using refs
+Should you need refs, you can also use `WithState` for that
+
+```jsx
+<WithState
+  initialState={{
+    value: 'lemon'
+  }}
+  refs={[null]}
+>
+  {(state, setState, refs) => (
+    <InputWithLabel 
+      label='What is your favourite fruit'
+      value={state.value} 
+      onChange={ev => setState({value: ev.target.value})}
+      getRef={(r) => { refs[0] = r; }}
+      onBlur={() => { refs[0].current.submit() }}
+    />
+  )}
+</WithState>
+```
