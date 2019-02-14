@@ -32,25 +32,27 @@ Our client-side code sits in `assets` folder and is organised in the following w
 Each page is a folder inside the `pages/` directory. These folders are typically structured as seen in the following example for regular contributions:
 
 ```
-components/                             <- React components specific to this page
-helpers/                                <- helper modules specific to this page
-regularContributions.jsx                <- the entry point for the page
-regularContributions.scss               <- styles specific to the page
-regularContributionsActions.js          <- Redux actions
-regularContributionsReducers.js         <- Redux reducer
+components/                             👈 react components specific to this page
+helpers/                                👈 helper modules specific to this page
+regularContributions.jsx                👈 the entry point for the page
+regularContributions.scss               👈 styles specific to the page
+regularContributionsActions.js          👈 Redux actions
+regularContributionsReducers.js         👈 Redux reducer
 ```
 
-The `.jsx` file is the entry point for the page's JavaScript. The `.scss` file is the entry point for the page's styles, importing component stylesheets and overriding where necessary, and applying page-specific styles. For more information see [CSS](https://github.com/guardian/support-frontend/wiki/CSS).
+The `.jsx` file is the entry point for the page's JavaScript. The `.scss` file is the entry point for applying page-specific styles. For more information see [CSS](https://github.com/guardian/support-frontend/wiki/CSS).
 
 ### Components
 
-These contain both the JavaScript (`.jsx`) and the SASS (`.scss`) code for the component. For example, for the `CtaLink` component:
+These contain both the JavaScript (`.jsx`) and the SASS (`.scss`) code for the component. For example, for the `Text` component:
 
 ```
-ctaLink/
-    ctaLink.jsx
-    ctaLink.scss
+text/
+    text.jsx
+    text.scss
 ```
+
+Some components may be composed of a set of children that for layout reasons makes more sense to export as children than to define through props, when that is the case (like with `Text`) you can use named exports from the same component.
 
 Some components come with actions and reducers, that can optionally be used to manage their state. For more information see [scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Clientside-Architecture#scoped-actions-and-reducers). An example of this can be seen for `ContributionSelection`:
 
@@ -77,7 +79,7 @@ gu-sass/
     typography.scss                   👈 font mixins and definitions
 ```
 
-Each entry point calls `skeleton` once, which contains the foundational CSS rules for things like a11y and resets.
+Each entry point should import `skeleton` once, which contains the foundational CSS rules for things like a11y and resets.
 
 ```
 skeleton/
