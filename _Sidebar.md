@@ -27,11 +27,6 @@
   + [Client-side AB testing](https://github.com/guardian/support-frontend/wiki/Client-side-AB-Testing)
   + [Server-side AB testing](https://github.com/guardian/support-frontend/wiki/Server-side-AB-testing)
 
-#### 1️⃣ Quickstarts
-  + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
-  + [Container component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Container-Component)
-  + [Adding a new route](https://github.com/guardian/support-frontend/wiki/Quickstart:-Adding-a-new-route)
-
 #### 📚 Other Reference
   + [Switchboard](https://github.com/guardian/support-frontend/wiki/Switchboard)
   + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
@@ -39,3 +34,8 @@
   + [Tech stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
   + [Supported browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
   + [Contributions Internationalisation](https://github.com/guardian/support-frontend/wiki/Contributions-Internationalisation)
+
+#### 1️⃣ Quickstarts
+  + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
+  + [Container component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Container-Component)
+  + [Adding a new route](https://github.com/guardian/support-frontend/wiki/Quickstart:-Adding-a-new-route)
