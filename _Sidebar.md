@@ -7,13 +7,12 @@
   + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 
-#### 💻 Client-side Architecture
+#### 💻 Client-side 101
   + [Overview](https://github.com/guardian/support-frontend/wiki/Clientside-Overview)
   + [UI components & Storybook](https://github.com/guardian/support-frontend/wiki/UI-components-&-Storybook)
-  + [Concepts](https://github.com/guardian/support-frontend/wiki/Clientside-Concepts)
   + [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
-  + [Tips and tricks](https://github.com/guardian/support-frontend/wiki/Clientside-Tips-and-Tricks)
   + [Tooling](https://github.com/guardian/support-frontend/wiki/Clientside-Tooling)
+  + [Concepts](https://github.com/guardian/support-frontend/wiki/Clientside-Concepts)
 
 #### 🎛 Deployment & Testing
   + [CI build process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
@@ -32,7 +31,8 @@
   + [Container component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Container-Component)
   + [Adding a new route](https://github.com/guardian/support-frontend/wiki/Quickstart:-Adding-a-new-route)
 
-#### 📚 Reference
+#### 📚 Other Reference
+  + [Scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Scoped-Actions-and-Reducers)
   + [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
   + [Supported browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
   + [Contributions Internationalisation](https://github.com/guardian/support-frontend/wiki/Contributions-Internationalisation)
