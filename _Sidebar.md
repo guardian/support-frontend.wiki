@@ -2,17 +2,18 @@
   + [Install](https://github.com/guardian/support-frontend/wiki/Install)
   + [Setting up IntelliJ](https://github.com/guardian/support-frontend/wiki/Setting-up-IntelliJ)
   + [Setting up VS Code](https://github.com/guardian/support-frontend/wiki/Setting-up-VS-Code)
-  + [Tech stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
-  + [Switchboard](https://github.com/guardian/support-frontend/wiki/Switchboard)
-  + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 
 #### 💻 Client-side 101
   + [Overview](https://github.com/guardian/support-frontend/wiki/Clientside-Overview)
-  + [UI components & Storybook](https://github.com/guardian/support-frontend/wiki/UI-components-&-Storybook)
+  + [Components & Storybook](https://github.com/guardian/support-frontend/wiki/UI-components-&-Storybook)
   + [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
   + [Tooling](https://github.com/guardian/support-frontend/wiki/Clientside-Tooling)
-  + [Concepts](https://github.com/guardian/support-frontend/wiki/Clientside-Concepts)
+
+#### 📚 React+Redux
+  + [A simple way to think about JSX syntax](https://github.com/guardian/support-frontend/wiki/A-simple-way-to-think-about-JSX-syntax)
+  + [Presentational and Container Components](https://github.com/guardian/support-frontend/wiki/Presentational-and-Container-Components)
+  + [Scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Scoped-Actions-and-Reducers)
 
 #### 🎛 Deployment & Testing
   + [CI build process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
@@ -32,7 +33,9 @@
   + [Adding a new route](https://github.com/guardian/support-frontend/wiki/Quickstart:-Adding-a-new-route)
 
 #### 📚 Other Reference
-  + [Scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Scoped-Actions-and-Reducers)
+  + [Switchboard](https://github.com/guardian/support-frontend/wiki/Switchboard)
+  + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
   + [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
+  + [Tech stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
   + [Supported browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
   + [Contributions Internationalisation](https://github.com/guardian/support-frontend/wiki/Contributions-Internationalisation)
