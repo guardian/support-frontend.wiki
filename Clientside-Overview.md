@@ -64,16 +64,25 @@ contributionSelection/
 
 ### Stylesheets
 
-Any shared stylesheets live in the `gu-sass` folder. These are mostly SASS functions and mixins for features like fonts, colours and breakpoints, with a few CSS rules for things like a11y and resets.
+SASS functions and mixins for features like fonts, colours and breakpoints live inside `gu-sass`. You will normally import `gu-sass.scss` from all your components to access these. Nothing inside this path should generate any css by itself as it'll get added once per component in development.
 
 ```
 gu-sass/
-    accessibility.scss                <- accessibility helpers
-    breakpoints.scss                  <- defines breakpoints and sets up sass-mq
-    colours.scss                      <- defines the colour palette
-    helpers.scss                      <- general-purpose helper functions
-    layout.scss                       <- margins, spacing, etc.
-    reset-src.scss                    <- resets browser stylesheets
-    typography.scss                   <- font mixins and definitions
-    webfonts.scss                     <- lightly tweaked guss webfonts
+    gu-sass.scss                      👈 import this!
+    breakpoints.scss                  👈 defines breakpoints and sets up sass-mq
+    colours.json                      👈 exposes the colour palette interoperably
+    colours.scss                      👈 export gu-colour() to wrap colours.json
+    helpers.scss                      👈 general-purpose helper functions
+    layout.scss                       👈 margins, spacing, etc.
+    typography.scss                   👈 font mixins and definitions
+```
+
+Each entry point calls `skeleton` once, which contains the foundational CSS rules for things like a11y and resets.
+
+```
+skeleton/
+    skeleton.scss                     👈 import this once!
+    html.scss                         👈 basic body, link, a11y classes
+    reset-src.scss                    👈 resets browser stylesheets
+    webfonts.scss                     👈 lightly tweaked guss-webfonts
 ```
