@@ -1,25 +1,3 @@
-## Contents
-
-- [A Simple Way To Think About JSX Syntax](#a-simple-way-to-think-about-jsx-syntax)
-- [Presentational and Container Components](#presentational-and-container-components)
-
-## A Simple Way To Think About JSX Syntax
-
-JSX is syntactic sugar for making function calls:
-
-```jsx
-function Hello(props: { className: string, name: string }) {
-  return <p className={props.className}>{props.name}</p>;
-}
-
-const GreetBob = <Hello className="hello-bob" name="bob" />;
-const GreetJane = Hello({ className: "hello-jane", name: "jane" });
-```
-
-The two ways of calling the `Hello` component here should produce the same output (with different names of course). In fact JSX is just syntactic sugar for `React.createElement`, as described in the [React docs](https://reactjs.org/docs/react-api.html#creating-react-elements). Babel transforms JSX into these React API calls as part of the build process.
-
-## Presentational and Container Components
-
 A common pattern in both the vanilla React and the Redux communities is to divide your code into Presentational and Container components. There are good descriptions of how this works in the [Redux docs](https://redux.js.org/basics/usage-with-react#presentational-and-container-components) (the table at the top gives a helpful breakdown), and in [this article](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0) by Dan Abramov.
 
 An example of this can be seen with the shared `ContributionSelection` presentational component, which is wrapped at the page level in `ContributionSelectionContainer` to pass through the Redux state. This way the presentational component can be used anywhere on the site without specific knowledge of a page's state. It can also be used multiple times on the same page when used with scoped actions and reducers, as described below.
