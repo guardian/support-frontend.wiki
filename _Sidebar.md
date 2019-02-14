@@ -4,13 +4,13 @@
   + [Setting up VS Code](https://github.com/guardian/support-frontend/wiki/Setting-up-VS-Code)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
 
-#### 💻 Client-side 101
+#### 🎨 Client-side 101
   + [Overview](https://github.com/guardian/support-frontend/wiki/Clientside-Overview)
   + [Components & Storybook](https://github.com/guardian/support-frontend/wiki/UI-components-&-Storybook)
   + [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
   + [Tooling](https://github.com/guardian/support-frontend/wiki/Clientside-Tooling)
 
-#### 📚 React+Redux
+#### ⚛️ React+Redux
   + [A simple way to think about JSX syntax](https://github.com/guardian/support-frontend/wiki/A-simple-way-to-think-about-JSX-syntax)
   + [Presentational and Container Components](https://github.com/guardian/support-frontend/wiki/Presentational-and-Container-Components)
   + [Scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Scoped-Actions-and-Reducers)
