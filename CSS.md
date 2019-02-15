@@ -132,17 +132,15 @@ As an example consider the following CSS for a shared component called `DoubleHe
 
 ```scss
 .component-double-heading {
-  font-size: 28px;
-  line-height: 32px;
+  color: gu-colour(brightness-7);
 }
 
 .component-double-heading__heading {
   @include gu-fontset-headline;
-  color: gu-colour(brightness-7);
 }
 
 .component-double-heading__subheading {
-  color: gu-colour(brightness-7);
+  color: gu-colour(brightness-20);
   @include gu-fontset-body-sans;
   @include mq($from: phablet) {
     text-transform: uppercase;
