@@ -28,7 +28,7 @@ Currently in `support-frontend` there are two types of components.
 
 ### Use layout constants & fontsets
 
-Inside `gu-sass/layout.scss` you'll find shared variables for sizing and spacing. You should be able to derive most metrics from these. This lets the nerxt developer understand where a number is coming from and what it aligns to:
+Inside `gu-sass/layout.scss` you'll find shared variables for sizing and spacing. You should be able to derive most metrics from these. This lets the next person understand where a number is coming from and what it aligns to:
 ```scss
 //🙀 bad
 .component-button {
