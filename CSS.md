@@ -28,7 +28,7 @@ Currently in `support-frontend` there are two types of components.
 
 ### Use layout constants & fontsets
 
-Inside `gu-sass/layout.scss` you'll find shared variables for sizing and spacing. You should be able to derive most metrics from these. This lets the next person understand where a number is coming from and what it aligns to:
+Inside `gu-sass/layout.scss` [here](https://github.com/guardian/support-frontend/blob/master/assets/stylesheets/gu-sass/layout.scss) you'll find shared variables for sizing and spacing. You should be able to derive most metrics from these. This lets the next person understand where a number is coming from and what it aligns to:
 ```scss
 //🙀 bad
 .component-button {
@@ -41,7 +41,7 @@ Inside `gu-sass/layout.scss` you'll find shared variables for sizing and spacing
 }
 ```
 
-In the same manner, `gu-sass/typography.scss` contains several mixins for fonts based on their ise (body, headline, info). Always prefer these to rolling your own. If a design contains a font combo that's very similar to an existing fontset but not quite, consult about reusing the same fontset rather than overriding it. 
+In the same manner, `gu-sass/typography.scss` [contains](https://github.com/guardian/support-frontend/blob/master/assets/stylesheets/gu-sass/typography.scss) several mixins for fonts based on their ise (body, headline, info). Always prefer these to rolling your own. If a design contains a font combo that's very similar to an existing fontset but not quite, consult about reusing the same fontset rather than overriding it. 
 
 ```scss
 //🙀 bad
