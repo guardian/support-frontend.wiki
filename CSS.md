@@ -140,8 +140,8 @@ As an example consider the following CSS for a shared component called `DoubleHe
 }
 
 .component-double-heading__subheading {
-  color: gu-colour(brightness-20);
   @include gu-fontset-body-sans;
+  color: gu-colour(brightness-20);
   @include mq($from: phablet) {
     text-transform: uppercase;
   }
