@@ -85,7 +85,7 @@ h2 {
 
 Nesting should be avoided. The only case where it is justified is inside a CSS file of a page, where we nest the entire style of a page inside the page's id to avoid conflicts with other pages' rules.
 
-```
+```scss
 //🙀 bad
 .component-button {
   background: gu-colour(highlight-main);
