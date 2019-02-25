@@ -11,7 +11,6 @@
   + [Tooling](https://github.com/guardian/support-frontend/wiki/Clientside-Tooling)
 
 #### ⚛️ React+Redux
-  + [A simple way to think about JSX syntax](https://github.com/guardian/support-frontend/wiki/A-simple-way-to-think-about-JSX-syntax)
   + [Presentational and Container Components](https://github.com/guardian/support-frontend/wiki/Presentational-and-Container-Components)
   + [Scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Scoped-Actions-and-Reducers)
 
