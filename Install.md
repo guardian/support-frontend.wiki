@@ -8,8 +8,6 @@ To run `support-frontend` in DEV:
 1. Update your hosts file (see below)
 1. Open [https://support.thegulocal.com](https://support.thegulocal.com) in your browser to view the site
 
-Problems? e.g. `error Command failed with exit code 127.`, run `yarn install` from `support-frontend\support-frontend`
-
 ## Setup
 We recommend [installing nvm](https://github.com/creationix/nvm#installation) to easily switch between versions of node.
 
