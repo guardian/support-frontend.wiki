@@ -25,7 +25,8 @@ Add the following local development domains to your hosts file in `/etc/hosts`:
 You can try the following steps if you run into trouble.
 
 * We have a convention of keeping config for Guardian apps in the `/etc/gu` directory. Make sure you have that directory and that you can write config to it. 
-* If `support.thegulocal.com` doesn't load anything you might need to add the following line inside `/usr/local/etc/nginx/nginx.conf`:
+* If `support.thegulocal.com` doesn't load anything you might need to add the following line inside followed by restarting nginx ((sudo may be necessary) `nginx -s stop` then `nginx`)
+ `/usr/local/etc/nginx/nginx.conf`:
   ```
   http {
       include sites-enabled/*;
