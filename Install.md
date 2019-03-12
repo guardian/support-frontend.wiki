@@ -55,7 +55,7 @@ In local development, the base app server has two layers of proxy sitting on top
 
 You need all 3 of these running to have a working development environment, **which you access in your browser at https://support.thegulocal.com/uk**.
 
-This can be done by running `devrun.sh` from the project root.
+This can be done by running `devrun.sh` from `support-frontend\support-frontend` to run the Play and webpack proxy servers
 
 ## Troubleshooting
 ### NGINX error messages
