@@ -33,8 +33,7 @@ You can try the following steps if you run into trouble.
       ...
   }
   ```
-then restart nginx (sudo may be necessary): `nginx -s stop` and `nginx`
-
+* restart nginx (sudo may be necessary): `nginx -s stop` and `nginx`
 * If `setup.sh` stops abruptly telling you about a node version, try running `nvm install` to install the version of node `support-frontend` uses, then run `setup.sh` again.
 * Try creating the `/usr/local/etc/nginx/sites-enabled` directory manually if it doesn't exist. The error for the directory not existing may say "you don't have permission" too.
 * If you're on a mac, we recommend OpenJDK and the setup script currently just points you to https://adoptopenjdk.net, so try going there and installing the JDK before running `setup.sh` because for example, the script code to setup sbt relies on the JDK being installed. 
