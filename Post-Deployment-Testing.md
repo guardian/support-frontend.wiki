@@ -18,6 +18,6 @@ In order to catch bugs quickly, we automatically run tests against the [producti
 
 ## Requesting access to BrowserStack
 
-We use a separate BrowserStack account for automated test runs. 
+We use a separate BrowserStack account for automated testing. Although we use a machine user (Guardian CI) to actually run the tests, you can request basic access which allows you to watch recordings of the tests (useful for debugging).
 
 Ask someone in _Digital/Reader Revenue_ to grant you access.
