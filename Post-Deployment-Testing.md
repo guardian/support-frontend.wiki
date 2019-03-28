@@ -20,4 +20,4 @@ In order to catch bugs quickly, we automatically run tests against the [producti
 
 We use a separate BrowserStack account for automated test runs. 
 
-Ask someone in _Digital/Reader Revenue Developers_ to grant you access.
+Ask someone in _Digital/Reader Revenue_ to grant you access.
