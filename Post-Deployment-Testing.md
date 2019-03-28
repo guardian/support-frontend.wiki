@@ -20,4 +20,4 @@ In order to catch bugs quickly, we automatically run tests against the [producti
 
 Although we use a machine user (Guardian CI) to actually run the tests, you can request basic access which allows you to watch screen recordings (useful for debugging). 
 
-Note that we use a separate BrowserStack account for automated testing (i.e. you will need a different login for this account even if you already have one for manual cross-browser testing). Ask someone in _Digital/Reader Revenue_ to grant you access.
+Note that we use a separate BrowserStack account for automated testing (i.e. unfortunately you will need a different login for this account even if you already use BrowserStack for manual cross browser testing). Ask someone in _Digital/Reader Revenue_ to grant you access.
