@@ -13,6 +13,7 @@
 #### ⚛️ React+Redux
   + [Presentational and Container Components](https://github.com/guardian/support-frontend/wiki/Presentational-and-Container-Components)
   + [Scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Scoped-Actions-and-Reducers)
+  + [Server Side Rendering]()
 
 #### 🎛 Deployment & Testing
   + [CI build process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
