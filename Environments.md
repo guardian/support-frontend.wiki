@@ -1,4 +1,4 @@
-| Support |   Is test user?   | Stripe | PayPal NVP | Support Workers | Zuora | Payment API |
+| Support Frontend |   Is test user?   | Stripe | PayPal NVP | Support Workers | Zuora | Payment API |
 |:-------:|:-----------------:|:------:|:------:|:---------------:|:-----:|:-----:|
 |   `Dev`   |        `true`       |   `Dev`  | `Dev`    |       `Code`      | `UAT`   |       `Code`      |
 |   `Dev`   |       `false`       |   `Dev`  | `Dev`    |       `Code`      | `Dev`   |       `Code`      |
