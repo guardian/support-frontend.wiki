@@ -20,7 +20,12 @@ Check out the photo wall to get a good idea of who's who in the department.
 
 **Request additional equipment**: We understand that everyone has different ways of working. So if you need an additional monitor, mouse, keyboard or whatever please email your request to 34444@theguardian.com and copy in your line manager.
 
-
+**Logging in**: If you find you can't access some pages that require authentication, do the following
+* Open a new browser window and go to `m.code.dev-theguardian.com`
+* Log in to your account
+* Open dev tools and go to the Application tab
+* Find the property `SC_GU_U` and copy the value in the next column
+* Return to your support page, open dev tools, go to the Application tab, and create a new property called SC_GU_U and paste in the value that you copied from code.
 
 ## Repos
 * [Support-frontend](https://github.com/guardian/support-frontend) 
