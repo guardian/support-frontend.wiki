@@ -23,9 +23,10 @@ Check out the photo wall to get a good idea of who's who in the department.
 **Logging in**: If you find you can't access some pages that require authentication, do the following
 * Open a new browser window and go to `m.code.dev-theguardian.com`
 * Log in to your account
-* Open dev tools and go to the Application tab
+* Open dev tools and go to the Application tab, click on 'Cookies' and select the url that includes 'code'
 * Find the property `SC_GU_U` and copy the value in the next column
-* Return to your support page, open dev tools, go to the Application tab, and create a new property called SC_GU_U and paste in the value that you copied from code.
+* Return to your support page, open dev tools, go to the Application tab, select 'Cookies' and make sure to select the url with 'support' in it
+* Scroll to the bottom of the list and create a new property called `SC_GU_U` and paste in the value that you copied from code.
 
 ## Repos
 * [Support-frontend](https://github.com/guardian/support-frontend) 
