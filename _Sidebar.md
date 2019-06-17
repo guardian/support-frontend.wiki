@@ -21,7 +21,7 @@
   + [Code testing and validation](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation)
   + [Visual testing](https://github.com/guardian/support-frontend/wiki/Visual-Testing)
   + [Testing Apple Pay locally](https://github.com/guardian/support-frontend/wiki/Testing-Apple-Pay-Locally)
-  + [Test Users](https://github.com/guardian/support-frontend/wiki/Testusers)
+  + [Test Users](https://github.com/guardian/support-frontend/wiki/Test-users)
 
 #### 📊 AB Testing
   + [AB Testing with Google Optimize](https://github.com/guardian/support-frontend/wiki/AB-Testing-with-google-optimize)
