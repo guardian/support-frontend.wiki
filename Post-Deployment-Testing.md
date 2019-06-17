@@ -16,6 +16,11 @@ In order to catch bugs quickly, we automatically run tests against the [producti
 4. The [build status](https://developer.github.com/v3/repos/statuses/) is automatically posted back to GitHub (by Travis).
 5. Prout reads the build status, and adds labels and comments to the PR.
 
+## Running tests locally
+You can run the Selenium tests on your local machine to check that your changes haven't broken anything
+* Ensure that you have support-frontend and identity-frontend running locally with fresh Janus credentials
+* Run SBT and use the command `selenium:test` or to run a single test suite use `testOnly` eg. `selenium:testOnly *CheckoutsSpec`
+
 ## Requesting access to BrowserStack
 
 Although we use a machine user (Guardian CI) to actually run the tests, you can request basic access which allows you to watch screen recordings (useful for debugging). 
