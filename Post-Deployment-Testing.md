@@ -20,6 +20,7 @@ In order to catch bugs quickly, we automatically run tests against the [producti
 You can run the Selenium tests on your local machine to check that your changes haven't broken anything
 * Ensure that you have support-frontend and identity-frontend running locally with fresh Janus credentials
 * Run SBT and use the command `selenium:test` or to run a single test suite use `testOnly` eg. `selenium:testOnly *CheckoutsSpec`
+* In order to run tests, you need to run identity frontend locally or configure `DEV.public.conf` so `identity.webapp.url` points to `"https://profile.theguardian.com"` or `"https://profile.code.dev-theguardian.com"`
 
 ## Requesting access to BrowserStack
 
