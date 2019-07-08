@@ -4,7 +4,7 @@ VS Code can do inline `flow` and `eslint` checks and it's the bees knees and it'
 
 
 ## Extensions
-Get `eslint` and `flow language support` from the extension marketplace
+Get `eslint`, `flow language support` and `jump to alias file` from the extension marketplace.
 
 
 ## Configuration
