@@ -8,7 +8,7 @@ Get `eslint`, `flow language support` and `jump to alias file` from the extensio
 
 
 ## Configuration
-Use this `workspace.json` file to get eslint and flow type checking as you save, while preventing VS Code from auto formatting code wrongly.
+Use this in your workspace `settings.json` file to get eslint and flow type checking as you save, while preventing VS Code from auto formatting code wrongly.
 
 ```jsx
 {
