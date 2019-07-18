@@ -5,21 +5,12 @@ To run `support-frontend` in DEV:
 1. Run `setup.sh` from `support-frontend/support-frontend` to install dependencies
 1. Run `fetch-config.sh` from `support-frontend/support-frontend` to fetch config
 1. Run `devrun.sh` from `support-frontend/support-frontend` to run the Play and webpack proxy servers
-1. Update your hosts file (see below)
 1. Open [https://support.thegulocal.com](https://support.thegulocal.com) in your browser to view the site
 
 ## Setup
 We recommend [installing nvm](https://github.com/creationix/nvm#installation) to easily switch between versions of node.
 
 `support-frontend` has a number of dependencies, such as java8, sbt, node, nginx. These can all be installed by running `setup.sh` from the sub-project. 
-
-### Update your hosts file
-Add the following local development domains to your hosts file in `/etc/hosts`:
-
-```
-127.0.0.1   support.thegulocal.com
-127.0.0.1   support-ui.thegulocal.com
-```
 
 ### Is support-frontend the first Guardian app you are running locally?
 You can try the following steps if you run into trouble.
