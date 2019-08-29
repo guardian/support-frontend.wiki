@@ -30,6 +30,7 @@
 
 #### 📚 Other Reference
   + [Switchboard](https://github.com/guardian/support-frontend/wiki/Switchboard)
+  + [How to make a fake contribution](https://github.com/guardian/support-frontend/wiki/Make-a-fake-contribution-from-the-live-page)
   + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
   + [Environments](https://github.com/guardian/support-frontend/wiki/Environments)
   + [Tech stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
