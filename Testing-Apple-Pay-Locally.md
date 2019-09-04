@@ -7,9 +7,10 @@
 ## Steps
 
 - install ngrok (`brew install ngrok`)
-- in support-frontend, run `yarn build-prod` (make sure you are not already running the `support-frontend` javascript
+- in support-frontend/support-frontend, run `yarn build-prod` (make sure you are not already running the `support-frontend` javascript
 - make a cup of tea (it takes a little while!)
-- run `ngrok http 9210`
+- in support-frontend/support-frontend, start the server via `sbt` then `run`
+- in a new tab run `ngrok http 9000`
 -  Go to the `https://<ngrok generated sub domain>.ngrok.io` address in Safari. This is where you will be testing that apple pay works. 
 - Disable CORs in the browser (Develop -> Disable Cross-Origin Restrictions)
 - In another window go to  https://dashboard.stripe.com
