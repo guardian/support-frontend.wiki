@@ -1,4 +1,6 @@
-Support frontend is set up to allow AB testing using [Google Optimize](https://optimize.google.com/optimize/home/#/accounts). The advantages of using Google Optimize are that its [Bayesian analysis model](https://support.google.com/optimize/answer/7405543?hl=en) is very good at finding statistically significant results with low traffic volumes, and also the results dashboard makes it very easy for everyone on the team to see how a test is progressing.
+Support frontend is set up to allow AB testing using [Google Optimize](https://optimize.google.com/optimize/home/#/accounts). 
+
+The advantages of using Google Optimize are that its [Bayesian analysis model](https://support.google.com/optimize/answer/7405543?hl=en) is very good at finding statistically significant results with low traffic volumes, and also the results dashboard makes it very easy for everyone on the team to see how a test is progressing.
 
 All tests on the site whether they use Optimize or not will also be tracked in the data lake to allow for analysis by the Data and Insight team.
 
