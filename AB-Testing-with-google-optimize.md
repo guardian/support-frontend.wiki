@@ -18,15 +18,11 @@ const { digitalPackProductPageTest } = state.common.abParticipations;
 
 if(digitalPackProductPageTest === 'newPage')
 {
-  ... do something with this information
+  // do something with this information
 }
 ```
-5. Run the test
+5. Release your code changes and then start the test in Optimize
 
-## Avoiding problems with the post deploy tests
-Support frontend has a suite of post deployment tests which run every time a new build is deployed to master to make sure that crucial functionality has not been broken. It is possible for AB tests to interfere with these causing test failures which then need to be investigated. 
-
-If you think your test is likely to interfere with the post-deployment tests (ask a team member if you are unsure), you should add an additional targeting rule to your test to exclude any user who has a cookie `_post_deploy_user` with a value of `true`.
 
 ## Monitoring your test
 Once your test is running and receiving data you can check its progress either in the Optimize dashboard or in Google Analytics by creating a custom report which includes the dimensions `Experiment Name` or `Experiment Id` and `Variant`. 
