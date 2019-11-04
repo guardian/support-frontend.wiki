@@ -1,7 +1,7 @@
 # Welcome to the team
 
 **[Reader-revenue](https://github.com/orgs/guardian/teams/reader-revenue/members)** includes: 
-- simple and coherent
+- subscriptions
 - contributions (aka Giraffe)
 - supporter experience. 
 
