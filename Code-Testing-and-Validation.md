@@ -43,6 +43,15 @@ To run the server-side tests use:
 sbt test
 ```
 
+## Integration Tests
+There are a number of integration tests in the project which talk to real services, these are useful for real end to end testing, but slow to run and prone to failures if any of the services are playing up.
+
+These tests are tagged with either an @IntegrationTest annotation at the spec level or an IntegrationTest tag at the individual test level which allows us to run them selectively as follows:
+
+`sbt test` - runs unit tests only and excludes integration tests.
+
+`sbt it:test` - runs all tests including integration tests.
+
 ## End-To-End Tests
 
 We use [Selenium](https://www.seleniumhq.org/) to run end-to-end tests in the browser. These tests typically work their way through the various sign-up flows. To run them, launch *identity-frontend* and *support-frontend* locally and then use:
