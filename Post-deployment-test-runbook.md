@@ -26,7 +26,7 @@ You can then scroll down to see the the very bottom of the page, and see what th
 
 
 
-### 3. Checkk BrowserStack
+### 3. Check BrowserStack
 
 We have **4 tests** for every deployment, and these run on browserstack on Windows 10/Google Chrome.
 
