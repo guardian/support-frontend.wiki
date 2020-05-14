@@ -40,6 +40,7 @@
   + [Supported browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
   + [Contributions Internationalisation](https://github.com/guardian/support-frontend/wiki/Contributions-Internationalisation)
   + [Print fulfilment/delivery](https://github.com/guardian/support-frontend/wiki/Print-fulfilment-delivery)
+  + [Updating the acquisitions model](https://github.com/guardian/support-frontend/wiki/Updating-the-ophan-acquisitions-model)
 
 #### 1️⃣ Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
