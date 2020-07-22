@@ -68,3 +68,13 @@ nginx: [emerg] bind() to 0.0.0.0:8080 failed (48: Address already in use)
 ```
 
 This means nginx is **already running**.
+
+### Node/NPM/Yarn errors
+
+#### When installing
+
+```
+Node Sass could not find a binding for your current environment: [OS version] with Node [Node version]
+```
+
+This can usually be solved by running `npm rebuild node-sass` (although we generally use yarn, there is no yarn equivalent for rebuilding C/C++ bindings for Node). If necessary nuking your node_modules folder with `rm -rf node_modules` and re-running `yarn install` can help.
