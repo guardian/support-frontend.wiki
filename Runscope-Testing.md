@@ -1,0 +1,8 @@
+### What is it?
+We use [Runscope](https://www.runscope.com/radar/9th6cm2pdypq) monitoring to test the availability of the site.
+
+There are currently three tests set up which monitor the subscriptions showcase page, the Digital Subscription product page and the contributions page. These request each of these pages every minute via Fastly and direct to the load balancer and notify if they do not receive a 200 response.
+
+### Notification types
+- Email - Runscope only allows email notifications to people with an account and we have a limited number of accounts available so currently these are set up to email Rupert and then are forwarded to Reader Revenue Dev.
+- Chat notifications - These are set up as described in [this repo](https://github.com/guardian/runscope-lambda-gchat)
