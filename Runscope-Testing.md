@@ -5,4 +5,4 @@ There are currently three tests set up which monitor the subscriptions showcase 
 
 ### Notification types
 - Email - Runscope only allows email notifications to people with an account and we have a limited number of accounts available so currently these are set up to email Rupert and then are forwarded to Reader Revenue Dev.
-- Chat notifications - These are set up as described in [this repo](https://github.com/guardian/runscope-lambda-gchat)
+- Google Chat notifications - These are set up as described in [this repo](https://github.com/guardian/runscope-lambda-gchat)
