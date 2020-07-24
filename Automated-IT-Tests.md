@@ -37,6 +37,12 @@ See original PR https://github.com/guardian/support-frontend/pull/2623
 - metrics are sent to cloudwatch for tests run, and tests failed
 - if tests fail or stop running, an alarm is sent to the reader revenue team.
 
+## Developing the tests
+You can deploy the stack to CODE if you are trying something out.
+The alarms won't be created, so there will be no alerting.
+The tests will run the CODE version of the IT tests, so be sure to deploy support-workers CODE (at least the tests jar) if necessary.
+Best to delete the stack afterwards to avoid them running hourly.
+
 ## Limitations/Future work
 - The tests run after merge and notify everyone, it would be more ideal to run on a branch build and notify on the PR as a required status, to avoid a window where the rest of the team may be affected.
 - scalatest Runner is designed for command line use, so it calls System.exit meaning the lambda technically "fails"
