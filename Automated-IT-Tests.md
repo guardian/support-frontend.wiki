@@ -42,3 +42,4 @@ See original PR https://github.com/guardian/support-frontend/pull/2623
 - scalatest Runner is designed for command line use, so it calls System.exit meaning the lambda technically "fails"
 - only support-workers IT tests are run at present
 - tests must end with *Spec to be found due to the size of the jar
+- if either the runner or the test jar are not updated, the tests may carry on running and passing.
