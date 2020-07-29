@@ -5,4 +5,4 @@
 |   `Code`  |        `true`       |   `Dev`  | `Dev`    | `Dev`    |       `Code`      | `UAT`   | `UAT`   |       `Code`      |
 |   `Code`  |       `false`       |   `Dev`  | `Dev`    | `Dev`    |       `Code`      | `Dev`   | `Dev`   |       `Code`      |
 |   `Prod`  |        `true`       |   `Dev`  | `Dev`    | `Dev`    |       `Prod`      | `UAT`   | `UAT`   |       `Prod`      |
-|   `Prod`  | `false` (real user) |  `Prod`  | `Prod`   | `Dev`    |       `Prod`      | `Prod`  | `Prod`  |       `Prod`      |
+|   `Prod`  | `false` (real user) |  `Prod`  | `Prod`   | `Prod`    |       `Prod`      | `Prod`  | `Prod`  |       `Prod`      |
