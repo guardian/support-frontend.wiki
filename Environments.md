@@ -1,8 +1,8 @@
 | Support Frontend |   Is test user?   | Stripe | PayPal NVP | Go Cardless | Support Workers | Zuora | Salesforce | Payment API |
-|:-------:|:-----------------:|:------:|:------:|:------:|:---------------:|:-----:|:-----:|:-----:|
-|   `Dev`   |        `true`       |   `Dev`  | `Dev`    | `Sandbox`    |       `CODE`      | `UAT Sandbox`   | `UAT Sandbox`   |       `CODE`      |
-|   `Dev`   |       `false`       |   `Dev`  | `Dev`    | `Sandbox`    |       `CODE`      | `DEV Sandbox`   | `DEV Sandbox`   |       `CODE`      |
-|   `Code`  |        `true`       |   `Dev`  | `Dev`    | `Sandbox`    |       `CODE`      | `UAT Sandbox`   | `UAT Sandbox`   |       `CODE`      |
-|   `Code`  |       `false`       |   `Dev`  | `Dev`    | `Sandbox`    |       `CODE`      | `DEV Sandbox`   | `DEV Sandbox`   |       `CODE`      |
-|   `Prod`  |        `true`       |   `Dev`  | `Dev`    | `Sandbox`    |       `PROD`      | `UAT Sandbox`   | `UAT Sandbox`   |       `PROD`      |
-|   `Prod`  | `false` (real user) |  `Prod`  | `Prod`   | `Prod`    |       `PROD`      | `PROD`  | `PROD`  |       `PROD`      |
+|:---------:|:------------------:|:------:|:------:|:------:|:---------------:|:-----:|:-----:|:-----:|
+|   `DEV`   |        `true`       |   `Test`  | `Dev`    | `Sandbox`    |       `CODE`      | `UAT Sandbox`   | `UAT Sandbox`   | `CODE` |
+|   `DEV`   |       `false`       |   `Test`  | `Dev`    | `Sandbox`    |       `CODE`      | `DEV Sandbox`   | `DEV Sandbox`   | `CODE` |
+|   `CODE`  |        `true`       |   `Test`  | `Dev`    | `Sandbox`    |       `CODE`      | `UAT Sandbox`   | `UAT Sandbox`   | `CODE` |
+|   `CODE`  |       `false`       |   `Test`  | `Dev`    | `Sandbox`    |       `CODE`      | `DEV Sandbox`   | `DEV Sandbox`   | `CODE` |
+|   `PROD`  |        `true`       |   `Test`  | `Dev`    | `Sandbox`    |       `PROD`      | `UAT Sandbox`   | `UAT Sandbox`   | `PROD` |
+|   `PROD`  |       `false`       |   `Prod`  | `Prod`   | `Prod`       |       `PROD`      | `PROD`          | `PROD`          | `PROD` |
