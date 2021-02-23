@@ -22,4 +22,4 @@ It is possible to go through any of the checkouts on the site as a test user whi
     ```
     Username: doc@gu.co.uk
     ```
-    for password see https://zerobin.gutools.co.uk/?4925cebe1704f967#DjLgJ3VDW38nDDPQGWnhxoc9MLuTZqQ6PRKuPxNRD38n (link will be unavailable after 22 Feb 2021)
+    for password see https://zerobin.gutools.co.uk/?4925cebe1704f967#DjLgJ3VDW38nDDPQGWnhxoc9MLuTZqQ6PRKuPxNRD38n (link will expire after 22 Feb 2021)
