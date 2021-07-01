@@ -78,3 +78,11 @@ Node Sass could not find a binding for your current environment: [OS version] wi
 ```
 
 This can usually be solved by running `npm rebuild node-sass` (although we generally use yarn, there is no yarn equivalent for rebuilding C/C++ bindings for Node). If necessary nuking your node_modules folder with `rm -rf node_modules` and re-running `yarn install` can help.
+
+#### When running the dev server
+
+Sometimes the Webpack process can run out of memory and crash when rebuilding, usually after a major change like switching to a different branch. If you're experiencing this issue, try setting a higher limit for Node's memory heap size by adding the following to your shell config file (.zshrc/.bash_profile/etc):
+
+```shell
+export NODE_OPTIONS=--max_old_space_size=8192
+```
