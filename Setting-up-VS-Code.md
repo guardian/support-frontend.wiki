@@ -13,7 +13,9 @@ Use this in your workspace `settings.json` file to get eslint and flow type chec
 ```jsx
 {
   "javascript.format.enable": false,
-  "eslint.autoFixOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  },
   "eslint.alwaysShowStatus": true,
   "flow.useNPMPackagedFlow": true,
   "flow.runOnAllFiles": true,
