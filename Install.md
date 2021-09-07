@@ -50,6 +50,14 @@ You need all 3 of these running to have a working development environment, **whi
 
 This can be done by running `devrun.sh` from `support-frontend\support-frontend` to run the Play and webpack proxy servers
 
+Alternatively you can run them separately as follows
+`sudo nginx`
+`nvm use`
+`yarn devrun`
+Then in a separate window
+`sbt`
+`support-frontend / devrun`
+
 ## Troubleshooting
 ### NGINX error messages
 
