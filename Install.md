@@ -54,6 +54,7 @@ Alternatively you can run them separately as follows
 - `sudo nginx`
 - `nvm use`
 - `yarn devrun`
+
 Then in a separate window
 - `sbt`
 - `support-frontend / devrun`
