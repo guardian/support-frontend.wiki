@@ -1,9 +1,12 @@
-In order to catch bugs quickly, we automatically run tests against the [production site](https://support.theguardian.com/uk) after each deployment. 
+In order to catch bugs quickly, we automatically run tests against the [production site](https://support.theguardian.com/uk) every day.
+
+If the tests fail, the runner will post a message on SR Dev channel with links to the teamcity logs.
 
 ## Responding to post deployment test failures
 
-* Comment on the relevant PR (and/or post in Chat), so that everyone knows that we've spotted the failure.
-* Check the Travis logs for any obvious errors (a link will have been posted back onto the PR by Prout).
+* Reply to the chat message, so that everyone knows that we've spotted the failure, and ask for someone to pair on it.
+* Check PRs merged recently to support-frontend and link them on chat if you are not sure if it might be related.
+* Check the Teamcity logs for any obvious errors (a link is available in the chat message).
 * To debug more subtle problems, watch the screen recording and/or view more detailed logs in [BrowserStack](https://automate.browserstack.com/). Typical failures are caused by repeated retries to find or interact with a particular element, so looking for repetition of the same command in the logs is a good place to start.
 * If the failure is caused by the recently merged PR, revert it or fix forwards.
 * If the failure is unrelated to the recently merged PR (either due to a problem with the tests, or a genuine problem with the site), comment on the PR and raise a card so that we can improve stability.
@@ -11,10 +14,9 @@ In order to catch bugs quickly, we automatically run tests against the [producti
 ## Post deployment test flow
 
 1. [Prout](https://github.com/guardian/prout) detects that a merged pull request has made it into production.
-2. Prout triggers a Travis build, based on the following [configuration](https://github.com/guardian/support-frontend/blob/master/.prout.json#L9-L15).
-3. The Travis build starts some [end to end tests](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation#end-to-end-tests), which launch [remote browser](https://github.com/guardian/support-frontend/blob/master/support-frontend/test/selenium/util/DriverConfig.scala#L14-L32) sessions using [BrowserStack](https://www.browserstack.com/automate).
-4. The [build status](https://developer.github.com/v3/repos/statuses/) is automatically posted back to GitHub (by Travis).
-5. Prout reads the build status, and adds labels and comments to the PR.
+2. On a schedule teamcity triggers a build, running the following [script](https://github.com/guardian/support-frontend/blob/main/build-postDeployTests.sh).
+3. The build starts some [end to end tests](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation#end-to-end-tests), which launch [remote browser](https://github.com/guardian/support-frontend/blob/master/support-frontend/test/selenium/util/DriverConfig.scala#L14-L32) sessions using [BrowserStack](https://www.browserstack.com/automate).
+4. The build failure if any is automatically posted to chat (by the script).
 
 ## Running tests locally
 You can run the Selenium tests on your local machine to check that your changes haven't broken anything
@@ -26,4 +28,4 @@ You can run the Selenium tests on your local machine to check that your changes 
 
 Although we use a machine user (Guardian CI) to actually run the tests, you can request basic access which allows you to watch screen recordings (useful for debugging). 
 
-Note that we use a separate BrowserStack account for automated testing (i.e. unfortunately you will need a different login for this account even if you already use BrowserStack for manual cross browser testing). Ask someone in _Digital/Reader Revenue_ to grant you access.
+Note that we use a separate BrowserStack account for automated testing (i.e. unfortunately you will need a different login for this account even if you already use BrowserStack for manual cross browser testing). Ask someone in _Digital/Supporter Revenue_ to grant you access.
