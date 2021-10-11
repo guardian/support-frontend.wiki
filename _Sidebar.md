@@ -10,6 +10,7 @@
   + [CSS](https://github.com/guardian/support-frontend/wiki/CSS)
   + [Tooling](https://github.com/guardian/support-frontend/wiki/Clientside-Tooling)
   + [Accessibility](https://github.com/guardian/support-frontend/wiki/Accessibility)
+  + [Fixing a TS file with type and/or lint errors](https://github.com/guardian/support-frontend/wiki/Fixing-a-TS-file-with-type-and-or-lint-errors)
 
 #### ⚛️ React+Redux
   + [Presentational and Container Components](https://github.com/guardian/support-frontend/wiki/Presentational-and-Container-Components)
