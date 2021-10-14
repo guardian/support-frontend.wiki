@@ -4,7 +4,12 @@ It is possible to go through any of the checkouts on the site as a test user whi
 In order for users you create to be recognised as test users in other systems (such as members-data-api or manage.theguardian.com) you will also need to checkout with particular details described below, if you are only testing support.theguardian.com you can safely ignore these instructions.
 
 On the test user page you should see a test user key which will look something like `r2aIEKAaWmPpxaVndcc` 
-* Go to the checkout you want to test and enter your test user key as the first name, last name and email address (in the form `r2aIEKAaWmPpxaVndcc@gu.com`)
+* Go to the checkout you want to test and enter the following details:
+  ```
+  first name - [test user key eg. r2aIEKAaWmPpxaVndcc]
+  last name - [test user key eg. r2aIEKAaWmPpxaVndcc] 
+  email address - either r2aIEKAaWmPpxaVndcc@gu.com if you don't want to receive thank you emails or myguardian.email+r2aIEKAaWmPpxaVndcc@theguardian.com if you do.
+  ```
 * Now checkout using one of the following...
   * **Credit Card**
     ```
