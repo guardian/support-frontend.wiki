@@ -1,6 +1,10 @@
 It is possible to go through any of the checkouts on the site as a test user which will allow you to use a test credit card or PayPal account
-* Go to https://support.theguardian.com/test-users - this will generate and show you a test user key which will look something like `r2aIEKAaWmPpxaVndcc` 
-* Go to the checkout you want to test, when you are asked to sign in or create an account, create a new account with your test user key as the first name, last name and email address (in the form `r2aIEKAaWmPpxaVndcc@gu.com`)
+* Go to https://support.theguardian.com/test-users - this will set a cookie called `_test_username` which will put the site into test mode for the next 48hrs (or until you delete the cookie).
+
+In order for users you create to be recognised as test users in other systems (such as members-data-api or manage.theguardian.com) you will also need to checkout with particular details described below, if you are only testing support.theguardian.com you can safely ignore these instructions.
+
+On the test user page you should see a test user key which will look something like `r2aIEKAaWmPpxaVndcc` 
+* Go to the checkout you want to test and enter your test user key as the first name, last name and email address (in the form `r2aIEKAaWmPpxaVndcc@gu.com`)
 * Now checkout using one of the following...
   * **Credit Card**
     ```
@@ -22,4 +26,4 @@ It is possible to go through any of the checkouts on the site as a test user whi
     ```
     Username: doc@gu.co.uk
     ```
-    for password see https://zerobin.gutools.co.uk/?4925cebe1704f967#DjLgJ3VDW38nDDPQGWnhxoc9MLuTZqQ6PRKuPxNRD38n (link will expire after 22 Feb 2021)
+    for password see https://zerobin.gutools.co.uk/?fb992f577f152d76#B1AFSY86vwmGbV8AwLGqaD44QpijLovF9RYUjvuj53FM (link will expire after 14 Oct 2022)
