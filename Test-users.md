@@ -1,5 +1,5 @@
 It is possible to go through any of the checkouts on the site as a test user which will allow you to use a test credit card or PayPal account
-* Go to https://support.theguardian.com/test-users - this will set a cookie called `_test_username` which will put the site into test mode for the next 48hrs (or until you delete the cookie).
+* Go to https://support.theguardian.com/test-users (requires you to be signed in with your Guardian Gmail account) - this will set a cookie called `_test_username` which will put the site into test mode for the next 48hrs (or until you delete the cookie).
 
 In order for users you create to be recognised as test users in other systems (such as members-data-api or manage.theguardian.com) you will also need to checkout with particular details described below, if you are only testing support.theguardian.com you can safely ignore these instructions.
 
