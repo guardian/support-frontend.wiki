@@ -3,6 +3,9 @@
 ## Tests failed? Quick reference
 
 1. run the tests locally on the main branch and check if they fail - if so follow the normal process of debugging/getting help
+    1. to run the tests start the sbt console with `sbt`
+    1. change the project to `support-workers`
+    1. run the integration tests with `it:test`
 1. (optional) check how long they have been failing for by checking it-test-failed and it-test-succeeded metrics [here](https://eu-west-1.console.aws.amazon.com/cloudwatch/home?region=eu-west-1#metricsV2:graph=~(metrics~(~(~'support-frontend~'it-test-failed~'Stage~'PROD)~(~'.~'it-test-succeeded~'.~'.))~view~'timeSeries~stacked~false~region~'eu-west-1~stat~'Sum~period~60~yAxis~(left~(min~0)));query=~'*7bsupport-frontend*2cStage*7d)
 1. check the logs at log group /aws/lambda/it-test-runner-PROD [here](https://eu-west-1.console.aws.amazon.com/cloudwatch/home?region=eu-west-1#logsV2:log-groups/log-group/$252Faws$252Flambda$252Fsupport-it-tests-PROD)
 1. search for "TestFailed" around the time period they failed or scroll through the logs to see why they didn't run
