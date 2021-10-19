@@ -4,7 +4,7 @@
 
 1. run the tests locally on the main branch and check if they fail - if so follow the normal process of debugging/getting help
     1. start the sbt console with `sbt`
-    1. change the project to `support-workers`
+    1. change the project to support-workers with `project support-workers`
     1. run all the integration tests with `it:test`
     1. run a specific test file with `it:testOnly *<nameOfFile>` e.g. `it:testOnly *ZuoraITSpec`
 1. (optional) check how long they have been failing for by checking it-test-failed and it-test-succeeded metrics [here](https://eu-west-1.console.aws.amazon.com/cloudwatch/home?region=eu-west-1#metricsV2:graph=~(metrics~(~(~'support-frontend~'it-test-failed~'Stage~'PROD)~(~'.~'it-test-succeeded~'.~'.))~view~'timeSeries~stacked~false~region~'eu-west-1~stat~'Sum~period~60~yAxis~(left~(min~0)));query=~'*7bsupport-frontend*2cStage*7d)
