@@ -4,7 +4,7 @@ This document is here to help you figure out if the tests have failed because of
 
 If there's a **problem with the website**, you'll want to **reproduce** the issue and decide if we can **rollback** or if we need to **fix forward**.
 
-If there's a **problem with the tests**, you can take a breath and find out if the issue is **permanent** or **transient**, and if it happened with **travis**, the **build** or the **actual tests**.
+If there's a **problem with the tests**, you can take a breath and find out if the issue is **permanent** or **transient**, and if it happened with **the automated run**, the **build** or the **actual tests**.
 
 ### 1. Let others know!
 
@@ -12,31 +12,27 @@ You might have gotten a message on your PR or noticed the message on google chat
 
 <img width="519" alt="Test_-_Chat" src="https://user-images.githubusercontent.com/1672034/74966822-bd932080-540f-11ea-9a6d-be06fc7f1547.png">
 
-### 2. Start with Travis
+### 2. Start with the post deploy test run build
 
-We have Travis CI running `sbt selenium:test` on every merge commit to master. If there's been a failure, the first place to look is as the output of this command.
+We have a build running `sbt selenium:test` on every merge commit to main. If there's been a failure, the first place to look is as the output of this command.
 
-[Open the project](https://travis-ci.org/guardian/support-frontend/) and you should see a failing build, like so
+[Open the project](https://teamcity.gutools.co.uk/buildConfiguration/memsub_Support_SupportFrontendPostDeployTests?branch=%3Cdefault%3E&mode=builds) and you should see a failing build.
 
-<img width="1042" alt="Build__1980_-_guardian_support-frontend_-_Travis_CI" src="https://user-images.githubusercontent.com/1672034/74968931-9a6a7000-5413-11ea-95f2-8648a2c968a4.png">
-
-You can then scroll down to see the the very bottom of the page, and see what the result of the tests. In the example below there's been 12 failures. That's what I call an outage!
-
-<img width="1041" alt="Build__1980_-_guardian_support-frontend_-_Travis_CI" src="https://user-images.githubusercontent.com/1672034/74969015-c4bc2d80-5413-11ea-8402-74076317bff9.png">
+Click into the build and check the build log to see what failed.  You might need to scroll down to the bottom.
 
 
 
 ### 3. Check BrowserStack
 
-We have **4 tests** for every deployment, and these run on browserstack on Windows 10/Google Chrome.
+For some reason we have **4 test runs** appearing in browserstack for every deployment, and these run on browserstack on Windows 10/Google Chrome.
 
-[Open browser stack](https://automate.browserstack.com/dashboard/v2/builds/31f35a1d9bccc9d45360aa7bfd651fcd9e1499d0) and look for the test run that's **not** marked with a green ticket, like in this example, where one of the tests timed out
+[Open browser stack](https://automate.browserstack.com/dashboard/v2/builds/31f35a1d9bccc9d45360aa7bfd651fcd9e1499d0).  It's not usually clear which of the runs was the failing one, as from browserstack's point of view it usually did everything successfully.  Sometimes it's a case of looking at which one spent the longest running, or just going through all of them.
 
-<img width="746" alt="Sessions_Overview_-_BrowserStack_Automate" src="https://user-images.githubusercontent.com/1672034/74967093-3eeab300-5410-11ea-9702-3efa0e88b6d0.png">
-
-Click through and play the video to see what went wrong!
-
-<img width="616" alt="Screenshot_20_02_2020__18_53" src="https://user-images.githubusercontent.com/1672034/74968200-562aa000-5412-11ea-93d8-d4639577c834.png">
+The clue if the test has timed out waiting for an element, is to find a really long period of yellow lines 
+```
+no such element: Unable to locate element: {"method":"css selector","selector":".thank\-you\-stage"}
+```
+<img width="1062" alt="timeouts in browserstack" src="https://user-images.githubusercontent.com/7304387/148078210-54584a0b-e6ef-4422-8333-0d9cbc254d52.png">
 
 ## FAQ
 
