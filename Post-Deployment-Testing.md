@@ -20,9 +20,11 @@ If the tests fail, the runner will post a message on SR Dev channel with links t
 
 ## Running tests locally
 You can run the Selenium tests on your local machine to check that your changes haven't broken anything
-* Ensure that you have support-frontend and identity-frontend running locally with fresh Janus credentials
+* get Janus credentials if necessary
+* Ensure you have the latest config downloaded from S3.  Re run [fetch-config.sh](https://github.com/guardian/support-frontend/blob/main/support-frontend/fetch-config.sh) if necessary.
+* Run support-frontend locally. (The tests can use CODE identity where necessary)
 * Run SBT and use the command `selenium:test` or to run a single test suite use `testOnly` eg. `selenium:testOnly *CheckoutsSpec`
-* In order to run tests, you need to run identity frontend locally or configure `DEV.public.conf` so `identity.webapp.url` points to `"https://profile.theguardian.com"` or `"https://profile.code.dev-theguardian.com"` (go to the url you have chosen and make sure you are actually logged in).
+* old (Previously in order to run tests, you needed to run identity frontend locally or configure `DEV.public.conf` so `identity.webapp.url` points to `"https://profile.theguardian.com"` or `"https://profile.code.dev-theguardian.com"` (go to the url you have chosen and make sure you are actually logged in).)
 
 ## Requesting access to BrowserStack
 
