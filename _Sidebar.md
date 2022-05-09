@@ -46,6 +46,8 @@
   + [Updating the acquisitions model](https://github.com/guardian/support-frontend/wiki/Updating-the-ophan-acquisitions-model)
   + [Payment Method Re-use](https://github.com/guardian/support-frontend/wiki/Payment-Method-Re-use)
   + [Runscope testing](https://github.com/guardian/support-frontend/wiki/runscope-testing)
+  + [Scala Steward for dependency management](https://github.com/guardian/support-frontend/wiki/scala-steward)
+
 
 #### 1️⃣ Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
