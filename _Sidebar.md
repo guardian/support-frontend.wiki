@@ -14,6 +14,7 @@
 
 #### ⚛️ React+Redux
   + [Why Redux Toolkit?](https://github.com/guardian/support-frontend/wiki/Why-Redux-Toolkit%3F)
+  + [Writing state slices with Redux Toolkit](https://github.com/guardian/support-frontend/wiki/Writing-state-slices-with-Redux-Toolkit)
   + [Presentational and Container Components](https://github.com/guardian/support-frontend/wiki/Presentational-and-Container-Components)
   + [Scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Scoped-Actions-and-Reducers)
   + [Server Side Rendering](https://github.com/guardian/support-frontend/wiki/Server-Side-Rendering)
