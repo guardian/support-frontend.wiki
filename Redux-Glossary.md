@@ -18,7 +18,7 @@ It may help to compare reducers to the functions passed to [Array.prototype.redu
 
 An action represents a change to be made to the state, in the form of an object that contains a `type` key, and, optionally, other information pertaining to the change, such as an updated value. Actions look like this:
 
-```
+```typescript
 {
   type: 'toggleConfetti',
   shouldShowConfetti: true,
@@ -27,13 +27,14 @@ An action represents a change to be made to the state, in the form of an object 
 
 Actions are handled by reducers to determine what the new state should be. When working with plain Redux rather than Redux Toolkit, this is usually done via a switch statement looking at `action.type`:
 
-```
+```typescript
 switch (action.type) {
   case: 'toggleConfetti':
     return {
       ...state,
       shouldShowConfetti: action.shouldShowConfetti,
     };
+}
 ```
 
 With Toolkit, action types can be automatically derived from writing a state slice- see [Writing state slices with Redux Toolkit](https://github.com/guardian/support-frontend/wiki/Writing-state-slices-with-Redux-Toolkit)
@@ -46,7 +47,7 @@ Thunks in Redux are functions passed into `store.dispatch` as if they were actio
 
 Redux thunks are often used for async data fetching, but can also be synchronous- the uniting factor is that they perform some other work besides updating the state. This are both examples of thunks:
 
-```
+```typescript
 function getConfettiStatusForUser(userId: string) {
   return async function (dispatch: Dispatch, getState: () => State) {
     const res = await fetch(`/api/confetti/${userId}`);
