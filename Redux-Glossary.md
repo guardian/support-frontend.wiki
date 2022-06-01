@@ -25,7 +25,18 @@ An action represents a change to be made to the state, in the form of an object 
 }
 ```
 
-Actions are handled by reducers to determine what the new state should be. When working with plain Redux rather than Redux Toolkit, this is usually done via a switch statement looking at `action.type`; Redux Toolkit can automatically generate action types based on how you write your reducers, which simplifies the process.
+Actions are handled by reducers to determine what the new state should be. When working with plain Redux rather than Redux Toolkit, this is usually done via a switch statement looking at `action.type`:
+
+```
+switch (action.type) {
+  case: 'toggleConfetti':
+    return {
+      ...state,
+      shouldShowConfetti: action.shouldShowConfetti,
+    };
+```
+
+With Toolkit, action types can be automatically derived from writing a state slice- see [Writing state slices with Redux Toolkit](https://github.com/guardian/support-frontend/wiki/Writing-state-slices-with-Redux-Toolkit)
 
 **Thunk**
 
@@ -33,4 +44,27 @@ In general programming terms, a thunk is some code that does something in the fu
 
 Thunks in Redux are functions passed into `store.dispatch` as if they were actions. This is enabled by the [redux-thunk](https://github.com/reduxjs/redux-thunk) library that is automatically included with Redux Toolkit. Before passing the action into the provided reducer, Redux checks if the action is actually a function- if not, it continues as normal, but if the action *is* a function Redux calls it and passes in `dispatch` and `getState` as arguments so the thunk has access to the state and can dispatch further actions.
 
-Redux thunks are often used for async data fetching, but can also be synchronous- the uniting factor is that they perform some other work alongside updating the state.
+Redux thunks are often used for async data fetching, but can also be synchronous- the uniting factor is that they perform some other work besides updating the state. This are both examples of thunks:
+
+```
+function getConfettiStatusForUser(userId: string) {
+  return async function (dispatch: Dispatch, getState: () => State) {
+    const res = await fetch(`/api/confetti/${userId}`);
+    const confettiResponse = await res.json() as ConfettiResponse;
+    dispatch({
+      type: 'toggleConfetti',
+      shouldShowConfetti: confettiResponse.isOn,
+    })
+  }
+}
+
+function setConfettiPreference(showConfetti: boolean) {
+  return function (dispatch: Dispatch, getState: () => State) {
+    localStorage.setItem('shouldShowConfetti', showConfetti);
+    dispatch({
+      type: 'toggleConfetti',
+      shouldShowConfetti: showConfetti,
+    });
+  }
+}
+```
