@@ -13,6 +13,7 @@
   + [Fixing a TS file with type and/or lint errors](https://github.com/guardian/support-frontend/wiki/Fixing-a-TS-file-with-type-and-or-lint-errors)
 
 #### ⚛️ React+Redux
+  + [Redux Glossary](https://github.com/guardian/support-frontend/wiki/Redux-Glossary)
   + [Why Redux Toolkit?](https://github.com/guardian/support-frontend/wiki/Why-Redux-Toolkit%3F)
   + [Writing state slices with Redux Toolkit](https://github.com/guardian/support-frontend/wiki/Writing-state-slices-with-Redux-Toolkit)
   + [Presentational and Container Components](https://github.com/guardian/support-frontend/wiki/Presentational-and-Container-Components)
