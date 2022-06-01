@@ -2,7 +2,7 @@ A slice is a section of Redux state pertaining to a particular concern- for exam
 
 Redux Toolkit makes it extremely easy to define and scope a state slice, using the `createSlice` utility.
 
-```
+```typescript
 const slice = createSlice({
   name: 'count',
   initialState: {
@@ -22,7 +22,7 @@ slice.actions.increment(2) // action creator
 
 The `slice.actions.increment` action creator creates an action with the following shape:
 
-```
+```typescript
 {
   type: 'count/increment',
   payload: 2
@@ -35,7 +35,7 @@ Actions created by slice action creators are always of the `PayloadAction` type,
 
 While a slice 'owns' its section of state, reducers and actions, it may also be desirable to respond to actions that belong to other slices- for example, a change to the delivery country that affects available payment options. This can be achieved by adding an `extraReducers` field in slice creation:
 
-```
+```typescript
 import { commonSlice } from '../common';
 
 const { resetAll } = commonSlice.actions;
