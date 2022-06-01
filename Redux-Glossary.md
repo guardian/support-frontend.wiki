@@ -6,7 +6,7 @@ The container object which provides utilities for accessing and updating the sta
 
 **State**
 
-The information managed by Redux. This can be anything from a simple string or number to a complex Javascript object. Redux state is [immutable](https://css-tricks.com/understanding-immutability-in-javascript/), and changes are made to it by creating a new state with the updated value.
+The information managed by Redux. This can be anything from a simple string or number to a complex Javascript object. Redux state is [immutable](https://css-tricks.com/understanding-immutability-in-javascript/), and changes are made to it by creating a new state with the updated value. State should always be serialisable to JSON, and should not include values such as functions, Date objects, promises, maps/sets, etc.
 
 **Reducer**
 
@@ -31,4 +31,6 @@ Actions are handled by reducers to determine what the new state should be. When 
 
 In general programming terms, a thunk is some code that does something in the future- it is a way of deferring some work until later, whether that means later in time (via some async mechanism), or simply later in the call stack.
 
-Thunks in Redux, enabled by the [redux-thunk](https://github.com/reduxjs/redux-thunk) library that is automatically included with Redux Toolkit, are functions passed into `store.dispatch` as if they were actions. Before passing the action into the provided reducer, Redux checks if the action is actually a function. If not, it continues as normal, but if the action *is* a function Redux calls it and passes in `dispatch` and `getState` as arguments so the thunk has access to the state and can dispatch further actions.
+Thunks in Redux are functions passed into `store.dispatch` as if they were actions. This is enabled by the [redux-thunk](https://github.com/reduxjs/redux-thunk) library that is automatically included with Redux Toolkit. Before passing the action into the provided reducer, Redux checks if the action is actually a function- if not, it continues as normal, but if the action *is* a function Redux calls it and passes in `dispatch` and `getState` as arguments so the thunk has access to the state and can dispatch further actions.
+
+Redux thunks are often used for async data fetching, but can also be synchronous- the uniting factor is that they perform some other work alongside updating the state.
