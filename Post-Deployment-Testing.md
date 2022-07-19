@@ -41,8 +41,6 @@ keytool \
   -keystore $JAVA_HOME/lib/security/cacerts \
   -storepass changeit
 ```
-
-If this is the case, you need to configure 
 * old (Previously in order to run tests, you needed to run identity frontend locally or configure `DEV.public.conf` so `identity.webapp.url` points to `"https://profile.theguardian.com"` or `"https://profile.code.dev-theguardian.com"` (go to the url you have chosen and make sure you are actually logged in).)
 
 ## Requesting access to BrowserStack
