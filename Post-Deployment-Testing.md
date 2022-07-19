@@ -23,7 +23,26 @@ You can run the Selenium tests on your local machine to check that your changes 
 * get Janus credentials if necessary
 * Ensure you have the latest config downloaded from S3.  Re run [fetch-config.sh](https://github.com/guardian/support-frontend/blob/main/support-frontend/fetch-config.sh) if necessary.
 * Run support-frontend locally. (The tests can use CODE identity where necessary)
-* Run SBT and use the command `selenium:test` or to run a single test suite use `testOnly` eg. `selenium:testOnly *CheckoutsSpec`
+* Run SBT and use the command `selenium:test` or to run a single test suite use `testOnly` eg. `selenium:testOnly *CheckoutsSpec`. This may fail with the following error: 
+
+```
+javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+```
+
+This means you need to configure java to trust the certificate used to serve support frontend locally over https. Provided you're able to run support frontend locally over https (i.e on https://support.thegulocal.com), run:
+
+```
+keytool \
+  -import \
+  -noprompt \
+  -trustcacerts \
+  -alias support-frontend \
+  -file $HOME/.gu/mkcert/support.thegulocal.com.crt \
+  -keystore $JAVA_HOME/lib/security/cacerts \
+  -storepass changeit
+```
+
+If this is the case, you need to configure 
 * old (Previously in order to run tests, you needed to run identity frontend locally or configure `DEV.public.conf` so `identity.webapp.url` points to `"https://profile.theguardian.com"` or `"https://profile.code.dev-theguardian.com"` (go to the url you have chosen and make sure you are actually logged in).)
 
 ## Requesting access to BrowserStack
