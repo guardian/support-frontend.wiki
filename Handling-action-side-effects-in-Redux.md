@@ -87,4 +87,55 @@ The thunk performs a side effect- making an HTTP request- but is ultimately only
 
 The thunk example above demonstrates usage of the `extraReducers` field passed to `createSlice`, as does [Writing state slices with Redux Toolkit](https://github.com/guardian/support-frontend/wiki/Writing-state-slices-with-Redux-Toolkit). Adding extra reducers enables a slice to listen to and respond to actions besides the ones created from its `reducers` field.
 
-Like other slice reducers, extra reducers can _only_ affect the state controlled by that slice, which limits them by default. They are useful when you need a slice to be able to respond to changes elsewhere in the store and do not need any reference to information outside of the slice's own state and the payload of the action that has been dispatched.
+Like other slice reducers, extra reducers can _only_ affect the state controlled by that slice, which limits them by default. They are useful when you need a slice's state to be changed in response to changes elsewhere in the store, and you do not need any reference to information outside of the slice's own state and the payload of the action that has been dispatched- for example, updating purchase price and/or currency based on a change to a user's delivery address.
+
+## When to use listener middleware
+
+Redux middleware, similar to middleware in server-side frameworks like Express, is a way of adding additional behaviour to the basic lifecycle of Redux in which actions are dispatched and passed into reducers. Thunks are enabled by middleware that check for `dispatch` being passed a function instead of an action object, and Redux Toolkit also comes with middlewares enabled in dev mode that check for state mutations and non-serialisable values in the store.
+
+[Listener middleware](https://redux-toolkit.js.org/api/createListenerMiddleware) is a highly flexible middleware that can listen for the dispatch of any action or set of actions, and perform _any operation_ in response. It has access to the action itself, and to `dispatch` and the full state of the form. For example, we might use it to save the payload of a specific action to local storage:
+
+```typescript
+// In store setup
+const listenerMiddleware = createListenerMiddleware();
+
+export const startListening = listenerMiddleware.startListening;
+
+// In listeners file
+startListening({
+	actionCreator: setPaymentMethod,
+	effect(action) {
+		storage.setSession('selectedPaymentMethod', action.payload);
+	},
+});
+```
+
+We can also use one of Redux Toolkit's [matching utilities](https://redux-toolkit.js.org/api/matching-utilities) to listen for any of a set of actions:
+
+```typescript
+const shouldCheckFormEnabled = isAnyOf(
+	setEmail,
+	setFirstName,
+	setLastName,
+);
+
+startListening({
+	matcher: shouldCheckFormEnabled,
+	effect(action, listenerApi) {
+		if (setEmail.match(action)) {
+			storage.setSession('gu.email', action.payload);
+		}
+		listenerApi.dispatch(enableOrDisableForm());
+	},
+});
+```
+
+Listener middleware should be used when an action should have side effects that cannot be accomplished through `extraReducers`- for example, where you need to refer to store data from more than one slice- and that do more than just ultimately updating the state- for example, when you need to add information to local storage, or interact with code outside of the React/Redux context.
+
+As listener middleware sits outside of the core Redux structure and listener effects do not belong to slices, it can be dangerous to have them do too much complex work, as it's much less discoverable than thunks and `extraReducers`.
+
+## Summary
+
+1. Wherever possible, use `extraReducers`. This keeps the side effect within the remit of the affected slice, and makes it clear when looking at that slice how it may change due to external factors.
+2. If you need access to more of the store than `extraReducers` allows, or need to retrieve data from outside the store (eg. via a network request), but you are not _changing_ anything outside of the store, use a thunk, ideally with the `createAsyncThunk` utility.
+3. If you need an action to have side effects that go outside of the store, use listener middleware.
