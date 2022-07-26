@@ -93,7 +93,7 @@ Like other slice reducers, extra reducers can _only_ affect the state controlled
 
 Redux middleware, similar to middleware in server-side frameworks like Express, is a way of adding additional behaviour to the basic lifecycle of Redux in which actions are dispatched and passed into reducers. Thunks are enabled by middleware that check for `dispatch` being passed a function instead of an action object, and Redux Toolkit also comes with middlewares enabled in dev mode that check for state mutations and non-serialisable values in the store.
 
-[Listener middleware](https://redux-toolkit.js.org/api/createListenerMiddleware) is a highly flexible middleware that can listen for the dispatch of any action or set of actions, and perform _any operation_ in response. It has access to the action itself, and to `dispatch` and the full state of the form. For example, we might use it to save the payload of a specific action to local storage:
+[Listener middleware](https://redux-toolkit.js.org/api/createListenerMiddleware) is a highly flexible middleware that can listen for the dispatch of any action or set of actions, and perform _any operation_ in response. It has access to the action itself, and to `dispatch` and the full state of the form. For example, we might use it to save the payload of a specific action to session storage:
 
 ```typescript
 // In store setup
@@ -130,7 +130,7 @@ startListening({
 });
 ```
 
-Listener middleware should be used when an action should have side effects that cannot be accomplished through `extraReducers`- for example, where you need to refer to store data from more than one slice- and that do more than just ultimately updating the state- for example, when you need to add information to local storage, or interact with code outside of the React/Redux context.
+Listener middleware should be used when an action should have side effects that cannot be accomplished through `extraReducers`- for example, where you need to refer to store data from more than one slice- and that do more than just ultimately updating the state- for example, when you need to add information to local/session storage, or interact with code outside of the React/Redux context.
 
 As listener middleware sits outside of the core Redux structure and listener effects do not belong to slices, it can be dangerous to have them do too much complex work, as it's much less discoverable than thunks and `extraReducers`.
 
@@ -139,3 +139,11 @@ As listener middleware sits outside of the core Redux structure and listener eff
 1. Wherever possible, use `extraReducers`. This keeps the side effect within the remit of the affected slice, and makes it clear when looking at that slice how it may change due to external factors.
 2. If you need access to more of the store than `extraReducers` allows, or need to retrieve data from outside the store (eg. via a network request), but you are not _affecting_ anything outside of the store, use a thunk, ideally with the `createAsyncThunk` utility.
 3. If you need an action to have side effects that go outside of the store, use listener middleware.
+
+### Some real-world examples from the support site
+
+When the user is purchasing a Guardian Weekly subscription, and updates the country in their delivery address, we may need to update their fulfilment option in the product slice- whether we are able to fulfil the product via a more local printing partner or through international post depends on the country, and will affect the price of the subscription. **This is handled through `extraReducers` on the product slice**, as we don't need any further information beyond the new delivery country to make the change.
+
+We offer a postcode lookup feature for addresses in the UK, to make it a little faster to fill out the form. This involves making a fetch request to the back end with the user's postcode, and then updating the postcode slice with the returned list of possible addresses. If the request fails for some reason, we update the postcode slice with an appropriate error message. **This is handled with a thunk associated with the postcode slice**. We perform a side effect- making the fetch request- but ultimately we are only going to update the store regardless of if the request succeeds or fails.
+
+On the contribution checkouts, when the user enters their email address we save it in session storage, so we still have it available if they go off-site to a payment provider like PayPal and then are returned to our thank you page, as we offer users the ability to sign up for various newsletters after checking out. **This is handled with listener middleware**, as it pertains to a change made outside of the store itself as a side-effect to changing the state.
