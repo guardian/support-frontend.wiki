@@ -2,7 +2,7 @@
 
 ### Fulfilment
 
-We only offer newspaper delivery to a selection of postcodes in the Greater London area, and only offer collection (via the i-movo subscription card) in the UK and the Isle of Man. We only offer the UK and Isle of Man in the country drop-down for either the delivery or billing address, and we validate the postcode before form submission if the user has selected home delivery.
+We only offer newspaper delivery to a selection of postcodes in the Greater London area, and only offer collection (via the i-movo subscription card) in the UK and the Isle of Man. We only show the UK and Isle of Man in the country drop-down for either the delivery or billing address, and we validate the postcode before form submission if the user has selected home delivery to check that it's one we can deliver to.
 
 ### Payment
 
