@@ -137,5 +137,5 @@ As listener middleware sits outside of the core Redux structure and listener eff
 ## Summary
 
 1. Wherever possible, use `extraReducers`. This keeps the side effect within the remit of the affected slice, and makes it clear when looking at that slice how it may change due to external factors.
-2. If you need access to more of the store than `extraReducers` allows, or need to retrieve data from outside the store (eg. via a network request), but you are not _changing_ anything outside of the store, use a thunk, ideally with the `createAsyncThunk` utility.
+2. If you need access to more of the store than `extraReducers` allows, or need to retrieve data from outside the store (eg. via a network request), but you are not _affecting_ anything outside of the store, use a thunk, ideally with the `createAsyncThunk` utility.
 3. If you need an action to have side effects that go outside of the store, use listener middleware.
