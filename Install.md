@@ -78,6 +78,12 @@ nginx: [emerg] bind() to 0.0.0.0:8080 failed (48: Address already in use)
 
 This means nginx is **already running**.
 
+```
+nginx: [emerg] host not found in upstream "support.thegulocal.com" in [some/path]/support.conf:16
+```
+
+This means nginx doesn't know what to do with the websocket proxy setting in the support site conf file. You can resolve this by running `dev-nginx add-to-hosts-file support.thegulocal.com`.
+
 ### Node/NPM/Yarn errors
 
 #### When installing
