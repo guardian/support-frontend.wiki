@@ -46,6 +46,7 @@
   + [Tech stack](https://github.com/guardian/support-frontend/wiki/Tech-Stack)
   + [Supported browsers](https://github.com/guardian/support-frontend/wiki/Supported-Browsers)
   + [Contributions Internationalisation](https://github.com/guardian/support-frontend/wiki/Contributions-Internationalisation)
+  + [Payment method internationalisation in Guardian Weekly](https://github.com/guardian/support-frontend/wiki/Product-and-payment-method-localisation-for-newspaper-and-Guardian-Weekly)
   + [Print fulfilment/delivery](https://github.com/guardian/support-frontend/wiki/Print-fulfilment-delivery)
   + [Updating the acquisitions model](https://github.com/guardian/support-frontend/wiki/Updating-the-ophan-acquisitions-model)
   + [Payment Method Re-use](https://github.com/guardian/support-frontend/wiki/Payment-Method-Re-use)
