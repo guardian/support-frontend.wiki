@@ -38,7 +38,7 @@
   + [Client-side AB testing](https://github.com/guardian/support-frontend/wiki/Client-side-AB-Testing)
   + [Server-side AB testing](https://github.com/guardian/support-frontend/wiki/Server-side-AB-testing)
 
-###  🚧 Helper Components
+####  🚧 Helper Components
   + [GridImage](https://github.com/guardian/support-frontend/wiki/Component-GridImage)
   + [GridPicture](https://github.com/guardian/support-frontend/wiki/Component-GridPicture)
 
