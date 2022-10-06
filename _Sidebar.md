@@ -22,7 +22,7 @@
   + [Server Side Rendering](https://github.com/guardian/support-frontend/wiki/Server-Side-Rendering)
 
 #### 💰 Payment methods
-  + [Payment Request Button](https://github.com/guardian/support-frontend/wiki/Payment-Request-Button---aka-Apple-Google-Pay-button)
+  + [Payment Request Button](https://github.com/guardian/support-frontend/wiki/Payment-Request-Button)
 
 #### 🎛 Deployment & Testing
   + [CI build process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
