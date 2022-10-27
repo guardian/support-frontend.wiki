@@ -31,4 +31,4 @@ On the test user page you should see a test user key which will look something l
     ```
     Username: doc@gu.co.uk
     ```
-    for password see https://zerobin.gutools.co.uk/?fb992f577f152d76#B1AFSY86vwmGbV8AwLGqaD44QpijLovF9RYUjvuj53FM (link will expire after 14 Oct 2022)
+    for password view parameter value here (AWS membership access required): https://eu-west-1.console.aws.amazon.com/systems-manager/parameters/payPalTestUserPassword
