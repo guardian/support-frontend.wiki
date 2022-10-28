@@ -14,3 +14,4 @@ When the user confirms their payment, Stripe passes us the user's email address,
 - Changes to the user's selected amount need to be communicated to the payment request interface object as soon as they happen.
 - If the user has chosen to contribute a custom amount, we need to check its validity _before_ the payment method's interface gets opened, and prevent opening if the amount is invalid.
 - We need to validate the name, email, and state/province information in the same way as we would if the user had filled out the form themselves, to try and prevent issues downstream.
+- If the user's personal details fail our validation checks we can't meaningfully recover from this- we need to prompt them to try another payment method instead.
