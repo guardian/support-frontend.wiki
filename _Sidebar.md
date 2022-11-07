@@ -23,6 +23,7 @@
 
 #### 💰 Payment methods
   + [Payment Request Button](https://github.com/guardian/support-frontend/wiki/Payment-Request-Button)
+  + [Existing payment methods](https://github.com/guardian/support-frontend/wiki/Existing-payment-methods)
 
 #### 🎛 Deployment & Testing
   + [CI build process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
@@ -56,7 +57,6 @@
   + [Payment method internationalisation in Guardian Weekly](https://github.com/guardian/support-frontend/wiki/Product-and-payment-method-localisation-for-newspaper-and-Guardian-Weekly)
   + [Print fulfilment/delivery](https://github.com/guardian/support-frontend/wiki/Print-fulfilment-delivery)
   + [Updating the acquisitions model](https://github.com/guardian/support-frontend/wiki/Updating-the-ophan-acquisitions-model)
-  + [Payment Method Re-use](https://github.com/guardian/support-frontend/wiki/Payment-Method-Re-use)
   + [Runscope testing](https://github.com/guardian/support-frontend/wiki/runscope-testing)
   + [Scala Steward for dependency management](https://github.com/guardian/support-frontend/wiki/scala-steward)
 
