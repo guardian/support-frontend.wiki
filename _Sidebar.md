@@ -22,6 +22,7 @@
   + [Server Side Rendering](https://github.com/guardian/support-frontend/wiki/Server-Side-Rendering)
 
 #### 💰 Payment methods
+  + [Credit/debit card](https://github.com/guardian/support-frontend/wiki/Stripe-card-payment)
   + [Payment Request Button](https://github.com/guardian/support-frontend/wiki/Payment-Request-Button)
   + [Existing payment methods](https://github.com/guardian/support-frontend/wiki/Existing-payment-methods)
 
