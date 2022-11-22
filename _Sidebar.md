@@ -20,6 +20,7 @@
   + [Presentational and Container Components](https://github.com/guardian/support-frontend/wiki/Presentational-and-Container-Components)
   + [Scoped actions and reducers](https://github.com/guardian/support-frontend/wiki/Scoped-Actions-and-Reducers)
   + [Server Side Rendering](https://github.com/guardian/support-frontend/wiki/Server-Side-Rendering)
+  + [Form validation](https://github.com/guardian/support-frontend/wiki/Form-validation)
 
 #### 💰 Payment methods
   + [Credit/debit card](https://github.com/guardian/support-frontend/wiki/Stripe-card-payment)
