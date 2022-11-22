@@ -7,8 +7,8 @@ We need to perform as much validation as possible client-side in order to preven
 ## What do we need to validate?
 
 The core things we need to validate are:
-* Personal details, including an email address that looks reasonably valid
-* String inputs do not contain emojis
+* Required personal details are present, including an email address that looks reasonably valid
+* Text inputs do not contain emojis
 * Any custom amount entered is a valid numeric amount between the maximum and minimum
 * Required address details are present
 * A payment method has been selected
@@ -49,4 +49,5 @@ The majority of the time we validate just before the user tries to pay. The `use
 There are a couple of special cases where we perform validation at other steps in the form:
 
 * For recurring PayPal payments, we validate when the user selects this payment method and the button renders. This is because there are no other steps between this and the user clicking the button to pay, so it prompts them to fix any errors with their entered details before opening the PayPal interface.
+* For the Stripe card form, because the input fields are actually iframes to a Stripe domain we have to rely on information from the components' change events to determine if there are errors relating to any field. Thus while we only _display_ errors at the point of attempted payment, error messages may be generated and stored in Redux as the user fills out the form.
 * For Apple/Google Pay, we validate _only_ the 'other amount' field before the user clicks the button to bring up the payment interface, and after they complete the payment we run validation against the personal details and address information we receive from the payment provider via Stripe. Errors with this information- for example, a user having an emoji in the first name they used to sign up for Google Pay- are not something we can meaningfully recover from or ask the user to correct, so if validation of this information fails we simply show a message asking the user to try another payment method.
