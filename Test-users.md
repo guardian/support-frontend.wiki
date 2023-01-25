@@ -32,3 +32,10 @@ On the test user page you should see a test user key which will look something l
     Username: doc@gu.co.uk
     ```
     for password view parameter value here (AWS membership access required): https://eu-west-1.console.aws.amazon.com/systems-manager/parameters/payPalTestUserPassword
+
+  * **AmazonPay**
+    ```
+    Username: firstname.surname@guardian.co.uk
+    ```
+    a central seller user account is required (registered and setup via your Guardian email account), contact Tom Forbes (P&E Engineering) 
+    to setup and complete registration
