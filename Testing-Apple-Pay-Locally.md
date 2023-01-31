@@ -13,13 +13,13 @@
 - in a new tab run `ngrok http 9210`
 -  Go to the `https://<ngrok generated sub domain>.ngrok.io` address in Safari. This is where you will be testing that apple pay works. 
 - Disable CORs in the browser (Develop -> Disable Cross-Origin Restrictions)
-- In another window go to  https://dashboard.stripe.com
+- In another window go to  https://dashboard.stripe.com/settings/payments/apple_pay
 - Make sure you select the correct account in the account selector in the top left of the screen
 - Go to `Settings`->`Payment Methods` -> `Apple Pay`
 - Click `+ Add new domain`
 - Add the ngrok domain the site is hosted on (<ngrok generated string>.ngrok.io)
 - Click  `Download verification file...` ('apple-developer-merchantid-domain-association')
-- Replace file in location 'support-frontend/support-frontend/public/.well-known/apple-developer-merchantid-domain-association'
+- Use to replace file in location 'support-frontend/support-frontend/public/.well-known/apple-developer-merchantid-domain-association'
 - Click `Add`, you should see this file being checked successfully (200) within the ngrok tab
 - Go back to your Safari tab with your local version of support frontend hosted on it
 - Click Single Contribution
