@@ -19,7 +19,7 @@
 - Click `+ Add new domain`
 - Add the ngrok domain the site is hosted on (<ngrok generated string>.ngrok.io)
 - Click  `Download verification file...` ('apple-developer-merchantid-domain-association')
-- Place file in location 'https://<ngrok generated string>.ngrok.io/.well-known/apple-developer-merchantid-domain-association'
+- Replace file in location 'support-frontend/support-frontend/public/.well-known/apple-developer-merchantid-domain-association'
 - Go back to your Safari tab with your local version of support frontend hosted on it
 - Click Single Contribution
 - You should see Apple Pay
