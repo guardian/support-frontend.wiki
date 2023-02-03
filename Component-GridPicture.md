@@ -8,3 +8,6 @@ GridPicture Props supplied are ->
 3. fallbackSize: string, Comma separated string for each for given media size conditions
 4. altText : string, Descriptor
 5. fallbackImgType: Image format ('jpg | png')
+
+Storybook Component ->
+http://localhost:9001/?path=/docs/grid-images-gridpicture--editions-packshot
