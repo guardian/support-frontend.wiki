@@ -12,7 +12,8 @@ GridImage Props supplied are ->
 5. imgType? : Image format ('jpg | png') 
 6. classModifiers? : string[], multiple css tag (--) modifiers
 
-
+Storybook Component ->
+http://localhost:9001/?path=/docs/grid-images-gridimage--weekly-campaign-hero
 
 
 
