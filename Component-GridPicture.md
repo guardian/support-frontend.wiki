@@ -1,16 +1,11 @@
 A React Component linking multiple Guardian Grid Image library images (https://media.gutools.co.uk/search) with a PICTURE html tag containing multiple SOURCE tags and a fallback IMG tag.
 
 Props supplied are ->
-
-sources: [GridImage Props]
-
-fallback: : ImageId, Unique identifier taken from image path in (media.gutools.co.uk/images/...)
-
-fallbackSize: string, Comma separated string for each for given media size conditions
-
-altText : string, Descriptor
-
-fallbackImgType: Image format ('jpg | png')
+1. sources: [GridImage Props]
+2. fallback: : ImageId, Unique identifier taken from image path in (media.gutools.co.uk/images/...)
+3. fallbackSize: string, Comma separated string for each for given media size conditions
+4. altText : string, Descriptor
+5. fallbackImgType: Image format ('jpg | png')
 
 
 PROCESS =>
