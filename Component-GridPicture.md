@@ -10,4 +10,4 @@ GridPicture Props supplied are ->
 5. fallbackImgType: Image format ('jpg | png')
 
 Storybook Component ->
-http://localhost:9001/?path=/docs/grid-images-gridpicture--editions-packshot
+https://support-ui.gutools.co.uk/?path=/docs/grid-images-gridpicture--editions-packshot
