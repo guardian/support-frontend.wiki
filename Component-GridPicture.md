@@ -1,3 +1,5 @@
+The GridPicture component can show completely different images at different breakpoints
+
 A React Component linking multiple Guardian Grid Image library images (https://media.gutools.co.uk/search) with a PICTURE html tag containing multiple SOURCE tags and a fallback IMG tag.
 
 Props supplied are ->
