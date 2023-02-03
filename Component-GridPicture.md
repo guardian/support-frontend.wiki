@@ -7,7 +7,6 @@ Props supplied are ->
 4. altText : string, Descriptor
 5. fallbackImgType: Image format ('jpg | png')
 
-
 PROCESS =>
 Loop through each **source**
 * Create <**picture** className=’<name>’>
