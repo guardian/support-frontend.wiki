@@ -3,9 +3,13 @@ A React Component linking multiple Guardian Grid Image library images (https://m
 Props supplied are ->
 
 sources: [GridImage Props]
+
 fallback: : ImageId, Unique identifier taken from image path in (media.gutools.co.uk/images/...)
+
 fallbackSize: string, Comma separated string for each for given media size conditions
+
 altText : string, Descriptor
+
 fallbackImgType: Image format ('jpg | png')
 
 
