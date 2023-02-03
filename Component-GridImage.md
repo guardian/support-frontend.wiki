@@ -1,3 +1,5 @@
+The GridImage component is responsive and will request different sizes of the image at the specified breakpoints
+
 A React Component linking the Guardian Grid Image library (https://media.gutools.co.uk/search) with an html IMG tag. 
 
 Props supplied are ->
