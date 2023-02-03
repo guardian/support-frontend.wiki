@@ -2,7 +2,7 @@ The GridImage component is responsive and will request different sizes of the im
 
 A React Component linking the Guardian Grid Image library (https://media.gutools.co.uk/search) with an html IMG tag. 
 
-Props supplied are ->
+GridImage Props supplied are ->
 1. gridId : ImageId, Unique identifier taken from image path in (media.gutools.co.uk/images/...)
 2. srcSizes : number[], Which crop widths to use (defined within  media.gutools.co.uk/images/<gridId>/<srcSize>.<imgType>)
 (eg: [140,500,1000])
