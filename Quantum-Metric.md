@@ -1,4 +1,4 @@
-Quantum Metric is an analytics and design platform for digital products. We (the Supporter Revenue Optimisation team) use it to better understand the customer journeys through our support.theguardian.com website. Quantum Metric have their own JavaScript SDK that runs on the support site, on condition a user has consented to this.
+Quantum Metric is an analytics and design platform for digital products. The Supporter Revenue team use it to better understand the customer journeys through our support.theguardian.com website. Quantum Metric have their own JavaScript SDK that runs on the support site, on condition a user has consented to this.
 
 ## Initialisation
 The module [quantumMetric.ts](https://github.com/guardian/support-frontend/blob/main/support-frontend/assets/helpers/tracking/quantumMetric.ts) contains the logic to add the script to the page. This logic checks a user's consent status and the `enableQuantumMetric` feature switch, if both conditions pass we add the script to the page.
