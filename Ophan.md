@@ -91,7 +91,7 @@ Example: `npf-contribution-type-toggle-AUDCountries-ANNUAL`
 |stripe-3ds-failure                                                 |CLICK |
 |stripe-3ds-success                                                 |CLICK |
 
-#### :gear: Component:** Country Dropdown
+#### :gear: Component: Country Dropdown
 
 `REGION` can be AUDCountries, Canada, EURCountries, GBPCountries, International, NZDCountries or UnitedStates.
 
