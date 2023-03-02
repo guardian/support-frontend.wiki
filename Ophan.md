@@ -1,10 +1,10 @@
-Ophan (https://github.com/guardian/ophan) is the Guardian web analytics platform. Data from Ophan also goes into the Ophan Data Lake, along with many other sources of data. We use a NPM module [ophan-tracker-js](https://www.npmjs.com/package/ophan-tracker-js) that exposes an API for tracking various component events such as `INSERT`, `VIEW`, `CLICK`. Tracking these events gives us visibility on how users interact with our page. Each page view has a record within the `PageView` table in the Data Lake, and each page view record contains a record of component events on that page view. 
+Ophan (https://github.com/guardian/ophan) is the Guardian web analytics platform. Data from Ophan also goes into the Ophan Data Lake, along with many other sources of data.  
 
 ## What component events are we tracking?
 
-### :page_facing_up: **Page:** `https://support.theguardian.com/contribute`
+We use a NPM module [ophan-tracker-js](https://www.npmjs.com/package/ophan-tracker-js) that exposes an API for tracking various component events such as `INSERT`, `VIEW`, `CLICK`. Tracking these events gives us visibility on how users interact with our page. Each page view has a record within the `PageView` table in the Data Lake, and each page view record contains a record of component events on that page view.
 
-The following component events were recorded between 01/01/2023 and 31/01/2023.
+### :page_facing_up: **Page:** `https://support.theguardian.com/contribute`
 
 #### :gear: Component: Stripe Payment Request Button
 
