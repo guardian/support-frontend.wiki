@@ -1,10 +1,12 @@
 Ophan (https://github.com/guardian/ophan) is the Guardian web analytics platform. Data from Ophan also goes into the Ophan Data Lake, along with many other sources of data. We use a NPM module [ophan-tracker-js](https://www.npmjs.com/package/ophan-tracker-js) that exposes an API for tracking various component events such as `INSERT`, `VIEW`, `CLICK`. Tracking these events gives us visibility on how users interact with our page. Each page view has a record within the `PageView` table in the Data Lake, and each page view record contains a record of component events on that page view. 
 
-### **Route:** https://support.theguardian.com/contribute
+## What component events are we tracking?
+
+### :page_facing_up: **Page:** https://support.theguardian.com/contribute
 
 The following component events were recorded between 01/01/2023 and 31/01/2023.
 
-**Component:** Stripe Payment Request Button
+#### :gear: Component: Stripe Payment Request Button
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
@@ -18,7 +20,10 @@ The following component events were recorded between 01/01/2023 and 31/01/2023.
 |browserCard-paymentAuthorised                                      |CLICK |
 |googlePay-paymentAuthorised                                        |CLICK |
 
-**Component:** Amazon Pay
+**Note:**
+The PR https://github.com/guardian/support-frontend/pull/4806 will replace the events above with more accurately labelled events.
+
+#### :gear: Component: Amazon Pay
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
@@ -26,13 +31,13 @@ The following component events were recorded between 01/01/2023 and 31/01/2023.
 |amazon-pay-login-loaded                                            |VIEW  |
 |amazon-pay-wallet-loaded                                           |VIEW  |
 
-**Component:** Recaptcha
+#### :gear: Component: Recaptcha
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
 |contributions-recaptcha-client-token-received                      |VIEW  |
 
-**Component:** Amount button clicked
+#### :gear: Component: Amount button clicked
 
 `REGION` can be `AUDCountries`, `Canada`, `EURCountries`, `GBPCountries`, `International`, `NZDCountries` or 'UnitedStates`.
 
@@ -46,7 +51,7 @@ Example: `npf-contribution-amount-toggle-AUDCountries-ANNUAL-120`, `npf-contribu
 |-------------------------------------------------------------------|------|
 |npf-contribution-amount-toggle-[`REGION`]-[`FREQUENCY`]-[`AMOUNT`] |CLICK |
 
-**Component:** Frequency tab clicked
+#### :gear: Component: Frequency tab clicked
 
 `REGION` can be `AUDCountries`, `Canada`, `EURCountries`, `GBPCountries`, `International`, `NZDCountries` or 'UnitedStates`.
 
@@ -58,13 +63,13 @@ Example: `npf-contribution-type-toggle-AUDCountries-ANNUAL`
 |-------------------------------------------------------------------|------|
 |npf-contribution-type-toggle-[`REGION`]-[`FREQUENCY`]              |CLICK |
 
-**Component:** Send to MMA link clicked on validation error for existing recurring contributors
+#### :gear: Component: Send to MMA link clicked on validation error for existing recurring contributors
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
 |send-to-mma-already-contributor                                    |CLICK |
 
-**Component:** Stripe 3ds Modal
+#### :gear: Component: Stripe 3ds Modal
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
@@ -72,7 +77,7 @@ Example: `npf-contribution-type-toggle-AUDCountries-ANNUAL`
 |stripe-3ds-failure                                                 |CLICK |
 |stripe-3ds-success                                                 |CLICK |
 
-**Component:** Country Dropdown
+#### :gear: Component:** Country Dropdown
 
 `REGION` can be `AUDCountries`, `Canada`, `EURCountries`, `GBPCountries`, `International`, `NZDCountries` or 'UnitedStates`.
 
@@ -82,7 +87,7 @@ Example: `toggle_country: AUDCountries `
 |-------------------------------------------------------------------|------|
 |toggle_country: [`REGION`]                                         |CLICK |
 
-**Component:** TBD
+:gear: **Component:** TBD
 
 Need to confirm which components trigger these events.
 
