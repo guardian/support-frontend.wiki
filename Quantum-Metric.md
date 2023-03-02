@@ -16,7 +16,7 @@ We can't guarantee Quantum Metric's script will be ready to accept `sendEvent` c
 Send AB test participations.
 
 ### sendEventSubscriptionCheckoutStart
-Paper/Guardian Weekly checkout has begun.
+Paper/Guardian Weekly checkout has initialised.
 
 ### sendEventSubscriptionCheckoutConversion
 Paper/Guardian Weekly checkout has completed with a conversion.
