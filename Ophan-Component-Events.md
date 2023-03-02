@@ -2,7 +2,7 @@ Ophan (https://github.com/guardian/ophan) is the Guardian web analytics platform
 
 ## What component events are we tracking?
 
-### :page_facing_up: **Page:** https://support.theguardian.com/contribute
+### :page_facing_up: **Page:** `https://support.theguardian.com/contribute`
 
 The following component events were recorded between 01/01/2023 and 31/01/2023.
 
@@ -96,10 +96,7 @@ Example: `toggle_country: AUDCountries `
 |-------------------------------------------------------------------|------|
 |toggle_country: [`REGION`]                                         |CLICK |
 
-:gear: **Component:** TBD
-
-Need to confirm which components trigger these events! 🤔 
-
+### :page_facing_up: **Page:** `https://support.theguardian.com/[uk|us|au|eu|int|nz|ca]/thankyou`
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
@@ -114,6 +111,8 @@ Need to confirm which components trigger these events! 🤔
 |contribution-thankyou-social-twitter                               |CLICK |
 |contribution-thankyou-survey                                       |CLICK |
 |contribution-thankyou-survey                                       |VIEW  |
+
+### :page_facing_up: **Page:** TBC 🤔 
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
