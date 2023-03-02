@@ -111,12 +111,6 @@ Example: `toggle_country: AUDCountries `
 |contribution-thankyou-social-twitter                               |CLICK |
 |contribution-thankyou-survey                                       |CLICK |
 |contribution-thankyou-survey                                       |VIEW  |
-
-### :page_facing_up: **Page:** TBC 🤔 
-
-|id                                                                 |action|
-|-------------------------------------------------------------------|------|
-|open_mobile_menu                                                   |CLICK |
 |marketing-permissions                                              |VIEW  |
 |marketing-permissions                                              |CLICK |
 |reminder-test-link-clicked                                         |VIEW  |
