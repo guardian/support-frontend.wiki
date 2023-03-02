@@ -1,8 +1,12 @@
 Ophan (https://github.com/guardian/ophan) is the Guardian web analytics platform. Data from Ophan also goes into the Ophan Data Lake, along with many other sources of data.  
 
-## What component events are we tracking?
+## How do we track component events?
 
 We use a NPM module [ophan-tracker-js](https://www.npmjs.com/package/ophan-tracker-js) that exposes an API for tracking various component events such as `INSERT`, `VIEW`, `CLICK`. Tracking these events gives us visibility on how users interact with our page. Each page view has a record within the `PageView` table in the Data Lake, and each page view record contains a record of component events recorded on that page view.
+
+The helper module [behaviour.ts](https://github.com/guardian/support-frontend/blob/main/support-frontend/assets/helpers/tracking/behaviour.ts) exposes functions we can use to track these events, eg. `trackThankYouPageLoaded`, `trackComponentClick`, `trackCheckoutSubmitAttempt` and `trackComponentLoad`. 
+
+## What component events are we tracking?
 
 ### :page_facing_up: **Page:** Contributions Checkout 
 **URL:** `https://support.theguardian.com/contribute`
