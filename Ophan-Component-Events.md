@@ -31,6 +31,15 @@ The PR https://github.com/guardian/support-frontend/pull/4806 will replace the e
 |amazon-pay-login-loaded                                            |VIEW  |
 |amazon-pay-wallet-loaded                                           |VIEW  |
 
+#### :gear: Component: Paypal Recurring Submit Button
+
+Triggered via the `trackCheckoutSubmitAttempt` function `onClick`.
+
+|id                                                                 |action|
+|-------------------------------------------------------------------|------|
+|PayPal-ANNUAL-submit                                               |CLICK |
+|PayPal-MONTHLY-submit                                              |CLICK |
+
 #### :gear: Component: Recaptcha
 
 |id                                                                 |action|
@@ -91,11 +100,6 @@ Example: `toggle_country: AUDCountries `
 
 Need to confirm which components trigger these events! 🤔 
 
-|id                                                                 |action|
-|-------------------------------------------------------------------|------|
-|None-MONTHLY-submit                                                |CLICK |
-|PayPal-ANNUAL-submit                                               |CLICK |
-|PayPal-MONTHLY-submit                                              |CLICK |
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
