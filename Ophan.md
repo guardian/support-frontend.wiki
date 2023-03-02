@@ -4,7 +4,7 @@ Ophan (https://github.com/guardian/ophan) is the Guardian web analytics platform
 
 We use a NPM module [ophan-tracker-js](https://www.npmjs.com/package/ophan-tracker-js) that exposes an API for tracking various component events such as `INSERT`, `VIEW`, `CLICK`. Tracking these events gives us visibility on how users interact with our page. Each page view has a record within the `PageView` table in the Data Lake, and each page view record contains a record of component events recorded on that page view.
 
-### :page_facing_up: **Page:** `https://support.theguardian.com/contribute`
+### :page_facing_up: **Page:** Contributions Checkout (`https://support.theguardian.com/contribute`)
 
 #### :gear: Component: Stripe Payment Request Button
 
@@ -96,7 +96,7 @@ Example: `toggle_country: AUDCountries `
 |-------------------------------------------------------------------|------|
 |toggle_country: [`REGION`]                                         |CLICK |
 
-### :page_facing_up: **Page:** `https://support.theguardian.com/[uk|us|au|eu|int|nz|ca]/thankyou`
+### :page_facing_up: **Page:** Contributions Thank You page (`https://support.theguardian.com/[uk|us|au|eu|int|nz|ca]/thankyou`)
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
