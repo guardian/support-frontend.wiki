@@ -39,9 +39,9 @@ The PR https://github.com/guardian/support-frontend/pull/4806 will replace the e
 
 #### :gear: Component: Amount button clicked
 
-`REGION` can be `AUDCountries`, `Canada`, `EURCountries`, `GBPCountries`, `International`, `NZDCountries` or 'UnitedStates`.
+`REGION` can be AUDCountries, Canada, EURCountries, GBPCountries, International, NZDCountries or UnitedStates.
 
-`FREQUENCY` can be "ANNUAL", "MONTHLY" or "ONE_OFF".
+`FREQUENCY` can be ANNUAL, MONTHLY or ONE_OFF.
 
 `AMOUNT` is a number or "other".
 
@@ -53,9 +53,9 @@ Example: `npf-contribution-amount-toggle-AUDCountries-ANNUAL-120`, `npf-contribu
 
 #### :gear: Component: Frequency tab clicked
 
-`REGION` can be `AUDCountries`, `Canada`, `EURCountries`, `GBPCountries`, `International`, `NZDCountries` or 'UnitedStates`.
+`REGION` can be AUDCountries, Canada, EURCountries, GBPCountries, International, NZDCountries or UnitedStates.
 
-`FREQUENCY` can be "ANNUAL", "MONTHLY" or "ONE_OFF".
+`FREQUENCY` can be ANNUAL, MONTHLY or ONE_OFF.
 
 Example: `npf-contribution-type-toggle-AUDCountries-ANNUAL`
 
@@ -79,7 +79,7 @@ Example: `npf-contribution-type-toggle-AUDCountries-ANNUAL`
 
 #### :gear: Component:** Country Dropdown
 
-`REGION` can be `AUDCountries`, `Canada`, `EURCountries`, `GBPCountries`, `International`, `NZDCountries` or 'UnitedStates`.
+`REGION` can be AUDCountries, Canada, EURCountries, GBPCountries, International, NZDCountries or UnitedStates.
 
 Example: `toggle_country: AUDCountries `
 
@@ -89,7 +89,7 @@ Example: `toggle_country: AUDCountries `
 
 :gear: **Component:** TBD
 
-Need to confirm which components trigger these events.
+Need to confirm which components trigger these events! 🤔 
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
