@@ -13,22 +13,26 @@ The helper module [behaviour.ts](https://github.com/guardian/support-frontend/bl
 
 #### :gear: Component: Stripe Payment Request Button
 
-**Note:**
-The PR https://github.com/guardian/support-frontend/pull/4806 will replace these events with more accurately labelled events.
+|id                                                                 |action|
+|-------------------------------------------------------------------|------|
+|StripePaymentRequestButton-PAY_NOW                                 |INSERT|
+|StripePaymentRequestButton-GOOGLE_PAY                              |INSERT|
+|StripeApplePay-APPLE_PAY                                           |INSERT|
+|StripePaymentRequestButton-PAY_NOW                                 |CLICK|
+|StripePaymentRequestButton-GOOGLE_PAY                              |CLICK|
+|StripeApplePay-APPLE_PAY                                           |CLICK|
+
+#### :gear: Component: Payment Method Selector
+
+`METHOD` can be DirectDebit, Stripe, PayPal, Sepa, ExistingCard, ExistingDirectDebit or AmazonPay.
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
-|StripeApplePay-displayed                                           |VIEW  |
-|StripeApplePay-loaded                                              |VIEW  |
-|StripePaymentRequestButton-displayed                               |VIEW  |
-|StripePaymentRequestButton-loaded                                  |CLICK |
-|StripePaymentRequestButton-loaded                                  |VIEW  |
-|apple-pay-clicked                                                  |CLICK |
-|applePay-paymentAuthorised                                         |CLICK |
-|browserCard-paymentAuthorised                                      |CLICK |
-|googlePay-paymentAuthorised                                        |CLICK |
+|payment-method-selector-[`METHOD`]                                 |INSERT|
+|payment-method-selector-[`METHOD`]                                 |CLICK |
 
-#### :gear: Component: Amazon Pay
+
+#### :gear: Component: Amazon Pay Modal
 
 |id                                                                 |action|
 |-------------------------------------------------------------------|------|
