@@ -8,7 +8,7 @@ The helper module [behaviour.ts](https://github.com/guardian/support-frontend/bl
 
 ## What component events are we tracking?
 
-### :page_facing_up: **Page:** Contributions Checkout 
+### :page_facing_up: **Page:** Support Checkout 
 **URL:** `https://support.theguardian.com/contribute`
 
 #### :gear: Component: Stripe Payment Request Button
