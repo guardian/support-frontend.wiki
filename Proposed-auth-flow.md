@@ -1,5 +1,3 @@
-# Proposed auth flow
-
 ```mermaid
 sequenceDiagram
   autonumber
@@ -34,5 +32,3 @@ sequenceDiagram
 6. Same as (3).
 7. Same as (4).
 8. As the user isn't signed in, no calls to APIs will be possible and the response to the request will have no access to ID claims.  Nevertheless, the response will still succeed.
-
-
