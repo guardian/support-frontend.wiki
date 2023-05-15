@@ -1,3 +1,5 @@
+# Proposed auth flow
+
 ```mermaid
 sequenceDiagram
   autonumber
@@ -20,3 +22,8 @@ sequenceDiagram
     end
   end
 ```
+
+## Notes
+1. Browser makes a request to a support-frontend endpoint that is wrapped in a `MaybeAuthenticatedAction`.
+2. The request includes a `GU_ID_TOKEN` cookie and a `GU_ACCESS_TOKEN` cookie containing an ID and an access token respectively.  These are verified and used to create a `User` instance, which is available for subsequent processing in the requested action.
+ 
