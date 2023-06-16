@@ -62,6 +62,7 @@
   + [Updating the acquisitions model](https://github.com/guardian/support-frontend/wiki/Updating-the-ophan-acquisitions-model)
   + [Runscope testing](https://github.com/guardian/support-frontend/wiki/runscope-testing)
   + [Scala Steward for dependency management](https://github.com/guardian/support-frontend/wiki/scala-steward)
+  + [Alarm Investigations](https://github.com/guardian/support-frontend/wiki/Alarm-Investigations)
 
 
 #### 1️⃣ Quickstarts
