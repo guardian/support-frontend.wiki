@@ -8,6 +8,6 @@
 
 When the script runs, it searches for emails from AWS which it hasn’t already processed, adds a line to the spreadsheet for each one, and then applies a label to the email to mark that it has been processed.
 
-## Editing the script
+## Editing the script
 
 If you’ve made changes to the script, you should create a new deployment version by clicking on Deploy > Manage Deployments > Edit (pencil icon) > Version (drop-down) > New Version, entering a description and clicking Deploy. It’s also worth looking at the timers to make sure that they’re running against the new version.
