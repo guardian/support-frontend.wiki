@@ -12,14 +12,14 @@ You might have gotten a message on your PR or noticed the message on google chat
 
 <img width="519" alt="Test_-_Chat" src="https://user-images.githubusercontent.com/1672034/74966822-bd932080-540f-11ea-9a6d-be06fc7f1547.png">
 
-### 2. Start with the post deploy test run build
+### 2. Start with the post deploy test run workflow
 
 We have a build running `sbt selenium:test` on every merge commit to main. If there's been a failure, the first place to look is as the output of this command.
 
-[Open the project](https://teamcity.gutools.co.uk/buildConfiguration/memsub_Support_SupportFrontendPostDeployTests?branch=%3Cdefault%3E&mode=builds) and you should see a failing build.
+[Open the workflow](https://github.com/guardian/support-frontend/actions/workflows/support-frontend-post-deploy-tests.yml) and you should see a failing build.
 
-Click into the build and check the build log to see what failed.  You might need to scroll down to the bottom.
-
+Click into the details and check the build log to see what failed.  You might need to scroll down to the bottom.
+You have the option to re-run the failed job.
 
 
 ### 3. Check BrowserStack
