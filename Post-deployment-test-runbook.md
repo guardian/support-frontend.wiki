@@ -16,7 +16,7 @@ You might have gotten a message on your PR or noticed the message on google chat
 
 We have a build running `sbt selenium:test` on every merge commit to main. If there's been a failure, the first place to look is as the output of this command.
 
-[Open the project](https://teamcity.gutools.co.uk/buildConfiguration/memsub_Support_SupportFrontendPostDeployTests?branch=%3Cdefault%3E&mode=builds) and you should see a failing build.
+[Open the project](https://github.com/guardian/support-frontend/actions/runs/${RUN_ID}) and you should see a failing build.
 
 Click into the build and check the build log to see what failed.  You might need to scroll down to the bottom.
 
