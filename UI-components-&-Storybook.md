@@ -3,7 +3,14 @@ We use [Storybook](https://storybook.js.org) as a UI library and UI dev environm
 <img width="1268" alt="screenshot 2019-02-14 at 6 27 27 pm" src="https://user-images.githubusercontent.com/11539094/52808604-32f24580-3086-11e9-83f4-ed1a47e41a98.png">
 
 ## Browsing components
-The library is automatically deployed from the `master` branch at [https://support-ui.gutools.co.uk](https://support-ui.gutools.co.uk). 
+
+We publish our storybooks using Chromatic: replacing “branch” in the following link with a branchname will give a link to the storybook for that branch:
+
+```
+https://<branch>--62e115310aef0868687b2322.chromatic.com
+```
+
+(For clickability, here’s a link for [the storybook for the main branch](https://main--62e115310aef0868687b2322.chromatic.com).)
 
 ## Creating components
 While running `./devrun.sh`, browse to `https://support-ui.thegulocal.com`.
