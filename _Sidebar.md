@@ -63,7 +63,7 @@
   + [Runscope testing](https://github.com/guardian/support-frontend/wiki/runscope-testing)
   + [Scala Steward for dependency management](https://github.com/guardian/support-frontend/wiki/scala-steward)
   + [Alarm Investigations](https://github.com/guardian/support-frontend/wiki/Alarm-Investigations)
-
+  + [Authentication](https://github.com/guardian/support-frontend/wiki/Proposed-auth-flow)
 
 #### 1️⃣ Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
