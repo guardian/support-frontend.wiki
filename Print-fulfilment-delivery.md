@@ -50,3 +50,16 @@ In a month starting on Monday 1st the above requirements give us the following d
 | Sun 7th              | 19th     |
 
 
+## fulfilment-date-calculator
+
+The [fulfilment-date-calculator](https://github.com/guardian/support-service-lambdas/tree/main/handlers/fulfilment-date-calculator) does some date calculations related to fulfilment, putting the results in a few files in S3:
+
+> - first available date for holiday stops
+> - target processing date for holiday stops
+> - delivery address change effective date
+
+Could support-frontend call that to find candidate first delivery dates to offer users on the checkout?
+
+This was explored in [this trello card](https://trello.com/c/bovZtRnp/151-utilise-fulfilment-date-calculator-to-centralise-logic-for-fulfilment-dates), with the conclusion that it can’t be: the file format is awkward to consume (and would require consuming multiple files in the frontend to establish the dates), and we need a 5-week lookahead, which the calculator can’t do.
+
+However, I’m not sure where the 5-week lookahead requirement came from, and suspect it might be a mistake. In [the original PR introducing it](https://github.com/guardian/support-frontend/pull/2029#pullrequestreview-273245463) there was some discussion of it, and it’s unclear whether this is an actual product requirement.
