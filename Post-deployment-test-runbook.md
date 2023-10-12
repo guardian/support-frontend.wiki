@@ -14,9 +14,16 @@ You might have gotten a message on your PR or noticed the message on google chat
 
 ### 2. Start with the post deploy test run workflow
 
-We have a build running `sbt selenium:test` on every merge commit to main. If there's been a failure, the first place to look is as the output of this command.
+At the time of writing we have two test workflows running concurrently, the end-of-life Scala Selenium tests and the newer Playwright tests.
 
-[Open the workflow](https://github.com/guardian/support-frontend/actions/workflows/support-frontend-post-deploy-tests.yml) and you should see a failing build.
+Depending on which tests have been migrated over from selenium to Playwright you may find that the tests have failed as part of the Selenium workflow, or the Playwright workflow, or both.
+
+For the Playwright tests we have an npm script `pw-browserstack-test` on every pull_request to main that also has the `Seen-on-prod` label attached to it (from [prout](https://github.com/guardian/prout)). For the Selenium tests `sbt selenium:test` is run on every merge commit to main.
+
+If there's been a failure, the first place to look is as the output of either of these commands.
+
+To see the failing build, [Open the playwright workflow](https://github.com/guardian/support-frontend/actions/workflows/playwright.yaml) or
+[Open the selenium workflow](https://github.com/guardian/support-frontend/actions/workflows/support-frontend-post-deploy-tests.yml).
 
 Click into the details and check the build log to see what failed.  You might need to scroll down to the bottom.
 You have the option to re-run the failed job.
