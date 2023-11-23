@@ -16,7 +16,7 @@ To create a new campaign
 1. Add the switch to [Switches.scala](./app/admin/settings/Switches.scala) under `CampaignSwitches` as
 `switchName: Option[Switch] = None`
 
-![An screenshow of the steps to adding a campaign switch in RRCP](./wiki-images/add-campaign-switches.png)
+![A screenshot of the steps to adding a campaign switch in RRCP](https://raw.githubusercontent.com/guardian/support-frontend/main/support-frontend/wiki-images/add-campaign-switches.png)
 
 #### CODE / Local testing
 To test in code, you would need to follow step 1. on
