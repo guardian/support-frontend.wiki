@@ -13,7 +13,7 @@ To create a new campaign
 1. Go to the [RRCP switchboard](https://support.gutools.co.uk/switches)
 1. Create a new switch under "Campaign switches"
 1. Save the switchboard
-1. Add the switch to [Switches.scala](./app/admin/settings/Switches.scala) under `CampaignSwitches` as
+1. Add the switch to [Switches.scala](https://github.com/guardian/support-frontend/blob/main/support-frontend/app/admin/settings/Switches.scala) under `CampaignSwitches` as
 `switchName: Option[Switch] = None`
 
 ![A screenshot of the steps to adding a campaign switch in RRCP](https://raw.githubusercontent.com/guardian/support-frontend/main/support-frontend/wiki-images/add-campaign-switches.png)
@@ -23,7 +23,7 @@ To test in code, you would need to follow step 1. on
 [the CODE switchboard](https://support.code.dev-gutools.co.uk/switches).
 
 To test locally, copy the `switches_v2.json` file stored in S3 to the specified path in
-[`DEV.public.conf`](./conf/DEV.public.conf) ie. `~/.gu/support-admin-console/switches_v2.json`.
+[`DEV.public.conf`](https://github.com/guardian/support-frontend/blob/main/support-frontend/conf/DEV.public.conf#L48) ie. `~/.gu/support-admin-console/switches_v2.json`.
 
 ```bash
 # Make sure you have Janus credentials and `~/.gu/support-admin-console` exists
