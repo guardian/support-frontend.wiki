@@ -50,7 +50,7 @@
   + [GridPicture](https://github.com/guardian/support-frontend/wiki/Component-GridPicture)
 
 #### 📚 Other Reference
-  + [Authentication](https://github.com/guardian/support-frontend/wiki/Proposed-auth-flow)
+  + [Authentication](https://github.com/guardian/support-frontend/wiki/authentication-flow)
   + [Switchboard](https://github.com/guardian/support-frontend/wiki/Switchboard)
   + [How to make a fake contribution](https://github.com/guardian/support-frontend/wiki/Make-a-fake-contribution-from-the-live-page)
   + [The epic and banner](https://github.com/guardian/support-frontend/wiki/Epic-And-Banner)
