@@ -1,7 +1,7 @@
 On some pages we use Server Side Rendering (SSR) to add pre-rendered HTML to the page, this means that users on slow connections see something much sooner than they otherwise would and may also help with SEO.
 
 ### How it works
-* Pages which should be rendered on the server are defined in [ssrPages.js](https://github.com/guardian/support-frontend/blob/master/support-frontend/assets/helpers/render/ssrPages.js)
+* Pages which should be rendered on the server are defined in [ssrPages.js](https://github.com/guardian/support-frontend/blob/master/support-frontend/assets/helpers/rendering/ssrPages.js)
 ```
 export const pages = [
   {
