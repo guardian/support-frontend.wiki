@@ -19,15 +19,14 @@ Everything that builds support-frontend is kicked off via npm/yarn scripts, whic
 
 We use webpack to build all of our client-side assets. It takes inputs like the following:
 
--   JavaScript source files
+-   JS/TS source files
+-   .tsx React component files
 -   SCSS
--   Raw Images
 
 and outputs web-ready assets:
 
 -   Bundled and minified JavaScript
 -   CSS
--   Optimised and hashed images
 
 
 ### The **Four** Components of Webpack
@@ -44,7 +43,13 @@ There are four steps involved in the Webpack build pipeline.
 
 ### The Config File
 
-Webpack configuration is managed via a single file, which in this project is named `webpack.config.js`. This outputs a JavaScript object containing your chosen options, and typically will include the following sections:
+Webpack configuration is typically managed via a single file, but due to every page on the support site being in effect its own self-contained React app we use a slightly more complex setup.
+
+Our various entrypoints are found in `webpack.entryPoints.js`, and loaded via `webpack.common.js`. The common config itself is consumed by `webpack.dev.js` and `webpack.prod.js` to serve our different needs for bundling in the two environments.
+
+There is also a simplified Webpack setup for server-side rendering, via `webpack.ssr.js`.
+
+Despite the complexity in this specific project, the fundamentals of a Webpack config file remain the same. It should export a JavaScript object containing your chosen options, and typically will include the following sections:
 
 ```js
 module.exports = {
@@ -112,28 +117,6 @@ The `module` section contains a series of 'rules' for different types of input f
 > A JavaScript compiler.<sup><a id="fnr.2" class="footref" href="#fn.2">2</a></sup>
 
 There are plenty of recent (and not-so-recent) additions to JavaScript that make it much more pleasant to write. Unfortunately, only up-to-date browsers support a lot of these features. Babel solves this problem by allowing you to write your source code using modern JavaScript features, and then having that transpile to older JavaScript supported by a wider range of browsers. It even allows you to specify the list of browsers that you want to support, so that it converts exactly what it needs to, no more, no less.
-
-### JSX and Flow
-
-Neither JSX nor Flow are valid JavaScript, and thus code that makes use of them will not run in a browser:
-
-```jsx
-function getGreeting(useFormal: boolean): string {
-
-  return useFormal ? 'Hello' : 'Hi';
-
-}
-
-function HelloSomeone(props: PropTypes) {
-
-  const greeting = getGreeting(props.useFormal);
-
-  return <p className="hello">{greeting} {props.name}!</p>;
-
-}
-```
-
-Babel, however, is able to understand JSX and flow, and with the appropriate plugins can convert them into the corresponding JavaScript. The transformation process strips out Flow types, and transforms JSX into function calls, for example `React.createElement()`.
 
 ### Plugins and Presets
 
