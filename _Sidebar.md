@@ -41,7 +41,6 @@
   + [Automated IT tests](https://github.com/guardian/support-frontend/wiki/Automated-IT-Tests)
 
 #### 📊 AB Testing
-  + [AB Testing with Google Optimize](https://github.com/guardian/support-frontend/wiki/AB-Testing-with-google-optimize)
   + [Client-side AB testing](https://github.com/guardian/support-frontend/wiki/Client-side-AB-Testing)
   + [Server-side AB testing](https://github.com/guardian/support-frontend/wiki/Server-side-AB-testing)
 
