@@ -1,13 +1,13 @@
 We use [Google Tag Manager](https://tagmanager.google.com/) for managing a number of third party tags on the support site. Google Tag Manager (GTM) is a free tool provided by Google that allows website owners to manage and deploy various types of tags on their websites without having to modify the site code directly. Tags are snippets of code or tracking pixels that collect data and send it to third-party tools, such as analytics platforms, advertising platforms, or other marketing tools.
 
-## Benefits of using Tag Manager include:
+Benefits of using Tag Manager include:
 
 * Granular consent checks for each tag.
 * Tag configuration accessible to non-engineers.
 * Tag version history is available through the GTM console.
 * GTM preview mode is available, which is useful for debugging.
 
-## Active Tags in GTM
+### Active Tags in GTM
 
 | Name | Description | Type | Triggers | Exception |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
