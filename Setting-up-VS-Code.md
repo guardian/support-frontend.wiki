@@ -8,4 +8,4 @@ We have included recommended extensions in the `.vscode/extensions.json` file. W
 
 
 ## Configuration
-We've included an example `settings.json` file at `.vscode/settings.json.recommended`. Use this in your workspace, copying the contents to a new file in `.vscode/settings.json` file to get eslint and prettier type checking as you save, while preventing VS Code from auto formatting code wrongly.
+We've included an example/recommended `settings.json` file at `.vscode/settings.json.recommended`. Use this in your workspace by copying the contents to a new file at `.vscode/settings.json`, this will enable `eslint` and `prettier` type checking as you save, while preventing VS Code from auto formatting code wrongly.
