@@ -4,7 +4,7 @@ VS Code can do inline `prettier` and `eslint` checks and it's the bees knees and
 
 
 ## Extensions
-We have recommended settings in the `.vscode/extensions.json` file. When you open the project in VS Code you'll be prompted to install them, we recommend you do as they'll make development easier!
+We have included recommended extensions in the `.vscode/extensions.json` file. When you open the project in VS Code you'll be prompted to install them, we recommend you do as they'll make development easier!
 
 
 ## Configuration
