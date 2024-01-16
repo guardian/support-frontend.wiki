@@ -4,9 +4,8 @@ The action is named "Deploy Fastly Snippets". Note: There are 2 actions named "D
 
 <img width="1191" alt="Screenshot 2023-11-09 at 17 14 29" src="https://github.com/guardian/support-frontend/assets/31692/d43b7294-bbd1-4b74-9d89-bc6ae4f15326">
 
-The action has corresponding secret values for the `FASTLY_API_TOKEN` and `FASTLY_SERVICE_ID` set using [GitHub Environments](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment).
+The action's process is the standard Fastly process that we currently do via the Fastly console:
 
-The process is the standard Fastly process that we currently do via the Fastly UI (and is hopefully evident in the script):
 - Find the service's active version
 - Clone this version
 - Copy the snippet to that version
