@@ -1,5 +1,3 @@
-<!-- all sections optional, delete any you don't need -->
-## What are you doing in this PR?
 We can deploy [Fastly's regular snippets](https://docs.fastly.com/en/guides/using-regular-vcl-snippets) via the `workflow_dispatch` of an action.
 
 The action is named `Deploy Fastly Snippets`. Note: There are 2 actions `Deploy Fastly Snippets`, one has been manually disabled and is now deprecated, the active one can be accessed [here](https://github.com/guardian/support-frontend/actions/workflows/deploy-fastly-snippets.yaml).
