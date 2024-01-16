@@ -1,6 +1,6 @@
 We have the ability to add [Fastly regular VCL snippets](https://docs.fastly.com/en/guides/using-regular-vcl-snippets) in code at https://github.com/guardian/support-frontend/tree/main/support-frontend/conf/fastly-snippets, and deploy via a Github action.
 
-The action is named `Deploy Fastly Snippets`. Note: There are 2 actions `Deploy Fastly Snippets`, one has been manually disabled and is now deprecated, the active one can be accessed [here](https://github.com/guardian/support-frontend/actions/workflows/deploy-fastly-snippets.yaml).
+The action is named "Deploy Fastly Snippets". Note: There are 2 actions named "Deploy Fastly Snippets", one is deprecated and has been manually deployed, the active one can be accessed [here](https://github.com/guardian/support-frontend/actions/workflows/deploy-fastly-snippets.yaml).
 
 <img width="1191" alt="Screenshot 2023-11-09 at 17 14 29" src="https://github.com/guardian/support-frontend/assets/31692/d43b7294-bbd1-4b74-9d89-bc6ae4f15326">
 
