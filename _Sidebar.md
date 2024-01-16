@@ -63,6 +63,7 @@
   + [Scala Steward for dependency management](https://github.com/guardian/support-frontend/wiki/scala-steward)
   + [Alarm Investigations](https://github.com/guardian/support-frontend/wiki/Alarm-Investigations)
   + [Ticker data](https://github.com/guardian/support-frontend/wiki/Ticker-data)
+  + [Editing Fastly VCL Snippets](https://github.com/guardian/support-frontend/wiki/Editing-Fastly-VCL-Snippets)
 
 #### 1️⃣ Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
