@@ -38,6 +38,7 @@
   + [Test Users](https://github.com/guardian/support-frontend/wiki/Test-users)
   + [Deploying to CODE](https://github.com/guardian/support-frontend/wiki/Deploying-to-code)
   + [Automated IT tests](https://github.com/guardian/support-frontend/wiki/Automated-IT-Tests)
+  + [Deploying Fastly VCL Snippets](https://github.com/guardian/support-frontend/wiki/Deploying-Fastly-VCL-Snippets)
 
 #### 📊 AB Testing
   + [Client-side AB testing](https://github.com/guardian/support-frontend/wiki/Client-side-AB-Testing)
@@ -63,7 +64,6 @@
   + [Scala Steward for dependency management](https://github.com/guardian/support-frontend/wiki/scala-steward)
   + [Alarm Investigations](https://github.com/guardian/support-frontend/wiki/Alarm-Investigations)
   + [Ticker data](https://github.com/guardian/support-frontend/wiki/Ticker-data)
-  + [Editing Fastly VCL Snippets](https://github.com/guardian/support-frontend/wiki/Editing-Fastly-VCL-Snippets)
 
 #### 1️⃣ Quickstarts
   + [Component](https://github.com/guardian/support-frontend/wiki/Quickstart:-Component)
