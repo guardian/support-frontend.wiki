@@ -10,15 +10,11 @@ If there's a **problem with the tests**, you can take a breath and find out if t
 
 You might have gotten a message on your PR or noticed the message on google chat. Reply to the automated message on google chat to let others know you're looking into it!
 
-<img width="519" alt="Test_-_Chat" src="https://user-images.githubusercontent.com/1672034/74966822-bd932080-540f-11ea-9a6d-be06fc7f1547.png">
+<img width="599" alt="Screenshot 2024-03-19 at 11 53 34" src="https://github.com/guardian/support-frontend/assets/1590704/9865cb2b-c035-45fa-83cc-db08629843be">
 
 ### 2. Start with the post deploy test run workflow
 
-At the time of writing we have two test workflows running concurrently, the end-of-life Scala Selenium tests and the newer Playwright tests.
-
-Depending on which tests have been migrated over from selenium to Playwright you may find that the tests have failed as part of the Selenium workflow, or the Playwright workflow, or both.
-
-For the Playwright tests we have an npm script `pw-browserstack-test` on every pull_request to main that also has the `Seen-on-prod` label attached to it (from [prout](https://github.com/guardian/prout)). For the Selenium tests `sbt selenium:test` is run on every merge commit to main.
+The `E2E` Github Action runs on every pull_request to `main` that also has the `Seen-on-prod` label attached to it (from [prout](https://github.com/guardian/prout)). The action runs a suite of Playwright tests via the npm script `pw-browserstack-test`.  
 
 If there's been a failure, the first place to look is as the output of either of these commands.
 
