@@ -14,16 +14,11 @@ You might have gotten a message on your PR or noticed the message on google chat
 
 ### 2. Start with the post deploy test run workflow
 
-The `E2E` Github Action runs on every pull_request to `main` that also has the `Seen-on-prod` label attached to it (from [prout](https://github.com/guardian/prout)). The action runs a suite of Playwright tests via the npm script `pw-browserstack-test`.  
+The `E2E` Github Action runs on every pull_request to `main` that also has the `Seen-on-prod` label attached to it (from [prout](https://github.com/guardian/prout)). The action runs a suite of Playwright tests against the live site in Browserstack via the npm script `pw-browserstack-test`.  
 
-If there's been a failure, the first place to look is as the output of either of these commands.
+If there's been a failure, the first place to look is as the output of this command in the failing build's corresponding workflow run. To see the failing build, [Open the playwright workflow](https://github.com/guardian/support-frontend/actions/workflows/playwright.yaml). Click into the details and check the build log to see what failed. You might need to scroll down to the bottom.
 
-To see the failing build, [Open the playwright workflow](https://github.com/guardian/support-frontend/actions/workflows/playwright.yaml) or
-[Open the selenium workflow](https://github.com/guardian/support-frontend/actions/workflows/support-frontend-post-deploy-tests.yml).
-
-Click into the details and check the build log to see what failed.  You might need to scroll down to the bottom.
 You have the option to re-run the failed job.
-
 
 ### 3. Check BrowserStack
 
