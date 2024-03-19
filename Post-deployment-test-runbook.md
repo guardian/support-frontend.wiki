@@ -12,7 +12,7 @@ You might have gotten a message on your PR or noticed the message on google chat
 
 <img width="599" alt="Screenshot 2024-03-19 at 11 53 34" src="https://github.com/guardian/support-frontend/assets/1590704/9865cb2b-c035-45fa-83cc-db08629843be">
 
-### 2. Start with the post deploy test run workflow
+### 2. Check the post deploy test run workflow
 
 The `E2E` Github Action runs on every pull_request to `main` that also has the `Seen-on-prod` label attached to it (from [prout](https://github.com/guardian/prout)). The action runs a suite of Playwright tests against the live site in Browserstack via the npm script `pw-browserstack-test`.  
 
@@ -22,16 +22,12 @@ You have the option to re-run the failed job.
 
 ### 3. Check BrowserStack
 
-For some reason we have **4 test runs** appearing in browserstack for every deployment, and these run on browserstack on Windows 10/Google Chrome.
+You can view the Builds/Sessions in Browserstack that correspond to a failing worklow run by clicking the "Visit next to see related sessions" link in the Google Chat notification. This will take you directly to a view in Browserstack such as the [example](https://automate.browserstack.com/dashboard/v2/search?query=playwright-build-2adf698) below. 
 
-[Open browser stack](https://automate.browserstack.com/dashboard/v2/builds/31f35a1d9bccc9d45360aa7bfd651fcd9e1499d0).  It's not usually clear which of the runs was the failing one, as from browserstack's point of view it usually did everything successfully.  Sometimes it's a case of looking at which one spent the longest running, or just going through all of them.
+<img width="1296" alt="Screenshot 2024-03-19 at 14 46 14" src="https://github.com/guardian/support-frontend/assets/1590704/62033aa0-8906-430d-909e-e539aa4c9914">
 
-The clue if the test has timed out waiting for an element, is to find a really long period of yellow lines 
-```
-no such element: Unable to locate element: {"method":"css selector","selector":".thank\-you\-stage"}
-```
-<img width="1062" alt="timeouts in browserstack" src="https://user-images.githubusercontent.com/7304387/148078210-54584a0b-e6ef-4422-8333-0d9cbc254d52.png">
-
+If all tests passed on their first attempt you'd see 1 Browsertack build/session. However because Playwright is configured to give a failing test 1 opportunity to retry a failed workflow run will have multiple corresponding Browsertack builds/sessions. The reason for this is that when a build/session encounters a failed test it will terminate and be marked as "Failed". A new build/session will begin starting with a retry of the failed test from the previous build/session. If the retry fails it will terminate the build/session marking it as "Failed" and resume testing in a new build/session. If the retry passes all remaining tests will be run within the same build/session, as long as no other test failures occur.
+ 
 ## FAQ
 
 ### I've clicked the link but can't see the BrowserStack test results??
