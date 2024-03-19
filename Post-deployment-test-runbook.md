@@ -27,6 +27,16 @@ You can view the Builds/Sessions in Browserstack that correspond to a failing wo
 <img width="1296" alt="Screenshot 2024-03-19 at 14 46 14" src="https://github.com/guardian/support-frontend/assets/1590704/62033aa0-8906-430d-909e-e539aa4c9914">
 
 If all tests passed on their first attempt you'd see 1 Browsertack build/session. However because Playwright is configured to give a failing test 1 opportunity to retry a failed workflow run will have multiple corresponding Browsertack builds/sessions. The reason for this is that when a build/session encounters a failed test it will terminate and be marked as "Failed". A new build/session will begin starting with a retry of the failed test from the previous build/session. If the retry fails it will terminate the build/session marking it as "Failed" and resume testing in a new build/session. If the retry passes all remaining tests will be run within the same build/session, as long as no other test failures occur.
+
+In the example above:
+
+`playwright-build-2adf698-14 Mar 2024 14:18:14` encountered a failing test (`failed-test-1`) and terminated and was marked as "Failed".
+`playwright-build-2adf698-14 Mar 2024 14:21:08` retried `failed-test-1`, which passed, testing resumed within the same build/session, however a 2nd failing test (`failed-test-2`) was encountered so the build/session terminated and was marked as "Failed".
+`
+`playwright-build-2adf698-14 Mar 2024 14:27:05` retried `failed-test-2`, which failed again, so the build/session terminated and was marked as "Failed".
+`playwright-build-2adf698-14 Mar 2024 14:29:06` the remaining tests were executed within this build/session and all passed, so this was marked as "Passes"
+
+Because 1 a test failed twice (including a retry) the action flagged this as failed workflow run, and the team were notified via Google Chat.
  
 ## FAQ
 
