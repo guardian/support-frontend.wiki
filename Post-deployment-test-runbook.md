@@ -30,11 +30,10 @@ If all tests passed on their first attempt you'd see 1 Browsertack build/session
 
 In the example above:
 
-`playwright-build-2adf698-14 Mar 2024 14:18:14` encountered a failing test (`failed-test-1`) and terminated and was marked as "Failed".
-`playwright-build-2adf698-14 Mar 2024 14:21:08` retried `failed-test-1`, which passed, testing resumed within the same build/session, however a 2nd failing test (`failed-test-2`) was encountered so the build/session terminated and was marked as "Failed".
-`
-`playwright-build-2adf698-14 Mar 2024 14:27:05` retried `failed-test-2`, which failed again, so the build/session terminated and was marked as "Failed".
-`playwright-build-2adf698-14 Mar 2024 14:29:06` the remaining tests were executed within this build/session and all passed, so this was marked as "Passes"
+* `playwright-build-2adf698-14 Mar 2024 14:18:14` encountered a failing test (`failed-test-1`) and terminated and was marked as "Failed".
+* `playwright-build-2adf698-14 Mar 2024 14:21:08` retried `failed-test-1`, which passed, testing resumed within the same build/session, however a 2nd failing test (`failed-test-2`) was encountered so the build/session terminated and was marked as "Failed".
+* `playwright-build-2adf698-14 Mar 2024 14:27:05` retried `failed-test-2`, which failed again, so the build/session terminated and was marked as "Failed".
+* `playwright-build-2adf698-14 Mar 2024 14:29:06` the remaining tests were executed within this build/session and all passed, so this was marked as "Passes"
 
 Because 1 a test failed twice (including a retry) the action flagged this as failed workflow run, and the team were notified via Google Chat.
  
