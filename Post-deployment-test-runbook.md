@@ -22,11 +22,11 @@ You have the option to re-run the failed job.
 
 ### 3. Check BrowserStack
 
-You can view the Builds/Sessions in Browserstack that correspond to a failing worklow run by clicking the "Visit next to see related sessions" link in the Google Chat notification. This will take you directly to a view in Browserstack such as the [example](https://automate.browserstack.com/dashboard/v2/search?query=playwright-build-2adf698) below. 
+You can view the Builds/Sessions in BrowserStack that correspond to a failing worklow run by clicking the "Visit next to see related sessions" link in the Google Chat notification. This will take you directly to a view in BrowserStack such as the [example](https://automate.browserstack.com/dashboard/v2/search?query=playwright-build-2adf698) below. 
 
 <img width="1296" alt="Screenshot 2024-03-19 at 14 46 14" src="https://github.com/guardian/support-frontend/assets/1590704/62033aa0-8906-430d-909e-e539aa4c9914">
 
-If all tests passed on their first attempt you'd see 1 Browsertack build/session. However because Playwright is configured to give a failing test 1 opportunity to retry a failed workflow run will have multiple corresponding Browsertack builds/sessions. The reason for this is that when a build/session encounters a failed test it will terminate and be marked as "Failed". A new build/session will begin starting with a retry of the failed test from the previous build/session. If the retry fails it will terminate the build/session marking it as "Failed" and resume testing in a new build/session. If the retry passes all remaining tests will be run within the same build/session, as long as no other test failures occur.
+If all tests passed on their first attempt you'd see 1 BrowserStack build/session. However because Playwright is configured to give a failing test 1 opportunity to retry a failed workflow run will have multiple corresponding Browsertack builds/sessions. The reason for this is that when a build/session encounters a failed test it will terminate and be marked as "Failed". A new build/session will begin starting with a retry of the failed test from the previous build/session. If the retry fails it will terminate the build/session marking it as "Failed" and resume testing in a new build/session. If the retry passes all remaining tests will be run within the same build/session, as long as no other test failures occur.
 
 In the example above:
 
