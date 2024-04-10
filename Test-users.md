@@ -6,9 +6,12 @@ In order for users you create to be recognised as test users in other systems (s
 On the test user page you should see a test user key which will look something like `r2aIEKAaWmPpxaVndcc` 
 * Go to the checkout you want to test and enter the following details:
 
-- -  first name - [test user key eg. r2aIEKAaWmPpxaVndcc]
-- -  last name - [test user key eg. r2aIEKAaWmPpxaVndcc] 
-- -  email address - either TEST.USER.KEY.HERE@thegulocal.com if you don't want to receive thank you emails or YOUR.NAME+r2aIEKAaWmPpxaVndcc@theguardian.com if you do.
+  -  first name - [test user key eg. r2aIEKAaWmPpxaVndcc]
+  -  last name - [test user key eg. r2aIEKAaWmPpxaVndcc] 
+  -  email address
+    - if you don't want registration/thank you emails - TEST.USER.KEY.HERE@thegulocal.com
+    - if you do want emails - YOUR.NAME+r2aIEKAaWmPpxaVndcc@observer.co.uk
+    - NOTE: if you use your guardian or theguardian email, you will automatically get staff digital access
 
 * Now checkout using one of the following...
   * **Credit Card**
