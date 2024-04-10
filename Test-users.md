@@ -5,11 +5,11 @@ In order for users you create to be recognised as test users in other systems (s
 
 On the test user page you should see a test user key which will look something like `r2aIEKAaWmPpxaVndcc` 
 * Go to the checkout you want to test and enter the following details:
-  ```
-  first name - [test user key eg. r2aIEKAaWmPpxaVndcc]
-  last name - [test user key eg. r2aIEKAaWmPpxaVndcc] 
-  email address - either r2aIEKAaWmPpxaVndcc@thegulocal.com if you don't want to receive thank you emails or myguardian.email+r2aIEKAaWmPpxaVndcc@theguardian.com if you do.
-  ```
+
+- -  first name - [test user key eg. r2aIEKAaWmPpxaVndcc]
+- -  last name - [test user key eg. r2aIEKAaWmPpxaVndcc] 
+- -  email address - either r2aIEKAaWmPpxaVndcc@thegulocal.com if you don't want to receive thank you emails or myguardian.email+r2aIEKAaWmPpxaVndcc@theguardian.com if you do.
+
 * Now checkout using one of the following...
   * **Credit Card**
     ```
