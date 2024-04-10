@@ -8,7 +8,7 @@ On the test user page you should see a test user key which will look something l
   ```
   first name - [test user key eg. r2aIEKAaWmPpxaVndcc]
   last name - [test user key eg. r2aIEKAaWmPpxaVndcc] 
-  email address - either r2aIEKAaWmPpxaVndcc@gu.com if you don't want to receive thank you emails or myguardian.email+r2aIEKAaWmPpxaVndcc@theguardian.com if you do.
+  email address - either r2aIEKAaWmPpxaVndcc@thegulocal.com if you don't want to receive thank you emails or myguardian.email+r2aIEKAaWmPpxaVndcc@theguardian.com if you do.
   ```
 * Now checkout using one of the following...
   * **Credit Card**
