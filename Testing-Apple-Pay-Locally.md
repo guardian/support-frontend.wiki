@@ -6,12 +6,11 @@
 
 ## Steps
 
-- install ngrok (`brew install ngrok`). Apex One Security Software may quarantine the binary, use its Console to Restore the ngrok binary)
-- in support-frontend/support-frontend, run `yarn build-prod` (make sure you are not already running the `support-frontend` javascript
-- make a cup of tea (it takes a little while!)
-- in support-frontend (root), start the server via `sbt`, support-frontend sub-folder connect `project support-frontend`,  then `devrun` (`sbt "project support-frontend" devrun`)
-- in a new tab run `ngrok http 9210`
--  Go to the `https://<ngrok generated sub domain>.ngrok.io` address in Safari. This is where you will be testing that apple pay works. 
+- Install ngrok (`brew install ngrok`). Apex One Security Software may quarantine the binary, use its Console to Restore the ngrok binary)
+- In support-frontend/support-frontend, run `yarn build-prod` (make sure you are not already running `support-frontend`)
+- Run `./devrun.sh`
+- In a new tab run `ngrok http 9210`
+- Go to the `https://<ngrok generated sub domain>.ngrok-free.app` address in Safari. This is where you will be testing that apple pay works. 
 - Disable CORs in the browser (Develop -> Disable Cross-Origin Restrictions)
 - In another window go to  https://dashboard.stripe.com/settings/payments/apple_pay
 - Make sure you select the correct account in the account selector in the top left of the screen
