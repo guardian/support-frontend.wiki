@@ -6,7 +6,7 @@
 
 ## Steps
 
-- install ngrok (`brew install ngrok`)
+- install ngrok (`brew install ngrok` - Apex One Security Software may mark the binary as malicious, use its Console to Restore the quarantined ngrok binary)
 - in support-frontend/support-frontend, run `yarn build-prod` (make sure you are not already running the `support-frontend` javascript
 - make a cup of tea (it takes a little while!)
 - in support-frontend (root), start the server via `sbt`, support-frontend sub-folder connect `project support-frontend`,  then `devrun` (`sbt "project support-frontend" devrun`)
