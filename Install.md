@@ -2,7 +2,7 @@
 To run `support-frontend` in DEV:
 1. Clone this repo
 1. Get `membership` Janus credentials for authentication to S3
-1. Run `setup.sh` from `support-frontend/support-frontend` to install dependencies
+1. Run `setup.sh` from `support-frontend/support-frontend` to install dependencies - note this requires nvm
 1. Run `fetch-config.sh` from `support-frontend/support-frontend` to fetch config
 1. Run `devrun.sh` from `support-frontend/support-frontend` to run the Play and webpack proxy servers
 1. Open [https://support.thegulocal.com](https://support.thegulocal.com) in your browser to view the site
