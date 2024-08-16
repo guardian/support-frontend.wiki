@@ -49,6 +49,7 @@
   + [GridPicture](https://github.com/guardian/support-frontend/wiki/Component-GridPicture)
 
 #### 📚 Other Reference
+  + [Archived Components] (https://github.com/guardian/support-frontend/wiki/archived-components)
   + [Authentication](https://github.com/guardian/support-frontend/wiki/authentication-flow)
   + [Switchboard](https://github.com/guardian/support-frontend/wiki/Switchboard)
   + [How to make a fake contribution](https://github.com/guardian/support-frontend/wiki/Make-a-fake-contribution-from-the-live-page)
