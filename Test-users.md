@@ -42,3 +42,20 @@ On the test user page you should see a test user key which will look something l
     ```
     a central seller user account is required (registered and setup via your Guardian email account), contact Tom Forbes (P&E Engineering) 
     to setup and complete registration
+
+  * **Apple pay**
+
+    ```
+    Username: contributions.dev+applepay@guardian.co.uk
+    ```
+1. log in to the above account with your System Settings=>Apple ID (you can ask around for the password, or reset it if necessary)
+1. Do not set up 2FA (click Other options and Not Now)
+1. go to System Settings=>Wallet and Apple Pay
+1. if there's no valid card, add one from https://developer.apple.com/apple-pay/sandbox-testing/
+1. open safari and visit the /test-users page and then the checkout
+The payment request button should be present and working.
+1. Visit the relevant checkout in 
+
+
+  * **Google pay**
+We are not sure how to test google pay, as the guardian organisation doesn't allow adding cards.  If you try harder and find a way, add the details here.  So far people have been using their personal accounts as a test user (which doesn't actually charge you)
