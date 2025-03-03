@@ -39,6 +39,7 @@
   + [Deploying to CODE](https://github.com/guardian/support-frontend/wiki/Deploying-to-code)
   + [Automated IT tests](https://github.com/guardian/support-frontend/wiki/Automated-IT-Tests)
   + [Deploying Fastly VCL Snippets](https://github.com/guardian/support-frontend/wiki/Deploying-Fastly-VCL-Snippets)
+  + [End-to-end Tests with Playwright](https://github.com/guardian/support-frontend/wiki/End%E2%80%90to%E2%80%90end-Tests-with-Playwright)
 
 #### 📊 AB Testing
   + [Client-side AB testing](https://github.com/guardian/support-frontend/wiki/Client-side-AB-Testing)
