@@ -14,13 +14,7 @@ You can view the action [here](../blob/main/.github/workflows/playwright-cron.ym
 
 # Running locally
 
-Scripts to run the tests are present in the [../blob/main/package.json](package.json) file. Allowing you to also run the tests locally. Three ways of running the tests have been setup:
-
-- `test-browserstack` Runs the tests via BrowserStack Automate against the production site (https://support.theguardian.com/).
-- `test-local` Runs the tests via the Playwright ui against a local running version of the site (https://support.thegulocal.com/).
-- `test-prod` Runs the tests via the Playwright ui against the production site (https://support.theguardian.com/).
-
-It should also be possible to run the tests via BrowserStack Automate against a local running version of the site if you have local testing setup in your BrowserStack account and amend/create a new test configuration file.
+Various scripts are defined in the [package.json](../blob/main/support-e2e/package.json) file for running the e2e tests locally against different environments (prod, code, local). Typically these can be run in a headless or UI mode (UI tests have `ui` in the script name).
 
 # Type checking the tests
 
