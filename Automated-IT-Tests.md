@@ -32,7 +32,7 @@ The IT tests are automated by
 
 ## How does the Automated IT test runner work
 See original PR https://github.com/guardian/support-frontend/pull/2623
-- The support-workers teamcity build runs it:assembly on support-workers, this produces a massive jar including the tests themselves plus the prod code.
+- The support-workers GitHub actions build runs it:assembly on support-workers, this produces a massive jar including the tests themselves plus the prod code.
 - When it runs riffraffUpload the IT jar is uploaded into S3 ready for deployment with the rest of support-workers.
 - it-test-runner is built, uploaded and deployed as a separate project with cfn.
 - a cloudwatch event rule triggers the lambda once an hour.
