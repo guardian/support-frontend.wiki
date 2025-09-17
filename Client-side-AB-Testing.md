@@ -4,7 +4,7 @@ _Psst!_ you can also set up server-side AB tests by following [this guide](https
 
 ## AB Test Definitions
 
-The [abtestDefinitions](https://github.com/guardian/support-frontend/blob/main/support-frontend/assets/helpers/abTests/abtestDefinitions.ts) module contains definitions for client side AB tests. These definitions include information such as targeting (eg. should the test be targeting specific URLs or Regions), amount of cohorts included, audience size of test and whether a test is enabled.
+The [abtestDefinitions](https://github.com/guardian/support-frontend/blob/main/support-frontend/assets/helpers/abTests/abtestDefinitions.ts) module contains definitions for client side AB tests. These definitions include information such as targeting (eg. should the test be targeting specific URLs or Regions), amount of cohorts included, audience size of test and whether a test is enabled. Aside: do not prefix your test name with ab as this is stripped during the data pipeline and causes problems with analytics later.
 
 ## AB Test Participation Allocation
 
