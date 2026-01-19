@@ -76,4 +76,4 @@
 #### 🛤️ Tracking
   + [Ophan](https://github.com/guardian/support-frontend/wiki/Ophan)
   + [Quantum Metric](https://github.com/guardian/support-frontend/wiki/Quantum-Metric)
-  + [Google Tag Manager] (https://github.com/guardian/support-frontend/wiki/Google-Tag-Manager)
+  + [Google Tag Manager](https://github.com/guardian/support-frontend/wiki/Google-Tag-Manager)
