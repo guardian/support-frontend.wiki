@@ -17,7 +17,6 @@
 
 #### 💰 Payment methods
   + [Credit/debit card](https://github.com/guardian/support-frontend/wiki/Stripe-card-payment)
-  + [SEPA direct debit](https://github.com/guardian/support-frontend/wiki/SEPA-direct-debit)
   + [Payment Request Button](https://github.com/guardian/support-frontend/wiki/Payment-Request-Button)
   + [Existing payment methods](https://github.com/guardian/support-frontend/wiki/Existing-payment-methods)
 
