@@ -1,14 +1,4 @@
-# Welcome to the team
-
-**[Reader-revenue](https://github.com/orgs/guardian/teams/reader-revenue/members)** includes: 
-- subscriptions
-- contributions (aka Giraffe)
-- supporter experience. 
-
-Check out the photo wall to get a good idea of who's who in the department. 
-
-
-## Set up
+# Set up
 
 **2FA**: you cannot log in to various apps without this.
 
@@ -59,8 +49,6 @@ Check out the photo wall to get a good idea of who's who in the department.
 
 #### Developer Tools:
 * [Riff Raff](https://riffraff.gutools.co.uk/)
-* [TeamCity](https://teamcity.gutools.co.uk/)
-* [Pagerduty](https://gupage.pagerduty.com/)
 
 #### Services we use:
 * [Stripe](https://dashboard.stripe.com/login?redirect=%2Fdashboard)
@@ -68,16 +56,9 @@ Check out the photo wall to get a good idea of who's who in the department.
 * [Fastly](https://manage.fastly.com/authentication/sign-in)
 
 #### Useful Utilities:
-* [Marauder](https://github.com/guardian/prism/tree/master/marauder)
 * [Security HQ](https://security-hq.gutools.co.uk/documentation)
-* [Teleporter](https://chrome.google.com/webstore/detail/guardian-staff-extension/hgdefnifioidkaphoeplpjinodnbbmfg)
 * [Zerobin](https://zerobin.gutools.co.uk/)
 
 #### Coding Standards/Recommendations:
 * [Guardian developer recommendations](https://github.com/guardian/recommendations)
 * [Our Engineering Culture](https://github.com/guardian/our-engineering-culture)
-
-#### Department admin:
-* [Spike - intranet](http://spike/sso.ashx?originalUrl=%2f)
-* [Admin guide](https://docs.google.com/document/d/1ErsZUEL0ELiGUYXHbEWlm0mLGY7lZoAnzF4IXWqnPG0/edit)
-* [Dignity at work](https://sites.google.com/a/guardian.co.uk/hr-docs/dignity-at-work-2?pli=1)
