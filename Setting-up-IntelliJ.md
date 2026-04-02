@@ -1,9 +1,3 @@
-### Set correct JavaScript version
-
-* `Preferences > Languages & Frameworks > JavaScript`, select `Flow` from `JavaScript language version dropdown`
-* Make sure `Use Flow server for: Type checking` is ticked.
-* It should auto-detect path to `Flow package or executable`. If not it should be `[absolute path to project root]/node_modules/flow/bin`
-
 ### Set project root for clientside assets
 * Right click on `assets` dir in left-hand directory view and click `Mark directory as`, `Sources root`
 * You'll need to do this each time you start IntelliJ. If anyone finds a way to make IntelliJ remember this, update this wiki!!
