@@ -12,7 +12,6 @@
   + [Accessibility](https://github.com/guardian/support-frontend/wiki/Accessibility)
 
 #### ⚛️ React+Redux
-  + [Redux Glossary](https://github.com/guardian/support-frontend/wiki/Redux-Glossary)
   + [Why Redux Toolkit?](https://github.com/guardian/support-frontend/wiki/Why-Redux-Toolkit%3F)
   + [Writing state slices with Redux Toolkit](https://github.com/guardian/support-frontend/wiki/Writing-state-slices-with-Redux-Toolkit)
   + [Handling action side effects in Redux](https://github.com/guardian/support-frontend/wiki/Handling-action-side-effects-in-Redux)
