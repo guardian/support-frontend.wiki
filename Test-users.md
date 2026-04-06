@@ -31,10 +31,8 @@ On the test user page you should see a test user key which will look something l
     ref: https://developer.gocardless.com/getting-started/developer-tools/test-bank-details/
 
   * **PayPal**
-    ```
-    Username: doc@gu.co.uk
-    ```
-    for password view parameter value here (AWS membership access required): https://eu-west-1.console.aws.amazon.com/systems-manager/parameters/payPalTestUserPassword
+    
+    For credentials see the following entries in parameter store (AWS membership access required): https://eu-west-1.console.aws.amazon.com/systems-manager/parameters/payPalTestUserEmail and https://eu-west-1.console.aws.amazon.com/systems-manager/parameters/payPalTestUserPassword
 
   * **AmazonPay**
     ```
