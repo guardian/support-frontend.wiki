@@ -24,7 +24,6 @@
   + [CI build process](https://github.com/guardian/support-frontend/wiki/CI-Build-Process)
   + [End-to-end Tests with Playwright](https://github.com/guardian/support-frontend/wiki/End%E2%80%90to%E2%80%90end-Tests-with-Playwright)
   + [Post deployment test runbook](https://github.com/guardian/support-frontend/wiki/Post-deployment-test-runbook)
-  + [TIP Real User Testing](https://github.com/guardian/support-frontend/wiki/TIP-(real-user-testing))
   + [Code testing and validation](https://github.com/guardian/support-frontend/wiki/Code-Testing-and-Validation)
   + [Visual testing](https://github.com/guardian/support-frontend/wiki/Visual-Testing)
   + [Testing Apple Pay locally](https://github.com/guardian/support-frontend/wiki/Testing-Apple-Pay-Locally)
