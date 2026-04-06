@@ -1,1 +1,1 @@
-GitHub actions are used for CI, running checks and creating artifacts which can be deployed by [Riff Raff](https://riffraff.gutools.co.uk/).
+GitHub actions is used for CI, running checks and creating artifacts which can be deployed by [Riff Raff](https://riffraff.gutools.co.uk/).
