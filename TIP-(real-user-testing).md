@@ -1,1 +1,0 @@
-https://be9p0izsnc.execute-api.eu-west-1.amazonaws.com/PROD/guardian/support-frontend/boards/head
