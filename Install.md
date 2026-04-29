@@ -1,5 +1,7 @@
 ## TL;DR
-To run `support-frontend` in DEV:
+
+To run `support-frontend` locally:
+
 1. Clone this repo
 1. Get `membership` Janus credentials for authentication to S3
 1. Install prerequisites: Java, Node and homebrew (see below for recommendations on how to do this)
@@ -41,10 +43,12 @@ This project uses shared config from the [support-config](https://github.com/gua
 Download config from S3 by running `fetch-config.sh` from the project root.
 
 ### Overrides
+
 In `/conf/DEV.public.conf`, if while developing locally you are not relying on Identity API in CODE you can set 
 `identity.useStub=true` to get stubbed responses. 
 
 ## Running
+
 In local development, the base app server has two layers of proxy sitting on top it:
 
 1. Play/Scala app server - the main app server, accessed at http://localhost:9210/ (this will appear as a blank page)
@@ -53,18 +57,21 @@ In local development, the base app server has two layers of proxy sitting on top
 
 You need all 3 of these running to have a working development environment, **which you access in your browser at https://support.thegulocal.com/uk**.
 
-This can be done by running `devrun.sh` from `support-frontend\support-frontend` to run the Play and webpack proxy servers
+This can be done by running `devrun.sh` from within the `support-frontend` sub-directory to run the Play and webpack proxy servers
 
-Alternatively you can run them separately as follows
+Alternatively you can run them separately as follows:
+
 1. `sudo nginx`
 1. `nvm use`
 1. `yarn devrun`
 
-And in a separate window
+And in a separate window:
+
 1. `sbt`
 1. `support-frontend / devrun`
 
 ## Troubleshooting
+
 ### NGINX error messages
 
 nginx has some unhelpful error messages. Here are some translations:
