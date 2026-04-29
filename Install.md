@@ -2,17 +2,22 @@
 To run `support-frontend` in DEV:
 1. Clone this repo
 1. Get `membership` Janus credentials for authentication to S3
-1. Run `setup.sh` from `support-frontend/support-frontend` to install dependencies - note this requires nvm
+1. Install prerequisites: Java, Node and homebrew
+1. Run `setup.sh` from `support-frontend/support-frontend`
 1. Run `fetch-config.sh` from `support-frontend/support-frontend` to fetch config
 1. Run `devrun.sh` from `support-frontend/support-frontend` to run the Play and webpack proxy servers
 1. Open [https://support.thegulocal.com](https://support.thegulocal.com) in your browser to view the site
 
 ## Setup
-We recommend [installing nvm](https://github.com/creationix/nvm#installation) to easily switch between versions of node.
 
-`support-frontend` has a number of dependencies, such as java8, sbt, node, nginx. These can all be installed by running `setup.sh` from the sub-project. 
+The required Node version is specified in the `.nvmrc` file in the root of the project. We recommend [fnm](https://github.com/Schniz/fnm#installation) for managing Node versions. With fnm your [shell can be configured](https://github.com/Schniz/fnm#shell-setup) to automatically switch Node versions when in a directory with a `.nvmrc` file.
+
+The required Java version is specified in the `.tool-versions` file in the root of the project. We recommend [Mise](https://mise.jdx.dev/getting-started.html) for managing Java versions. With Mise your [shell can be configured](https://mise.jdx.dev/getting-started.html#activate-mise) to automatically switch Java versions when in a directory with a `.tool-versions` file.
+
+Remaining steps are handled by running `setup.sh` from the `support-frontend` sub-project. 
 
 ### Is support-frontend the first Guardian app you are running locally?
+
 You can try the following steps if you run into trouble.
 
 * We have a convention of keeping config for Guardian apps in the `/etc/gu` directory. Make sure you have that directory and that you can write config to it. 
