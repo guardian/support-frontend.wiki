@@ -12,9 +12,7 @@ To run `support-frontend` locally:
 
 ## Setup
 
-The required Node version is specified in the `.nvmrc` file in the root of the project. We recommend [fnm](https://github.com/Schniz/fnm#installation) for managing Node versions. With fnm your [shell can be configured](https://github.com/Schniz/fnm#shell-setup) to automatically switch Node versions when in a directory with a `.nvmrc` file.
-
-The required Java version is specified in the `.tool-versions` file in the root of the project. We recommend [Mise](https://mise.jdx.dev/getting-started.html) for managing Java versions. With Mise your [shell can be configured](https://mise.jdx.dev/getting-started.html#activate-mise) to automatically switch Java versions when in a directory with a `.tool-versions` file.
+The required Node and Java versions are specified in the `.tool-versions` file in the root of the project. We recommend [Mise](https://mise.jdx.dev/getting-started.html) for managing Java versions. With Mise your [shell can be configured](https://mise.jdx.dev/getting-started.html#activate-mise) to automatically switch versions when in a directory with a `.tool-versions` file.
 
 Remaining steps are handled by running `setup.sh` from the `support-frontend` sub-project. 
 
@@ -32,7 +30,7 @@ You can try the following steps if you run into trouble.
   }
   ```
 * Restart nginx (sudo may be necessary): `nginx -s stop` and `nginx`
-* If `setup.sh` stops abruptly telling you about a node version, try running `nvm install` to install the version of node `support-frontend` uses, then run `setup.sh` again.
+* If `setup.sh` stops abruptly telling you about a node version, try running `mise install` to install the version of node `support-frontend` uses, then run `setup.sh` again.
 * Try creating the `/usr/local/etc/nginx/sites-enabled` directory manually if it doesn't exist. The error for the directory not existing may say "you don't have permission" too.
 * If you're on a mac, we recommend OpenJDK and the setup script currently just points you to https://adoptopenjdk.net, so try going there and installing the JDK before running `setup.sh` because for example, the script code to setup sbt relies on the JDK being installed. 
 * `setup.sh` expects [homebrew](https://brew.sh/) to be available and uses it to install some dependencies. If you have run `setup.sh` and then entering `brew -v` at the command prompt just gives you `brew: command not found`, you might try doing the homebrew install step manually (see the homebrew link above for homebrew installation info)
