@@ -3,6 +3,7 @@
   + [Setting up IntelliJ](https://github.com/guardian/support-frontend/wiki/Setting-up-IntelliJ)
   + [Setting up VS Code](https://github.com/guardian/support-frontend/wiki/Setting-up-VS-Code)
   + [New starter docs](https://github.com/guardian/support-frontend/wiki/Reader-revenue-new-starter)
+  + [Dev Containers](https://github.com/guardian/support-frontend/wiki/Developing-with-a-Dev-Container)
 
 #### 🎨 Client-side 101
   + [Overview](https://github.com/guardian/support-frontend/wiki/Clientside-Overview)
